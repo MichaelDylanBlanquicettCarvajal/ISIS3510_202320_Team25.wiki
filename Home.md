@@ -6,6 +6,9 @@ Michael Dylan Blanquicett Carvajal - MichaelDylanBlanquicettCarvajal - https://g
 Cesar Pérez Mosco Cesar Uriel - CesarPerez - https://github.com/Cesarinpro/
 
 Juan Esteban Berdugo Gonzalez - jeberdugo - https://github.com/jeberdugo/
+
+Juan Sebastián Sanchez Delgado - Sebastian643829 - https://github.com/Sebastian643829/
+
 ## Sprint 1
 ### [MS1](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS1)
 ### [MS2](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS2)
