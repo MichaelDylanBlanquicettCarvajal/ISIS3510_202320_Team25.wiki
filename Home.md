@@ -1,4 +1,5 @@
 # Wiki
+Grupo Numero #25 usando Kotlin y Swift para el desarrollo de [AppAndroid] y [AppIOS] respectivamente.
 ## Miembros
 Michael Dylan Blanquicett Carvajal - MichaelDylanBlanquicettCarvajal - https://github.com/MichaelDylanBlanquicettCarvajal/
 
