@@ -11,6 +11,8 @@ Juan Sebastián Sanchez Delgado - Sebastian643829 - https://github.com/Sebastian
 
 David Santiago Suarez Pulido - dsuarezp - https://github.com/dsuarezp/
 
+Mateo Martinez Peñalosa - mateomp999 - https://github.com/mateomp999/
+
 ## Sprint 1
 ### [MS1](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS1)
 ### [MS2](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS2)
