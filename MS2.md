@@ -9,6 +9,8 @@
 ### Problem #2:
 **Los Andes parking app:** It's well known that Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has. One of the biggest problems is not knowing when a parking lot is free, if are they full or what's the approximate time in line for getting a place to park. Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state, statistics about it or even make a reservation, lots of problems related with it could be solved. 
 ### Problem #3:
+**University gastronomic offer:** There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential. 
+Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
 ### Problem #4:
 
 ## Interview structure [Max 2 points] 
