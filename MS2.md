@@ -13,7 +13,90 @@
 Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
 ### Problem #4:
 
-## Interview structure [Max 2 points] 
+## Interview structure [Max 2 points]
+### Interview 1
+- **Problem:** Trying to build a computer without the required knowledge
+- **Interviewer:** Juan Sebastian Sanchez
+- **Interviewee:** 
+
+Q1: 
+Purpose: 
+
+Q2: 
+Purpose:
+
+Q3: 
+Purpose:
+
+### Interview 2
+- **Problem:** 
+- **Interviewer:**
+- **Interviewee:** 
+
+Q1: 
+Purpose: 
+
+Q2: 
+Purpose:
+
+Q3: 
+Purpose:
+
+### Interview 3
+- **Problem:** 
+- **Interviewer:**
+- **Interviewee:** 
+
+Q1: 
+Purpose: 
+
+Q2: 
+Purpose:
+
+Q3: 
+Purpose:
+
+### Interview 4
+- **Problem:** 
+- **Interviewer:**
+- **Interviewee:** 
+
+Q1: 
+Purpose: 
+
+Q2: 
+Purpose:
+
+Q3: 
+Purpose:
+
+### Interview 5
+- **Problem:** 
+- **Interviewer:**
+- **Interviewee:** 
+
+Q1: 
+Purpose: 
+
+Q2: 
+Purpose:
+
+Q3: 
+Purpose:
+
+### Interview 6
+- **Problem:** 
+- **Interviewer:**
+- **Interviewee:** 
+
+Q1: 
+Purpose: 
+
+Q2: 
+Purpose:
+
+Q3: 
+Purpose:
 
 ## Interview summary [Max 2 points] 
 
