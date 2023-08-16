@@ -193,12 +193,13 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 | 4 |  |  |   |  | 
 
 ### Interview 3
+David Santiago Suarez
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |   |  | 
-| 2 |  |  |   |  | 
-| 3 |  |  |   |  | 
-| 4 |  |  |   |  | 
+| 1 | Students are sitting in their cars, forming a line along the street leading to the parking lot entrance. | They frequently check their rearview mirrors and the entrance to the parking lot, and some might be tapping their fingers on the steering wheel. | The students are likely trying to gauge the progress of the line and anticipate when they'll be able to enter the parking lot. | These students could be a mix of different majors and years, all dealing with the inconvenience of waiting in line for a parking spot. | 
+| 2 | A student is driving slowly through the parking lot, peering through the windows and scanning for any sign of an open parking space. | The driver's brow is furrowed in concentration, occasionally glancing at parked cars that might be leaving soon. | The student is likely trying to avoid missing classes or meetings and is feeling pressure to find a spot as quickly as possible. | This student could be in their first or second year, still trying to navigate the parking situation. | 
+| 3 | A student is speed-walking across campus with a backpack slung over one shoulder, looking at their phone and checking the time. | They seem a bit flustered and might be occasionally muttering to themselves, possibly expressing frustration. | This student likely had difficulty finding parking and now fears being late for their class, causing them stress and anxiety. | This student might be a senior who's experienced this issue numerous times and understands the impact on their schedule. | 
+| 4 | A student is standing at a bus stop near the university entrance, looking at a bus schedule and their watch. | They appear thoughtful, weighing the pros and cons of taking the bus versus dealing with potential parking issues. | This student might be considering alternative transportation options due to the hassle and uncertainty of parking. | This individual could be an environmentally conscious student who values convenience and time efficiency. | 
 
 ### Interview 4
 | Situation #  | What? | How? | Why? | Who? |
