@@ -19,14 +19,35 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewer:** Juan Sebastian Sanchez
 - **Interviewee:** Alejandro Delgado
 
-* Q1:
-* Purpose:
+**Q1:** Could you describe yourself? Which are your interests?
+**Purpose:** get more details about the interviewee
 
-* Q2:
-* Purpose:
+**Q2 **
+How confortable do you feel using digital devices?
+Purpose: Determine how related is the interviewee with technologic devices
 
-* Q3: 
-* Purpose:
+Q3: Have you ever thought on built a PC? If the answer is affirmative, did you ever really try to do it?
+Purpose: 
+
+Q4: Which information do you think you might need to start?
+Purpose: Determine which information is essential to know for a potential user
+
+Q5: If you were interested in building your own computer, which resources and tools would you use to do it?
+Purpose: Know Resources and tools are considered important by this person in order to build a pc.
+
+Q6: Would you download an app that promise to help you in this process? 
+Purpose: First, it helps to know if the person consider an app as a possible solution to his problem. 
+Q7: would you be willing to pay for it?, is that so, how much?
+Purpose: This question will help to choose later the revenue model.
+
+Q8: How helpful do you considered might be tools such as forums and blogs?
+Purpose: Evaluate how valuable is perceived these tools by the potential user
+
+Q9: Would you consider to use a recommendation system that tell you which components to use? 
+Purpose: Know how viable is to propose a recommendation system as a solution to the problem
+
+Q10: Which do you think is the most difficult part to deal with in order to build your own PC?
+Purpose: Get more deals about the interviewees necessities
 
 ### Interview 2
 - **Problem:** 
