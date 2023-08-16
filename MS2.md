@@ -22,10 +22,10 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 **Q1:** 
 **Purpose:** 
 
-**Q2: **
+**Q2:**
 **Purpose:**
 
-**Q3: **
+**Q3:**
 **Purpose:**
 
 ### Interview 2
@@ -48,12 +48,12 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewee:** 
 
 **Q1:** 
-**Purpose: **
+**Purpose:**
 
 **Q2:** 
 **Purpose:**
 
-**Q3: **
+**Q3:**
 **Purpose:**
 
 ### Interview 4
@@ -64,7 +64,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 **Q1:** 
 **Purpose:** 
 
-**Q2: **
+**Q2:**
 **Purpose:**
 
 **Q3:** 
@@ -75,10 +75,10 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewer:**
 - **Interviewee:** 
 
-**Q1: **
+**Q1:**
 **Purpose:** 
 
-**Q2: **
+**Q2:**
 **Purpose:**
 
 **Q3:** 
@@ -92,7 +92,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 **Q1:** 
 **Purpose:** 
 
-**Q2: **
+**Q2:**
 **Purpose:**
 
 **Q3:** 
