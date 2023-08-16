@@ -20,7 +20,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewee:** Alejandro Delgado
 
 - **Q1:** _Could you describe yourself? Which are your interests?_
--** Purpose:** get more details about the interviewee
+- **Purpose:** get more details about the interviewee
 
 - **Q2:** _How confortable do you feel using digital devices?_
 - **Purpose:** Determine how related is the interviewee with technologic devices
@@ -35,9 +35,10 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Purpose:** Know Resources and tools are considered important by this person in order to build a pc.
 
 - **Q6:** _Would you download an app that promise to help you in this process? _
-**Purpose:** First, it helps to know if the person consider an app as a possible solution to his problem. 
+- **Purpose:** First, it helps to know if the person consider an app as a possible solution to his problem. 
+
 - **Q7:** _Would you be willing to pay for it?, is that so, how much?_
-**Purpose:** This question will help to choose later the revenue model.
+- **Purpose:** This question will help to choose later the revenue model.
 
 - **Q8:** _How helpful do you considered might be tools such as forums and blogs?_
 - **Purpose:** Evaluate how valuable is perceived these tools by the potential user
