@@ -19,84 +19,84 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewer:** Juan Sebastian Sanchez
 - **Interviewee:** 
 
-**Q1:** 
-**Purpose:** 
+Q1:
+Purpose:
 
-**Q2:**
-**Purpose:**
+Q2:
+Purpose:**
 
-**Q3:**
-**Purpose:**
+Q3: 
+Purpose:
 
 ### Interview 2
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-**Q1:** 
-**Purpose:** 
+Q1:
+Purpose:
 
-**Q2: **
-**Purpose:**
+Q2:
+Purpose:**
 
-**Q3: **
-**Purpose:**
+Q3: 
+Purpose:
 
 ### Interview 3
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-**Q1:** 
-**Purpose:**
+Q1:
+Purpose:
 
-**Q2:** 
-**Purpose:**
+Q2:
+Purpose:**
 
-**Q3:**
-**Purpose:**
+Q3: 
+Purpose:
 
 ### Interview 4
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-**Q1:** 
-**Purpose:** 
+Q1:
+Purpose:
 
-**Q2:**
-**Purpose:**
+Q2:
+Purpose:**
 
-**Q3:** 
-**Purpose:**
+Q3: 
+Purpose:
 
 ### Interview 5
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-**Q1:**
-**Purpose:** 
+Q1:
+Purpose:
 
-**Q2:**
-**Purpose:**
+Q2:
+Purpose:**
 
-**Q3:** 
-**Purpose:**
+Q3: 
+Purpose:
 
 ### Interview 6
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-**Q1:** 
-**Purpose:** 
+Q1:
+Purpose:
 
-**Q2:**
-**Purpose:**
+Q2:
+Purpose:**
 
-**Q3:** 
-**Purpose:**
+Q3: 
+Purpose:
 
 ## Interview summary [Max 2 points] 
 
