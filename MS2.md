@@ -179,4 +179,13 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ## Journey maps [Max 1 point] 
 
+### Journey map 1:
+
+### Journey map 2:
+
+## brainstorming process [Max 1 point] 
+
 ## solution prototype video [Max 1 point] 
+
+* Link: 
+
