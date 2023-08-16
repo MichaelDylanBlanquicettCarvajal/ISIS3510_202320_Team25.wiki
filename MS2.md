@@ -19,34 +19,34 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewer:** Juan Sebastian Sanchez
 - **Interviewee:** Alejandro Delgado
 
-* Q1: _Could you describe yourself? Which are your interests?_
-* Purpose: _get more details about the interviewee_
+- **Q1:** _Could you describe yourself? Which are your interests?_
+-** Purpose:** get more details about the interviewee
 
-* Q2: _How confortable do you feel using digital devices?_
-* Purpose: _Determine how related is the interviewee with technologic devices_
+- **Q2:** _How confortable do you feel using digital devices?_
+- **Purpose:** Determine how related is the interviewee with technologic devices
 
-Q3: _Have you ever thought on built a PC? If the answer is affirmative, did you ever really try to do it?_
-Purpose: 
+- **Q3:** _Have you ever thought on built a PC? If the answer is affirmative, did you ever really try to do it?_
+- **Purpose: **
 
-Q4: _Which information do you think you might need to start?_
-Purpose: _Determine which information is essential to know for a potential user_
+- **Q4:** _Which information do you think you might need to start?_
+- **Purpose:** Determine which information is essential to know for a potential user
 
-Q5: If you were interested in building your own computer, which resources and tools would you use to do it?
-Purpose: Know Resources and tools are considered important by this person in order to build a pc.
+- **Q5:** _If you were interested in building your own computer, which resources and tools would you use to do it?_
+- **Purpose:** Know Resources and tools are considered important by this person in order to build a pc.
 
-Q6: Would you download an app that promise to help you in this process? 
-Purpose: First, it helps to know if the person consider an app as a possible solution to his problem. 
-Q7: would you be willing to pay for it?, is that so, how much?
-Purpose: This question will help to choose later the revenue model.
+- **Q6:** _Would you download an app that promise to help you in this process? _
+**Purpose:** First, it helps to know if the person consider an app as a possible solution to his problem. 
+- **Q7:** _Would you be willing to pay for it?, is that so, how much?_
+**Purpose:** This question will help to choose later the revenue model.
 
-Q8: How helpful do you considered might be tools such as forums and blogs?
-Purpose: Evaluate how valuable is perceived these tools by the potential user
+- **Q8:** _How helpful do you considered might be tools such as forums and blogs?_
+- **Purpose:** Evaluate how valuable is perceived these tools by the potential user
 
-Q9: Would you consider to use a recommendation system that tell you which components to use? 
-Purpose: Know how viable is to propose a recommendation system as a solution to the problem
+- **Q9:** _Would you consider to use a recommendation system that tell you which components to use?_ 
+- **Purpose:** Know how viable is to propose a recommendation system as a solution to the problem
 
-Q10: Which do you think is the most difficult part to deal with in order to build your own PC?
-Purpose: Get more deals about the interviewees necessities
+- **Q10:** _Which do you think is the most difficult part to deal with in order to build your own PC?_
+- **Purpose:** Get more deals about the interviewees necessities
 
 ### Interview 2
 - **Problem:** 
