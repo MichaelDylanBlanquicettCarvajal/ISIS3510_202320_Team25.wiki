@@ -19,12 +19,11 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewer:** Juan Sebastian Sanchez
 - **Interviewee:** Alejandro Delgado
 
-**Q1:** Could you describe yourself? Which are your interests?
-**Purpose:** get more details about the interviewee
+* **Q1:** Could you describe yourself? Which are your interests?
+* **Purpose:** get more details about the interviewee
 
-**Q2 **
-How confortable do you feel using digital devices?
-Purpose: Determine how related is the interviewee with technologic devices
+* **Q2:** How confortable do you feel using digital devices?
+* **Purpose:** Determine how related is the interviewee with technologic devices
 
 Q3: Have you ever thought on built a PC? If the answer is affirmative, did you ever really try to do it?
 Purpose: 
