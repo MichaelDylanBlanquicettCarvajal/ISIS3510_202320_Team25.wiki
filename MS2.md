@@ -66,19 +66,40 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Purpose:**
 
 ### Interview 3
-- **Problem:** 
-- **Interviewer:**
-- **Interviewee:** 
+- **Problem:** Insufficient parking at Los Andes University leads to long wait times for users, especially students, who lack real-time information about availability and wait durations.
+- **Interviewer:** David Santiago Suarez
+- **Interviewee:** Sebastian
 
 #### Questions
-- **Q1:**
-- **Purpose:**
+- **Q1:** _Could you describe your experience regarding parking at Los Andes University? Have you faced any specific issues?_
+- **Purpose:** Gain an individual perspective on the difficulties users currently face.
 
-- **Q2:**
-- **Purpose:**
+- **Q2:** _How would you describe the parking process at the university? What steps do you have to go through to find a parking spot?_
+- **Purpose:** Obtain a detailed understanding of how the parking process currently operates.
 
-- **Q3:** 
-- **Purpose:**
+- **Q3:** _Have you experienced long waiting times for parking at the university? On average, how much time do you spend looking for a spot?_
+- **Purpose:** Gather information about the duration of waits and the frequency of parking issues.
+
+- **Q4:** _What information do you think would be useful to have before arriving on campus to help you decide whether to drive and park?_
+- **Purpose:** Identify pre-arrival information needs for making informed parking decisions.
+
+- **Q5:** _How do you believe the lack of parking availability information impacts your daily routine at the university?_
+- **Purpose:** Understand how the lack of information affects users' daily lives.
+
+- **Q6:** _Have you missed events, classes, or appointments due to the lack of parking? Could you provide examples?_
+- **Purpose:** Identify direct negative consequences of parking issues. 
+
+- **Q7:** _What are your thoughts on the idea of having access to real-time information about parking availability at the university?_
+- **Purpose:** Evaluate the interviewee's receptiveness to the idea of real-time information.
+
+- **Q8:** _Would you consider the option of making parking reservations in advance if it were available?_
+- **Purpose:** Explore the interviewee's willingness to use a reservation system.
+
+- **Q9:** _What other services or features would you like to see in an improved parking system for the university?_ 
+- **Purpose:** Gather additional ideas for enhancing the parking experience.
+
+- **Q10:** _Is there any other aspect or experience related to parking at the university that you would like to share?_
+- **Purpose:** Provide the interviewee an opportunity to add any additional information.
 
 ### Interview 4
 - **Problem:** 
