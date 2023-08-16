@@ -131,24 +131,50 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 **Situations**
 | Situation  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
+| 1 |  |  |   |  | 
+| 2 |  |  |   |  | 
+| 3 |  |  |   |  | 
+| 4 |  |  |   |  | 
 
 ### Interview 2
+| Situation #  | What? | How? | Why? | Who? |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 |  |  |   |  | 
+| 2 |  |  |   |  | 
+| 3 |  |  |   |  | 
+| 4 |  |  |   |  | 
 
 ### Interview 3
+| Situation #  | What? | How? | Why? | Who? |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 |  |  |   |  | 
+| 2 |  |  |   |  | 
+| 3 |  |  |   |  | 
+| 4 |  |  |   |  | 
 
 ### Interview 4
+| Situation #  | What? | How? | Why? | Who? |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 |  |  |   |  | 
+| 2 |  |  |   |  | 
+| 3 |  |  |   |  | 
+| 4 |  |  |   |  | 
 
 ### Interview 5
+| Situation #  | What? | How? | Why? | Who? |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 |  |  |   |  | 
+| 2 |  |  |   |  | 
+| 3 |  |  |   |  | 
+| 4 |  |  |   |  | 
 
 ### Interview 6
-
-
-
-
+| Situation #  | What? | How? | Why? | Who? |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 |  |  |   |  | 
+| 2 |  |  |   |  | 
+| 3 |  |  |   |  | 
+| 4 |  |  |   |  | 
 
 
 ## Journey maps [Max 1 point] 
