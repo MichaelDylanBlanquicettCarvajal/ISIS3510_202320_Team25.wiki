@@ -23,7 +23,7 @@ Q1:
 Purpose:
 
 Q2:
-Purpose:**
+Purpose:
 
 Q3: 
 Purpose:
@@ -37,7 +37,7 @@ Q1:
 Purpose:
 
 Q2:
-Purpose:**
+Purpose:
 
 Q3: 
 Purpose:
@@ -51,7 +51,7 @@ Q1:
 Purpose:
 
 Q2:
-Purpose:**
+Purpose:
 
 Q3: 
 Purpose:
@@ -65,7 +65,7 @@ Q1:
 Purpose:
 
 Q2:
-Purpose:**
+Purpose:
 
 Q3: 
 Purpose:
@@ -79,7 +79,7 @@ Q1:
 Purpose:
 
 Q2:
-Purpose:**
+Purpose:
 
 Q3: 
 Purpose:
@@ -93,7 +93,7 @@ Q1:
 Purpose:
 
 Q2:
-Purpose:**
+Purpose:
 
 Q3: 
 Purpose:
