@@ -126,6 +126,23 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ## Situations for interviews [Max 2 points] 
 
+### Interview 1
+
+### Interview 2
+
+### Interview 3
+
+### Interview 4
+
+### Interview 5
+
+### Interview 6
+
+
+
+
+
+
 ## Journey maps [Max 1 point] 
 
 ## solution prototype video [Max 1 point] 
