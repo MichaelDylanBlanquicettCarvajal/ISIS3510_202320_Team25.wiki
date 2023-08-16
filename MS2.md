@@ -214,5 +214,5 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ## solution prototype video [Max 1 point] 
 
-* Link: 
+- **Link:** 
 
