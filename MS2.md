@@ -26,7 +26,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Purpose:** Determine how related is the interviewee with technologic devices
 
 - **Q3:** _Have you ever thought on built a PC? If the answer is affirmative, did you ever really try to do it?_
-- **Purpose: **
+- **Purpose:** Know how interested is this person on the topic relatad with this problem
 
 - **Q4:** _Which information do you think you might need to start?_
 - **Purpose:** Determine which information is essential to know for a potential user
@@ -54,70 +54,70 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Interviewer:**
 - **Interviewee:** 
 
-* Q1:
-* Purpose:
+- **Q1:**
+- **Purpose:**
 
-* Q2:
-* Purpose:
+- **Q2:**
+- **Purpose:**
 
-* Q3: 
-* Purpose:
+- **Q3:** 
+- **Purpose:**
 
 ### Interview 3
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-* Q1:
-* Purpose:
+- **Q1:**
+- **Purpose:**
 
-* Q2:
-* Purpose:
+- **Q2:**
+- **Purpose:**
 
-* Q3: 
-* Purpose:
+- **Q3:** 
+- **Purpose:**
 
 ### Interview 4
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-* Q1:
-* Purpose:
+- **Q1:**
+- **Purpose:**
 
-* Q2:
-* Purpose:
+- **Q2:**
+- **Purpose:**
 
-* Q3: 
-* Purpose:
+- **Q3:** 
+- **Purpose:**
 
 ### Interview 5
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-* Q1:
-* Purpose:
+- **Q1:**
+- **Purpose:**
 
-* Q2:
-* Purpose:
+- **Q2:**
+- **Purpose:**
 
-* Q3: 
-* Purpose:
+- **Q3:** 
+- **Purpose:**
 
 ### Interview 6
 - **Problem:** 
 - **Interviewer:**
 - **Interviewee:** 
 
-* Q1:
-* Purpose:
+- **Q1:**
+- **Purpose:**
 
-* Q2:
-* Purpose:
+- **Q2:**
+- **Purpose:**
 
-* Q3: 
-* Purpose:
+- **Q3:** 
+- **Purpose:**
 
 ## Interview summary [Max 2 points] 
 
