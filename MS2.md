@@ -17,7 +17,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ### Interview 1
 - **Problem:** Trying to build a computer without the required knowledge
 - **Interviewer:** Juan Sebastian Sanchez
-- **Interviewee:** 
+- **Interviewee:** Alejandro Delgado
 
 * Q1:
 * Purpose:
