@@ -242,7 +242,7 @@ David Santiago Suarez
 | 4 |  |  |   |  | 
 
 
-## Journey maps [Max 1 point] 
+## Journey maps [Max 2 point] 
 
 ### Journey map 1:
 
