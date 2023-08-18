@@ -179,7 +179,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 **Situations**
 | Situation  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |   |  | 
+| 1 | A person is searching on the internet basic information about how to start building a PC | He seems really confuse and is constantly doubting about which information consider as useful  | There is a lot of misleading information around and it is almost impossible to find all  required information in one place | Young man that is interested in technology but do not have any experience building a computer| 
 | 2 |  |  |   |  | 
 | 3 |  |  |   |  | 
 | 4 |  |  |   |  | 
