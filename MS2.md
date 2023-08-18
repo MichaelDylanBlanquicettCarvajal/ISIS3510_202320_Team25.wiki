@@ -12,6 +12,7 @@
 **University gastronomic offer:** There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential. 
 Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
 ### Problem #4:
+**University Marketplace:** In the University there is a waste of resources mostly about the academic materials for some courses. Once you bought material for the course only once time and then it's disposable, so it never will be used again instead keeping it for the next group of students, in addition, sometimes it's really hard to find brand-new materials, and many students are willing to use a second-hand material provided by peers.
 
 ## Interview structure [Max 2 points]
 ### Interview 1
@@ -117,7 +118,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Purpose:**
 
 ### Interview 5
-- **Problem:** 
+- **Problem:**  
 - **Interviewer:**
 - **Interviewee:** 
 
