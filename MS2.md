@@ -180,7 +180,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 | Situation  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | A person is searching on the internet basic information about how to start building a PC | He seems really confuse and is constantly doubting about which information consider as useful  | There is a lot of misleading information around and it is almost impossible to find all  required information in one place | Young man that is interested in technology but do not have any experience building a computer| 
-| 2 |  |  |   |  | 
+| 2 | A young man is downloading an app that promise to guide him on how to build his own PC | He seem positive and probably this person is looking forward to check out this app | Because this tool could be useful tool to decide which approach to take next | A middle age man that grew up using technology on a daily basis | 
 | 3 |  |  |   |  | 
 | 4 |  |  |   |  | 
 
