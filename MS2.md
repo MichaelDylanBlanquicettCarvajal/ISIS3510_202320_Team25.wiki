@@ -52,9 +52,9 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Purpose:** Get more deals about the interviewees necessities
 
 ### Interview 2
-- **Problem:** 
-- **Interviewer:**
-- **Interviewee:** 
+- **Problem:** Trying to assemble a computer without knowledge 
+- **Interviewer:** Michael Dylan Blanquicett Carvajal
+- **Interviewee:** Joan Sebastian Amaya
 
 #### Questions
 - **Q1:**
@@ -201,6 +201,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 | 4 | A young person is trying to get some clues by using a tech forum about which steps to take to build a computer | He looks to be focus on all those posts that might be helpful | Despite know how to use digital devices, he does not have a extent knowledge about computers architecture | A middle age man that grew up using technology on a daily basis | 
 
 ### Interview 2
+Joan Sebastian Amaya
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 |  |  |   |  | 
