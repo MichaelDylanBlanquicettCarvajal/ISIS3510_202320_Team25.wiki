@@ -118,19 +118,34 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 - **Purpose:**
 
 ### Interview 5
-- **Problem:**  
-- **Interviewer:**
-- **Interviewee:** 
+- **Problem:** Build a University Marketplace App
+- **Interviewer:** Cesar Uriel Pérez Mosco
+- **Interviewee:** Ana Paula Maza Partida
 
 #### Questions
-- **Q1:**
-- **Purpose:**
+- **Q1:** Have you experienced a situation where you acquired academic materials for a course and then you did not use them again?
+- **Purpose:** Identify if the problem of disposable academic material is common o how rarely its to find this situation
 
-- **Q2:**
-- **Purpose:**
+- **Q2:** What kinds of academic resources do you think are most often wasted in college communities?
+- **Purpose:** Try to find which category of academic material is really common to waste on it
 
-- **Q3:** 
-- **Purpose:**
+- **Q3:** Have you ever looked for alternatives to acquire second-hand academic materials?
+- **Purpose:** Identify if the solution is viable or if many students will dispose of the idea of buying second-hand material
+
+- **Q4:** What are the biggest challenges you've faced trying to find academic resources specific to your courses?
+- **Purpose:** Gather information about how difficult is to find academic material and have ideas for the functionalities 
+
+- **Q5:** Have you used platforms for the exchange or purchase/sale of academic materials online? What opinion do you have about them?
+- **Purpose:** Gather information about how common is to find an app available for this purpose and identify the pros and cons 
+
+- **Q6:** Do you think that a specific exchange platform for the university community could be useful to solve these problems? Because?
+- **Purpose:** Explore the viability of the idea and if the students will use it
+
+- **Q7:** Would you consider such a platform reliable where students can offer and search for academic materials?
+- **Purpose:** Identify the opinion of the idea directly with the clients
+
+- **Q8:** What features or functions do you think would be essential for an academic resource-sharing platform to be effective and reliable?
+- **Purpose:** Gather information on which features the app will need to be useful
 
 ### Interview 6
 - **Problem:** 
