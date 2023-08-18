@@ -126,28 +126,28 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 - **Interviewee:** Ana Paula Maza Partida
 
 #### Questions
-- **Q1:** Have you experienced a situation where you acquired academic materials for a course and then you did not use them again?
+- **Q1:** _Have you experienced a situation where you acquired academic materials for a course and then you did not use them again?_
 - **Purpose:** Identify if the problem of disposable academic material is common o how rarely its to find this situation
 
-- **Q2:** What kinds of academic resources do you think are most often wasted in college communities?
+- **Q2:** _What kinds of academic resources do you think are most often wasted in college communities?_
 - **Purpose:** Try to find which category of academic material is really common to waste on it
 
-- **Q3:** Have you ever looked for alternatives to acquire second-hand academic materials?
+- **Q3:** _Have you ever looked for alternatives to acquire second-hand academic materials?_
 - **Purpose:** Identify if the solution is viable or if many students will dispose of the idea of buying second-hand material
 
-- **Q4:** What are the biggest challenges you've faced trying to find academic resources specific to your courses?
+- **Q4:** _What are the biggest challenges you've faced trying to find academic resources specific to your courses?_
 - **Purpose:** Gather information about how difficult is to find academic material and have ideas for the functionalities 
 
-- **Q5:** Have you used platforms for the exchange or purchase/sale of academic materials online? What opinion do you have about them?
+- **Q5:** _Have you used platforms for the exchange or purchase/sale of academic materials online? What opinion do you have about them?_
 - **Purpose:** Gather information about how common is to find an app available for this purpose and identify the pros and cons 
 
-- **Q6:** Do you think that a specific exchange platform for the university community could be useful to solve these problems? Because?
+- **Q6:** _Do you think that a specific exchange platform for the university community could be useful to solve these problems? Because?_
 - **Purpose:** Explore the viability of the idea and if the students will use it
 
-- **Q7:** Would you consider such a platform reliable where students can offer and search for academic materials?
+- **Q7:** _Would you consider such a platform reliable where students can offer and search for academic materials?_
 - **Purpose:** Identify the opinion of the idea directly with the clients
 
-- **Q8:** What features or functions do you think would be essential for an academic resource-sharing platform to be effective and reliable?
+- **Q8:** _What features or functions do you think would be essential for an academic resource-sharing platform to be effective and reliable?_
 - **Purpose:** Gather information on which features the app will need to be useful
 
 ### Interview 6
@@ -232,10 +232,10 @@ David Santiago Suarez
 ### Interview 5
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |   |  | 
-| 2 |  |  |   |  | 
-| 3 |  |  |   |  | 
-| 4 |  |  |   |  | 
+| 1 | Students buy a lot of books for only one use and then throw them |  They waste a lot of money on articles they think have not great value in the future| They do it because they need the material for the class  | The students could be a mix of different majors and years | 
+| 2 | Students hardly find articles bran-new a good price for the class | For the students, it´s hard to find markets where they would find new material for classes |  They would like to buy second-hand material for their classes because is cheaper and easier to find this kind of articles | The students could be a mix of different majors and years | 
+| 3 | Students sometimes did not buy the right material for class | The students from the first years if they don´t find or could be able to buy the specific material for the class, they buy other options that are not viable for the course | They don´t know sometimes which brands could be useful for class if the first option of material is out from the market  | The students from first years from any major | 
+| 4 | Students don´t go to second-hand stores | They choose the typical material stores or mall to buy everything although it's more expensive | Because they think that is insecure to buy some material in cheaper stores  | The students from first years from any major | 
 
 ### Interview 6
 | Situation #  | What? | How? | Why? | Who? |
