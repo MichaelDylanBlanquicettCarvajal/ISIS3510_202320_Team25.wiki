@@ -177,7 +177,7 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 
 ### Interview 3
 - **Summary:**
-- **Complete interview:**
+- **Complete interview:** https://uniandes-my.sharepoint.com/:u:/g/personal/d_suarezp_uniandes_edu_co/EZTRXKOJ5g5IoJqBy6v7E-YBkef3QbI4oyLk_l0CxeBHkA?e=dhCa6u
 
 ### Interview 4
 - **Summary:**
