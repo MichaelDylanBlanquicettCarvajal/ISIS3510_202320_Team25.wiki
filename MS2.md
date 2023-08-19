@@ -60,14 +60,45 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 - **Interviewee:** Joan Sebastian Amaya
 
 #### Questions
-- **Q1:**
-- **Purpose:**
+- **Q1:** How often do you usually make expenses or money transactions in your daily life?
 
-- **Q2:**
-- **Purpose:**
+- **Purpose:** Understanding the frequency of financial transactions in the participant's daily routine.
 
-- **Q3:** 
-- **Purpose:**
+- **Q2:** What methods or tools are you currently using to track your expenses and income?
+
+- **Purpose:** Learning about the participant's current methods of financial tracking.
+
+- **Q3:** Have you used any application or software to track your expenses? If yes, which one and what do you like or dislike about it?
+
+- **Purpose:** Exploring the participant's experience with existing expense tracking solutions.
+
+- **Q4:** Have you encountered difficulties when trying to maintain a detailed record of your expenses across different accounts or sources of money?
+
+- **Purpose:** Understanding challenges related to managing and tracking expenses from various sources.
+
+- **Q5:** What features do you consider essential in an expense and income tracking application?
+
+- **Purpose:** Identifying the key functionalities that participants find crucial in such an app.
+
+- **Q6:** Have you come across any solutions that offer a combination of low cost and high quality for expense tracking, or do you feel that the available options are too expensive?
+
+- **Purpose:** Exploring the participant's experiences with cost-effective options in the market.
+
+- **Q7:** How do you believe a more detailed expense tracking could help you identify opportunities for savings and changes in your financial habits?
+
+- **Purpose:** Understanding the participant's perception of the benefits of meticulous expense tracking.
+
+- **Q8:** Have you ever experienced the frustration of not being able to easily access information about your expenses and financial transactions across different accounts?
+
+- **Purpose:** Exploring the participant's frustrations with current tracking methods.
+
+- **Q9:** In which specific situations do you think an expense tracking application would be particularly useful for you?
+
+- **Purpose:** Identifying scenarios where participants believe an expense tracking app would offer significant value.
+
+- **Q10:** Imagine an ideal expense tracking application: What specific features would you expect it to have in order to perfectly suit your needs?
+
+- **Purpose:** Gathering insights into the participant's vision of the ideal expense tracking app and its functionalities.
 
 ### Interview 3
 - **Problem:** Insufficient parking at Los Andes University leads to long wait times for users, especially students, who lack real-time information about availability and wait durations.
