@@ -265,7 +265,7 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 | 4 | A young person is trying to get some clues by using a tech forum about which steps to take to build a computer | He looks to be focus on all those posts that might be helpful | Despite know how to use digital devices, he does not have a extent knowledge about computers architecture | A middle age man that grew up using technology on a daily basis | 
 
 ### Interview 2
-Joan Sebastian Amaya
+Common Situations
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | People is asking in the stores for pc parts or entire pcs. | They look confused. Scared of being scammed. Surprised by the prices. |  They don’t know much of the topic. The sellers are trying to take advantage of their ignorance. | A teenager that needs a computer, with just 2 million COPs, is very confused and anxious. | 
