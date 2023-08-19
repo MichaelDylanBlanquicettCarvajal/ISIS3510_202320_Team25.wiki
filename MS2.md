@@ -60,14 +60,29 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 - **Interviewee:** Joan Sebastian Amaya
 
 #### Questions
-- **Q1:**
-- **Purpose:**
+- **Q1:**Have you ever thought about building a computer?
+- **Purpose:**Obtain a detailed aspect about the user
 
-- **Q2:**
-- **Purpose:**
+- **Q2:**If you wanted to build a PC right now, what kind of help would you get?
+- **Purpose:**Gather a more detailed aspect about assembling computers
 
-- **Q3:** 
-- **Purpose:**
+- **Q3:** If you need some kind of help, what or who would you turn to?
+- **Purpose:**To know if the user have a second option in the same situation.
+
+- **Q4:** Have you assembled any computer before?
+- **Purpose:**Verifying if the user already knows about assembling computers.
+
+- **Q5:** How was your experience?
+- **Purpose:**Gather information about the process of the user assembling a computer.
+
+- **Q6:** Why do you use that method?
+- **Purpose:**To get a general answer about why he selected that way and no others.
+
+- **Q7:**If you get offered an aplication to help you assembling a computer, would you use it?
+- **Purpose:**To ask directly if he can be a possible client.
+
+- **Q8:**What type of characteristics will convince you to use the application?
+- **Purpose:**Gather points of interest direct from the user.
 
 ### Interview 3
 - **Problem:** Insufficient parking at Los Andes University leads to long wait times for users, especially students, who lack real-time information about availability and wait durations.
