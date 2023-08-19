@@ -286,7 +286,7 @@ David Santiago Suarez
 ### Interview 6
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |   |  | 
+| 1 |The student is browsing through a local bookstore, carefully selecting textbooks and study guides for her architecture courses.|  |   |  | 
 | 2 |  |  |   |  | 
 | 3 |  |  |   |  | 
 | 4 |  |  |   |  | 
