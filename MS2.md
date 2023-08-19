@@ -268,10 +268,10 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 Joan Sebastian Amaya
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |   |  | 
-| 2 |  |  |   |  | 
-| 3 |  |  |   |  | 
-| 4 |  |  |   |  | 
+| 1 | People is asking in the stores for pc parts or entire pcs. | They look confused. Scared of being scammed. Surprised by the prices. |  They don’t know much of the topic. The sellers are trying to take advantage of their ignorance. | A teenager that needs a computer, with just 2 million COPs, is very confused and anxious. | 
+| 2 | A man is building a PC without any guide, just by himself. | He looks confused, staring at a component that he knows but doesn’t know how to install it. | He thinks that is enough with his knowledge about PC components, but it seems that it isn’t. | A young man that wanted a PC build by himself, very confident with himself didn’t ask for help and now doesn’t know what to do. | 
+| 3 | A man is arming a pc while navigating on the internet. | Is connecting the fang of the CPU to the board while looking a guide on the internet.  | He doesn’t know about building a pc. Fears damaging the components and search help. | A man that needs a desktop PC, bought some secondhand pieces, and doesn’t know if they are compatible. A stressful situation. | 
+| 4 | A Young man and lady are discussing about building a pc. | The young man is waving she a credit card, but she doesn’t see happy about it. | The guy is recommending her to buy more expensive PC components and she looks uncomfortable about that. | A Girl that wants a low budget PC ask his friend for advice, but he says that PC will not be the best and recommends buying more expensive components. Because she doesn’t know to much, is struggling to accept the cost. | 
 
 ### Interview 3
 David Santiago Suarez
