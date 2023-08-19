@@ -286,8 +286,7 @@ David Santiago Suarez
 ### Interview 6
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |The student is browsing through a local bookstore, carefully selecting textbooks and study guides for her architecture courses.|  |   |  | 
-| 2 |  |  |   |  | 
+| 1 |The student is browsing through a local bookstore, carefully selecting textbooks and study guides for her architecture courses|  She is engrossed in comparing different editions of the required books, flipping through pages to assess content relevance. She consults her syllabus to ensure she gets the correct materials |She is motivated by the need to excel in her studies and wants to have all the necessary resources at hand. She believes that having physical copies of the materials will help her better engage with the content| The student, being a dedicated and diligent learner, takes this task seriously to ensure she's well-prepared for her courses| 2 |  |  |   |  | 
 | 3 |  |  |   |  | 
 | 4 |  |  |   |  | 
 
