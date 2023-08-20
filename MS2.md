@@ -328,5 +328,5 @@ After a long discussion we decided to focus on problem #3 (Lack of a cheap/free 
 ## solution prototype video [Max 1 point] 
 
 - **Video:** 
-- **Mock-up:** 
+- **Mock-up:** https://www.figma.com/proto/scbr9mfEfBK7amgwjfVHgV/Untitled?type=design&node-id=1-4&t=7IzRlXxdz9sKoQuT-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4
 
