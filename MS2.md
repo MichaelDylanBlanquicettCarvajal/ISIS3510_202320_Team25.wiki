@@ -121,7 +121,7 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 - **Purpose:** Provide the interviewee an opportunity to add any additional information.
 
 ### Interview 4
-- **Problem:** Trying to assemble a computer without knowledge 
+- **Problem:** Lack of a cheap/free and high quality expense and income tracker
 - **Interviewer:** Juan Esteban Berdugo
 - **Interviewee:** Juliana Berdugo
 
