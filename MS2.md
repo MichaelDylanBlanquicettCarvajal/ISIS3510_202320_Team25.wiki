@@ -242,7 +242,7 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 - **Complete interview:** https://uniandes-my.sharepoint.com/:u:/g/personal/d_suarezp_uniandes_edu_co/EZTRXKOJ5g5IoJqBy6v7E-YBkef3QbI4oyLk_l0CxeBHkA?e=dhCa6u
 
 ### Interview 4
-- **Summary:**
+- **Summary:** 
 - **Complete interview:** https://uniandes-my.sharepoint.com/:u:/r/personal/je_berdugo10_uniandes_edu_co/Documents/MS2-%20Recording/Interview%204.m4a?csf=1&web=1&e=ytTYwC
 
 ### Interview 5
@@ -289,7 +289,7 @@ David Santiago Suarez
 | 1 | A young woman tracks her monthly expenses | Using the notes app on her phone | She wants to know how much money she spends | A young woman with economic responsabilities | 
 | 2 | A young woman cannot find an app that helps her to track her expenses | Looking in the app store | All the apps that she try, are not easy to use because the registration of the expense takes a lot of time  |  A young women that is triying to use the technology to improve her economy  | 
 | 3 | An adult needs information about his financial habits   | Through an easy way to record their income and expenses | To be able to make decisions taking into account their financial situation  | A young adult with access to technology looking to improve the way they manage their money | 
-| 4 |  |  |   |  | 
+| 4 |   |  |   |  | 
 
 ### Interview 5
 | Situation #  | What? | How? | Why? | Who? |
