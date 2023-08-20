@@ -2,6 +2,7 @@
 
 ***
 
+
 ## List of problems [Max 0 points] 
 
 ### Problem #1: 
@@ -312,6 +313,8 @@ David Santiago Suarez
 ### Journey map 1:
 
 ### Journey map 2:
+![JourneyMap](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/f50ed7d6-fd52-4fd4-8e03-e018610711a3)
+
 
 ## brainstorming process [Max 1 point] 
 
