@@ -250,11 +250,11 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/cu_perez_uniandes_edu_co/ESPs2
 
 ### Interview 5
 - **Summary:**
-- **Complete interview:** https://uniandes-my.sharepoint.com/:u:/r/personal/cu_perez_uniandes_edu_co/Documents/[Entrevista5.wav](https://uniandes-my.sharepoint.com/:u:/r/personal/cu_perez_uniandes_edu_co/Documents/Entrevista5.wav?csf=1&web=1&e=vBhN3K)?csf=1&web=1&e=vBhN3K
+- **Complete interview:** https://uniandes-my.sharepoint.com/:u:/g/personal/cu_perez_uniandes_edu_co/EaUFfSKjHOpJneCTdfcuS_IBRLcY_YLOoVvWEOTmioGfUQ?e=HKZ0IX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19
 
 ### Interview 6
 - **Summary:**
-- **Complete interview:** https://uniandes-my.sharepoint.com/:u:/r/personal/cu_perez_uniandes_edu_co/Documents/[Entrevista6.m4a](https://uniandes-my.sharepoint.com/:u:/r/personal/cu_perez_uniandes_edu_co/Documents/Entrevista6.m4a?csf=1&web=1&e=9pmtsr)?csf=1&web=1&e=9pmtsr
+- **Complete interview:** https://uniandes-my.sharepoint.com/:u:/g/personal/cu_perez_uniandes_edu_co/EZmB5lctgu1NvtOumdQZgVAB6BvO-w33MbjJtwIaBzHIoQ?e=ut8nSS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19
 
 ## Situations for interviews [Max 2 points] 
 
