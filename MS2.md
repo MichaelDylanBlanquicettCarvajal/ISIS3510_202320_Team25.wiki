@@ -327,5 +327,6 @@ After a long discussion we decided to focus on problem #3 (Lack of a cheap/free 
 
 ## solution prototype video [Max 1 point] 
 
-- **Link:** 
+- **Video:** 
+- **Mock-up:** 
 
