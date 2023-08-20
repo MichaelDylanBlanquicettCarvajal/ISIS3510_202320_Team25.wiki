@@ -286,8 +286,8 @@ David Santiago Suarez
 ### Interview 4
 | Situation #  | What? | How? | Why? | Who? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |   |  | 
-| 2 |  |  |   |  | 
+| 1 | A young woman tracks her monthly expenses | Using the notes app on her phone | She wants to know how much money she spends | A younbg woman with economic responsabilities | 
+| 2 | A young woman cannot find an app that helps her to track her expenses | Looking in the app store | All the apps that she try, are not easy to use because the registration of the expense takes a lot of time  |  A young women that is triying to use the technology to improve her economy  | 
 | 3 |  |  |   |  | 
 | 4 |  |  |   |  | 
 
