@@ -1,13 +1,11 @@
-![WhatsApp Image 2023-08-08 at 9 55 02 AM](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/0b5c1aa0-eb45-42bb-b101-284e3de49f9f)
-
 # Detailed Description
 
-## Brainstorming Process
+## Brainstorming Process [Max 1 point] 
 
-## The Decision Process
+## The Decision Process [Max 1 point] 
 
-## Empathy Maps
+## Empathy Maps [Max 2 point] 
 
-## Personas
+## Personas [Max 3 point] 
 
-## Solution description
+## Solution description [Max 3 point] 
