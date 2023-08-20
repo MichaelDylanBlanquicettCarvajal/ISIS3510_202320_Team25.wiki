@@ -315,6 +315,11 @@ David Santiago Suarez
 
 ## brainstorming process [Max 1 point] 
 
+After a long discussion we decided to focus on problem #3 (Lack of a cheap/free and high quality expense and income tracker). On the image below is shown all the possible solution approaches that the team come up with:
+
+![974e41ad-834a-4266-864e-7d1d2cc2358e](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/910ea7d7-325a-4486-973f-c3d45a926a89)
+
+
 ## solution prototype video [Max 1 point] 
 
 - **Link:** 
