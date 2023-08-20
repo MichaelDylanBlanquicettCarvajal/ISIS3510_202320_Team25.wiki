@@ -311,6 +311,8 @@ David Santiago Suarez
 ## Journey maps [Max 2 point] 
 
 ### Journey map 1:
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/03f30708-d930-4f62-b42d-88f7c61d1bb2)
+
 
 ### Journey map 2:
 ![JourneyMap](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/f50ed7d6-fd52-4fd4-8e03-e018610711a3)
