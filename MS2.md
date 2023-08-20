@@ -242,7 +242,7 @@ In addition, the monitoring of expenses allows finding possibilities for savings
 - **Complete interview:** https://uniandes-my.sharepoint.com/:u:/g/personal/d_suarezp_uniandes_edu_co/EZTRXKOJ5g5IoJqBy6v7E-YBkef3QbI4oyLk_l0CxeBHkA?e=dhCa6u
 
 ### Interview 4
-- **Summary:** https://uniandes-my.sharepoint.com/:u:/r/personal/je_berdugo10_uniandes_edu_co/Documents/MS2-%20Recording/[summary.m4a](https://uniandes-my.sharepoint.com/:u:/r/personal/je_berdugo10_uniandes_edu_co/Documents/MS2-%20Recording/summary.m4a?csf=1&web=1&e=dIat6n)?csf=1&web=1&e=dIat6n
+- **Summary:** https://uniandes-my.sharepoint.com/:u:/r/personal/je_berdugo10_uniandes_edu_co/Documents/MS2-%20Recording/summary.m4a?csf=1&web=1&e=dIat6n
 - **Complete interview:** https://uniandes-my.sharepoint.com/:u:/r/personal/je_berdugo10_uniandes_edu_co/Documents/MS2-%20Recording/Interview%204.m4a?csf=1&web=1&e=ytTYwC
 
 ### Interview 5
