@@ -27,8 +27,7 @@
 
 ### Persona #1 (Juan Sebastian)
 
-![MS3 - Persona](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/66a3d51f-4956-4042-bb41-3c69ee0c5fcc)
-
+![MS3 - Persona](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/a4e93264-932e-4a8f-ab3e-0aff0bf46ec5)
 
 ### Persona #2 (Micheal)
 
