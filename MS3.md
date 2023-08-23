@@ -12,6 +12,9 @@
 
 ### Empathy Map #1 (Juan Sebastian)
 
+<img width="551" alt="empathy map" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/1f311b3d-d816-4009-8c19-4d0df3e749a5">
+
+
 ### Empathy Map #2 (Cesar)
 
 ### Empathy Map #3 (Juan Verdugo)
