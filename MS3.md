@@ -36,6 +36,7 @@ The following empathy map is centered around a driven female entrepreneur. She's
 
 ### Persona #3 (Cesar)
 
-### Persona #4 (David)
+### Persona #4 - Small Business Owner (David)
+![Untitled Diagram drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/ae8c8de2-8f5c-41db-b332-de8cdee366b6)
 
 ## Solution description [Max 3 point] (Juan Verdugo)
