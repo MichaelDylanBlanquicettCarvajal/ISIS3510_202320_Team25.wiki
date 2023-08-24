@@ -20,6 +20,9 @@
 ### Empathy Map #3 (Juan Verdugo)
 
 ### Empathy Map #4 (David)
+The following empathy map is centered around a driven female entrepreneur. She's seeking a financial tool that can keep her personal and business expenses separate, allowing her to navigate her finances with clarity and confidence.
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/bd2c7e0c-9490-49a3-8eed-17eed2e95178)
 
 ### Empathy Map #5 (Michael)
 
@@ -34,8 +37,5 @@
 ### Persona #3 (Cesar)
 
 ### Persona #4 (David)
-The following empathy map is centered around a driven female entrepreneur. She's seeking a financial tool that can keep her personal and business expenses separate, allowing her to navigate her finances with clarity and confidence.
-
-![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/bd2c7e0c-9490-49a3-8eed-17eed2e95178)
 
 ## Solution description [Max 3 point] (Juan Verdugo)
