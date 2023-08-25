@@ -12,6 +12,8 @@
 
 ### Empathy Map #1 (Juan Sebastian)
 
+The present empathy map is developed for a young man, who is looking to save money to buy a new apartment and maybe to start his own business.
+
 <img width="551" alt="empathy map" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/1f311b3d-d816-4009-8c19-4d0df3e749a5">
 
 
