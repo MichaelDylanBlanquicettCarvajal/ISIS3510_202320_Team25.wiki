@@ -67,6 +67,8 @@ The following empathy map is centered around a driven female entrepreneur. She's
 
 ### Empathy Map #5 (Michael)
 The following empathy map is centered in a student with a school debt, that needs to controlate his expenses and save much money as possible, so he can have a minimun comfortable life style.
+![Untitled_2023-08-25_22-57-29](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/55f7e01d-28a4-4023-832a-3adf957a8d5a)
+
 ## Personas [Max 3 point] 
 
 ### Persona #1 (Juan Sebastian)
