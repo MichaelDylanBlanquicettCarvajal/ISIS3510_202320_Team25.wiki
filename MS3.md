@@ -1,6 +1,33 @@
 # Detailed Description
 
 ## Brainstorming Process [Max 1 point]
+We meet each other during a Zoom call. Where we did follow a Moscow method for the brain storming.
+
+Must Have:
+
+- Expense Tracking: Users must be able to input and categorize their expenses accurately.
+- Income Tracking: The app must provide a way to record various sources of income.
+- Insights Dashboard: A comprehensive dashboard that displays monthly income, expenses, and savings insights is essential.
+- Data Security: High-level data security measures must be implemented to protect users' financial information.
+
+Should Have:
+
+- Budgeting: The app should include budgeting tools to help users manage their finances better.
+- Visualizations: Visual representations such as graphs and charts should be provided to illustrate spending patterns and trends.
+- Notification System: A notification system should remind users of upcoming bill payments, expenses, and important financial milestones.
+- Customizable Reports: Users should have the option to generate and customize downloadable financial reports for their records.
+
+Could Have:
+
+- Receipt Capture: The app could offer the capability to capture and store expense receipts for reference.
+- Expense Trends: Providing insights into expense trends across different categories could enhance the user experience.
+- Savings Goals: Including a feature for users to set and track savings goals would be valuable.
+- Integration with Banks: An optional integration with users' bank accounts could automate expense tracking.
+
+Won't Have:
+
+- Advanced Investment Tracking: Complex investment tracking and portfolio management functionalities won't be part of the initial app version.
+- Tax Filing Support: Detailed tax filing assistance won't be included in the core app. 
 
 
 
