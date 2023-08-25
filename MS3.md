@@ -32,7 +32,7 @@ The following empathy map is centered around a driven female entrepreneur. She's
 
 ### Persona #1 (Juan Sebastian)
 
-![MS3 - Persona](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/a4e93264-932e-4a8f-ab3e-0aff0bf46ec5)
+![MS3 - Persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/f14be4ee-0c9a-4521-939e-c2b8366d1ff9)
 
 ### Persona #2 (Micheal)
 
