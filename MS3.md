@@ -78,6 +78,8 @@ The following empathy map is centered in a student with a school debt, that need
 
 
 ### Persona #3 (Cesar)
+![Persona 3](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/87c062f2-d9e9-4b35-84b2-e45071562861)
+
 
 ### Persona #4 - Small Business Owner (David)
 ![Untitled Diagram drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/ae8c8de2-8f5c-41db-b332-de8cdee366b6)
