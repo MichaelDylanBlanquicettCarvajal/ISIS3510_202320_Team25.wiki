@@ -1,6 +1,7 @@
 # Detailed Description
 
-## Brainstorming Process [Max 1 point] (Mateo)
+## Brainstorming Process [Max 1 point]
+
 
 
 
