@@ -5,8 +5,15 @@
 
 
 
-## The Decision Process [Max 1 point] (Mateo)
 
+## The Decision Process [Max 1 point]
+After a long discussion we decided to focus on problem #3 (Lack of a cheap/free and high quality expense and income tracker). During the process of generating new ideas we take into account the divergence-convergence pattern, which was seen on class time. Also the interviews were analysed and empathized with the users in order to find out which solution was the one that suited best their interest. On the image below is shown all the possible solution approaches that the team come up with:
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/c7ab2028-1fb4-46ad-8ee5-3aece2bcd1d5)
+
+once everyone exposed their views on the issue we did a survey to decide which problem we were going to choose. 
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/9c5fc3dc-9721-44f1-a247-7ce6ef546556)
 
 
 ## Empathy Maps [Max 2 point] 
