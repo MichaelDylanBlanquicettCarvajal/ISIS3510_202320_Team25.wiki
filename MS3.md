@@ -53,6 +53,10 @@ The present empathy map is developed for a young man, who is looking to save mon
 
 
 ### Empathy Map #2 (Cesar)
+The present empathy is developed for a young lady, who has just got her first job, she lives alone and,  she wants to keep her outcomes in order to have good financial control because is the first time that she is on his own 
+
+![Empathy Map_page-0001](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/b12cf083-f943-48fc-b224-827c80320cb5)
+
 
 ### Empathy Map #3 (Juan Verdugo)
 
