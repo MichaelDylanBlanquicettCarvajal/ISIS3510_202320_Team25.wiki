@@ -94,13 +94,13 @@ The following empathy map is centered in a student with a school debt, that need
 
 ## Solution description [Max 3 point] (Juan Berdugo)
 
-The mobile app addresses the challenge of creating a modern, affordable, and high-quality income and expense tracker by providing users with an easy-to-use platform to seamlessly record, manage, and analyze their financial activities. It allows users to integrate multiple accounts, track expenses and income in real time, and generate comprehensive reports. It will also allow users to have individual and group budgets so that they can manage savings in all situations of their lives. The app will seek to have several features that will allow users to gain better control over their finances, manage their savings, identify cost-saving opportunities, and make informed decisions to improve their financial habits. These features that the application will have are:
+The mobile app addresses the challenge of creating a modern, affordable, and high-quality income and expense tracker by providing users with an easy-to-use platform to record, manage, and analyze their financial activities. It will allow users to integrate multiple accounts, track expenses and income in real time, and generate comprehensive reports. It will also allow users to have individual and group budgets so that they can manage savings in all situations of their lives. The app will seek to have several features that will allow users to gain better control over their finances, manage their savings, identify cost-saving opportunities, and make informed decisions to improve their financial habits. These features that the application will have are:
 * Expense and Income Tracking: Users can easily enter their expenses and income, ensuring a complete financial record.
-* Multiple Account Integration – The app allows users to link multiple accounts for centralized financial management.
-* Categorized Entries – Users can assign categories to each expense and income, aiding in effective analysis.
+* Multiple Account Integration: The app allows users to link multiple accounts for centralized financial management.
+* Categorized Entries: Users can assign categories to each expense and income, aiding in effective analysis.
 * Real-time calculations: The application provides updated balance calculations in different accounts.
 * Detailed Reports: Users can generate detailed reports and summaries to understand their financial trends.
-* Budgeting Tools – The app supports budgeting and helps users set spending limits and savings goals.
+* Budgeting Tools: The app supports budgeting and helps users set spending limits and savings goals.
 * Notifications and reminders: users receive alerts for upcoming payments, which guarantees timely management.
 * Data security: Strong security measures guarantee the confidentiality of users' financial information.
 * Information and recommendations: The application offers information on financial patterns and suggests possible savings strategies.
