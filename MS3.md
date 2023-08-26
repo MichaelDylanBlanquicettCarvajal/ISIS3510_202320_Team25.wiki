@@ -59,11 +59,14 @@ The present empathy is developed for a young lady, who has just got her first jo
 
 
 ### Empathy Map #3 (Juan Verdugo)
+The following empathy map is centered around a middle age man that works as a freelancer. He is trying to control his finances because he does not earn the same money every month but he has some expenses that he must cover every month and he needs to organize himself.
+
+
 
 ### Empathy Map #4 (David)
 The following empathy map is centered around a driven female entrepreneur. She's seeking a financial tool that can keep her personal and business expenses separate, allowing her to navigate her finances with clarity and confidence.
 
-![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/bd2c7e0c-9490-49a3-8eed-17eed2e95178)
+![Untitled_2023-08-26_04-30-20](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/6eea8fc5-1d20-4f84-913e-a5aff2f808ef)
 
 ### Empathy Map #5 (Michael)
 The following empathy map is centered in a student with a school debt, that needs to controlate his expenses and save much money as possible, so he can have a minimun comfortable life style.
