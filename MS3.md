@@ -77,19 +77,21 @@ The following empathy map is centered in a student with a school debt, that need
 ## Personas [Max 3 point] 
 
 ### Persona #1 - Full-Time Worker (Juan Sebastian)
-
+The "Full-Time Worker" persona represents someone who is employed on a full-time basis, dedicating their working hours to their job role within a company or organization.
 ![MS3 - Persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b28b6a34-1edf-4d1f-aa86-056a718da5a0)
 
 ### Persona #2 - University Student (Micheal)
-
+The "University Student" persona denotes a person who is currently enrolled in a university or college, pursuing higher education to attain academic and career goals.
 ![persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/079c5ed5-1c75-4b2d-9db8-bd378371c795)
 
 
 ### Persona #3 - Rookie Employee (Cesar)
+The "Rookie Employee" persona describes a new and inexperienced worker who has recently started their first job and is in the initial stages of their professional career.
 ![Persona 3](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/87c062f2-d9e9-4b35-84b2-e45071562861)
 
 
 ### Persona #4 - Small Business Owner (David)
+The "Small business owner" persona refers to an individual who operates a small business and is responsible for its day-to-day operations and growth.
 ![Untitled Diagram drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/ae8c8de2-8f5c-41db-b332-de8cdee366b6)
 
 ## Solution description [Max 3 point] (Juan Berdugo)
