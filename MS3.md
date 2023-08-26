@@ -77,6 +77,7 @@ The following empathy map is centered in a student with a school debt, that need
 
 ### Persona #2 (Micheal)
 
+![persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/079c5ed5-1c75-4b2d-9db8-bd378371c795)
 
 
 ### Persona #3 (Cesar)
