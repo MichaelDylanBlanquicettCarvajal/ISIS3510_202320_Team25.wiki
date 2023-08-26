@@ -58,9 +58,11 @@ The present empathy is developed for a young lady, who has just got her first jo
 ![Empathy Map_page-0001](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/b12cf083-f943-48fc-b224-827c80320cb5)
 
 
-### Empathy Map #3 (Juan Verdugo)
+### Empathy Map #3 (Juan Berdugo)
 The following empathy map is centered around a middle age man that works as a freelancer. He is trying to control his finances because he does not earn the same money every month but he has some expenses that he must cover every month and he needs to organize himself.
 
+
+![Untitled_2023-08-26_04-30-20](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/8f4342df-60b0-4324-af6d-2bba04f8496e)
 
 
 ### Empathy Map #4 (David)
