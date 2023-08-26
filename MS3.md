@@ -68,7 +68,7 @@ The following empathy map is centered around a middle age man that works as a fr
 ### Empathy Map #4 (David)
 The following empathy map is centered around a driven female entrepreneur. She's seeking a financial tool that can keep her personal and business expenses separate, allowing her to navigate her finances with clarity and confidence.
 
-![Untitled_2023-08-26_04-30-20](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/6eea8fc5-1d20-4f84-913e-a5aff2f808ef)
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/bd2c7e0c-9490-49a3-8eed-17eed2e95178)
 
 ### Empathy Map #5 (Michael)
 The following empathy map is centered in a student with a school debt, that needs to controlate his expenses and save much money as possible, so he can have a minimun comfortable life style.
@@ -76,16 +76,16 @@ The following empathy map is centered in a student with a school debt, that need
 
 ## Personas [Max 3 point] 
 
-### Persona #1 (Juan Sebastian)
+### Persona #1 - Full-Time Worker (Juan Sebastian)
 
 ![MS3 - Persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b28b6a34-1edf-4d1f-aa86-056a718da5a0)
 
-### Persona #2 (Micheal)
+### Persona #2 - University Student (Micheal)
 
 ![persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/079c5ed5-1c75-4b2d-9db8-bd378371c795)
 
 
-### Persona #3 (Cesar)
+### Persona #3 - Rookie Employee (Cesar)
 ![Persona 3](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/87c062f2-d9e9-4b35-84b2-e45071562861)
 
 
