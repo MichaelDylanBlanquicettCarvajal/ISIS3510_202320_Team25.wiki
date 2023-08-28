@@ -9,6 +9,18 @@
 ## Analytics persona [Max 1 points] 
 
 ## Problems-Alternative-Solutions [Max 2 points] 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
 ## Context Canvas [Max 3 points] 
 
