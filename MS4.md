@@ -4,7 +4,7 @@
 
 * **Problem:** We are always moving money, so it is important to have a means of record that allows us to keep track of what we spend. Also, while banking and digital account applications do their own expense tracking, there is a need for a medium that integrates all possible media or accounts.
 
-* **Solution: **
+* **Solution:** The mobile app addresses the challenge of creating a modern, affordable, and high-quality income and expense tracker by providing users with an easy-to-use platform to record, manage, and analyze their financial activities. It will allow users to integrate multiple accounts, have individual and group budgets, track expenses and income in real time, and generate comprehensive reports.
 
 ## Analytics persona [Max 1 points] 
 
