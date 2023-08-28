@@ -2,9 +2,9 @@
 
 ## Problem and solution [Max 0 points] 
 
-* ### Problem:
+* ### Problem: We are always moving money, so it is important to have a means of record that allows us to keep track of what we spend. Also, while banking and digital account applications do their own expense tracking, there is a need for a medium that integrates all possible media or accounts.
 
-* ### Solution
+* ### Solution: 
 
 ## Analytics persona [Max 1 points] 
 
