@@ -21,6 +21,8 @@
 | 8 |  |
 | 9 |  |
 | 10 |  |     
+| 11 |  |
+| 12 |  |  
 
 ## Context Canvas [Max 3 points] 
 
