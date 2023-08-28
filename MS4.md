@@ -2,9 +2,9 @@
 
 ## Problem and solution
 
-### * Problem:
+###* Problem:
 
-### * Solution
+###* Solution
 
 ## Analytics persona
 
