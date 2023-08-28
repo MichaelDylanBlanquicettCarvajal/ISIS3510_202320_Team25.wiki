@@ -1,18 +1,18 @@
 # MS4 - Detailed description
 
-## Problem and solution
+## Problem and solution [Max 0 points] 
 
 * ### Problem:
 
 * ### Solution
 
-## Analytics persona
+## Analytics persona [Max 1 points] 
 
-## Problems-Alternative-Solutions 
+## Problems-Alternative-Solutions [Max 2 points] 
 
-## Context Canvas
+## Context Canvas [Max 3 points] 
 
-## Business questions
+## Business questions [Max 3 points] 
 
 ### Type 1
 * 
@@ -34,4 +34,4 @@
 ### Type 5
 *
 
-## VD Map
+## VD Map [Max 1 points] 
