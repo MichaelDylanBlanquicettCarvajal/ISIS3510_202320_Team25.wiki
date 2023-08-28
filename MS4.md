@@ -9,7 +9,7 @@
 ## Analytics persona [Max 1 points] 
 
 ## Problems-Alternative-Solutions [Max 2 points] 
-| # PAS  | Problem | Alternative | Solution °
+| # PAS  | Problem | Alternative | Solution |
 | ------------- | ------------- | ------------- | ------------- |
 | 1 |  |  |  |
 | 2 |  |  |  |
