@@ -9,20 +9,20 @@
 ## Analytics persona [Max 1 points] 
 
 ## Problems-Alternative-Solutions [Max 2 points] 
-| # PAS  | Description |  
-| ------------- | ------------- |
-| 1 |  | 
-| 2 |  |
-| 3 |  |
-| 4 |  |
-| 5 |  | 
-| 6 |  |
-| 7 |  |
-| 8 |  |
-| 9 |  |
-| 10 |  |     
-| 11 |  |
-| 12 |  |  
+| # PAS  | Problem | Alternative | Solution °
+| ------------- | ------------- | ------------- | ------------- |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
+| 5 |  |  |  |
+| 6 |  |  |  |
+| 7 |  |  |  |
+| 8 |  |  |  |
+| 9 |  |  |  |
+| 10 |  |  |  |    
+| 11 |  |  |  |
+| 12 |  |  |  |
 
 ## Context Canvas [Max 3 points] 
 
