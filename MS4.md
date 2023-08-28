@@ -1,1 +1,37 @@
-![WhatsApp Image 2023-08-08 at 9 55 02 AM](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/d8ebb264-d298-42a9-b182-68b2bbb2aa18)
+# MS4 - Detailed description
+
+## Problem and solution
+
+### * Problem:
+
+### * Solution
+
+## Analytics persona
+
+## Problems-Alternative-Solutions 
+
+## Context Canvas
+
+## Business questions
+
+### Type 1
+* 
+
+### Type 2
+* 
+* 
+* 
+* 
+
+### Type 3
+*
+*
+*
+
+### Type 4
+*
+
+### Type 5
+*
+
+## VD Map
