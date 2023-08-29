@@ -8,6 +8,8 @@
 
 ## Analytics persona [Max 1 points] 
 
+A analytics persona is someone who would benefit himself/their company from knowing whatthe analytics engine can produce
+
 ![Analytics persona - MS4 drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/3402d488-e02e-4748-87de-119fb166884f)
 
 
