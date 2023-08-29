@@ -8,6 +8,9 @@
 
 ## Analytics persona [Max 1 points] 
 
+![Analytics persona - MS4 drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/3402d488-e02e-4748-87de-119fb166884f)
+
+
 ## Problems-Alternative-Solutions [Max 2 points] 
 | # PAS  | Problem | Alternative | Solution |
 | ------------- | ------------- | ------------- | ------------- |
