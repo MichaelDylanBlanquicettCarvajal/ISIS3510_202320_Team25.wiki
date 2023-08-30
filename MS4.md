@@ -16,8 +16,8 @@ A analytics persona is someone who would benefit himself/their company from know
 ## Problems-Alternative-Solutions [Max 2 points] 
 | # PAS  | Problem | Alternative | Solution |
 | ------------- | ------------- | ------------- | ------------- |
-| 1 |  |  |  |
-| 2 |  |  |  |
+| 1 | A particular individual has difficulty identifying all the transactions he/she performs on a monthly basis. | Each month, manually review bank statements and receipts on hand to identify each transaction. | Our app it will allow users to registers all transactions including income sources and expenses in order to have all the information in just one place.|
+| 2 | A person wants to know more about how much he/she spends on food, rent, transportation, entertainment and so on. | One option might be to write down payments by hand and at the end of that month add up all expenses by category. | The application to develop will include a pie chart showing expenses proportion by category. Also, it would be possible to know how much have someone spent in a certain category month by month. |
 | 3 |  |  |  |
 | 4 |  |  |  |
 | 5 |  |  |  |
