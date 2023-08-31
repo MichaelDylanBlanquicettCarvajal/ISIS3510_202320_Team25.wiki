@@ -41,12 +41,17 @@ This question helps us to know how we can improve the loading page when the user
 
 ### Type 2
 * How many times does the user accomplish his/her goals on the “Goals” option from the app?
-
 This question will help us to decide if we need to make a list of options as goals for the users so they can use them as advice so we can improve their experience in the app to avoid frustration.
 
-* 
-* 
-* 
+* Is the user's recent spending on dining out consistent with their budget goals for this category?
+This information will enable us to provide users with a notification or alert if their dining expenses are exceeding the allocated budget. This assists users in making informed decisions about their spending habits. The same applies to the other categories.
+
+* Is the user making progress towards their monthly savings goal?
+This data will empower us to send users timely notifications or alerts if they are not making sufficient progress towards their monthly savings goal. By providing them with actionable insights, users can proactively adjust their saving strategies, fostering a greater sense of financial control and accomplishment.
+
+* Is the user's spending significantly higher this month compared to previous months?
+This question aims to provide users with awareness of their increased spending patterns.
+
 
 ### Type 3
 * How many times do the tags are used when the user writes an expense or income?
@@ -57,7 +62,9 @@ This question will help us to decide if the tags are enough attractive for the u
 
 This question will help us to decide if it’s necessary to implement a guide to help the user control his/her finances and accomplish his/her goals in the app
 
-*
+* Among the various expense categories available, which ones are rarely used by users in an average week?
+
+This question will provide insights into which expense categories users find less relevant. The data gathered can help in making informed decisions about potentially removing or modifying these categories to streamline the app's interface and improve user experience.
 
 ### Type 4
 * We are in the financial business to help the user to control his/her expenses. Which are the companies that offer great financial features as lends or credit cards in the geographic area of the user?	
@@ -66,6 +73,8 @@ This question will help us if it’s possible to work with other companies to of
 
 
 ### Type 5
-*
+* Are there particular expense categories in which users consistently exceed their budget during specific months, even when comparing these trends to previous years?
+
+This question falls under feature analysis (Type 3) and benefits from data (Type 4). By identifying patterns of overspending in specific categories over time, we can enhance the app's insights and recommendations. Additionally, this information holds potential value for third-party companies seeking consumer behavior trends for targeted marketing or product offerings, aligning with Type 4 objectives.
 
 ## VD Map [Max 1 points] 
