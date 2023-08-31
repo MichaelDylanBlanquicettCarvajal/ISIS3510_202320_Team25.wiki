@@ -41,15 +41,19 @@ This question helps us to know how we can improve the loading page when the user
 
 ### Type 2
 * How many times does the user accomplish his/her goals on the “Goals” option from the app?
+
 This question will help us to decide if we need to make a list of options as goals for the users so they can use them as advice so we can improve their experience in the app to avoid frustration.
 
 * Is the user's recent spending on dining out consistent with their budget goals for this category?
+
 This information will enable us to provide users with a notification or alert if their dining expenses are exceeding the allocated budget. This assists users in making informed decisions about their spending habits. The same applies to the other categories.
 
 * Is the user making progress towards their monthly savings goal?
+
 This data will empower us to send users timely notifications or alerts if they are not making sufficient progress towards their monthly savings goal. By providing them with actionable insights, users can proactively adjust their saving strategies, fostering a greater sense of financial control and accomplishment.
 
 * Is the user's spending significantly higher this month compared to previous months?
+
 This question aims to provide users with awareness of their increased spending patterns.
 
 
