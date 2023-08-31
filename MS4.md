@@ -34,21 +34,31 @@ A analytics persona is someone who would benefit himself/their company from know
 ## Business questions [Max 3 points] 
 
 ### Type 1
-* 
+* How much memory do we need to load the expenses from 1 month in the option “history” in a period without crashing the app?
+This question helps us to know how we can improve the loading page when the user wants to see his/her history and it does not crash because of too many items.
+
 
 ### Type 2
-* 
+* How many times does the user accomplish his/her goals on the “Goals” option from the app?
+This question will help us to decide if we need to make a list of options as goals for the users so they can use them as an advice so we can improve their experience in the app to avoid frustration.
+
 * 
 * 
 * 
 
 ### Type 3
-*
-*
+*How many times does the tags are used when the user write and expense or income?
+This question will help us to decide if the tags are enough attractive for the user to use or we need to change something to help the user categorize their expenses.
+
+*How many days does the user has a negative balance?
+This question will help us to decide if it’s necessary to implement a guide to help the user to control his/her finances and accomplish his/her goals in the app
+
 *
 
 ### Type 4
-*
+*We are in the financial business to help the user to control his/her expenses. Which are the companies that offer great financial features as lends or credits card in the geographic area of the user?	
+This question will help us if it’s viables to work with other companies to offer great opportunities to the users that accomplish their goals in the app
+
 
 ### Type 5
 *
