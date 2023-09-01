@@ -25,9 +25,9 @@ A analytics persona is someone who would benefit himself/their company from know
 | 7 | Difficulty in keeping track of irregular or occasional expenses | Attempt to remember and manually record occasional expenses, which can lead to missed or inaccurate data |  Integrate a feature that allows users to quickly log irregular expenses as they occur, ensuring a comprehensive overview of their financial activities |
 | 8 | Users often struggle to maintain a clear overview of their overall financial health | Rely on mental calculations or sporadic manual tracking to assess financial well-being | Incorporate a dashboard in the app that provides an instant snapshot of users' financial status, including total income, expenses, savings, and debts |
 | 9 | Difficulty in splitting expenses and managing shared budgets among friends or family | Communicate and calculate shared expenses manually or through separate platforms, which can be time-consuming and prone to errors | Implement a collaborative budgeting feature that allows users to split expenses, track contributions, and manage shared budgets seamlessly within the app |
-| 10 | Users find it challenging to save for specific goals or events | Rely on traditional savings methods without a clear tracking mechanism | Integrate a goal-based savings tool that lets users set specific financial goals and allocate funds toward those goals, tracking progress and providing motivation. |    
-| 11 |  |  |  |
-| 12 |  |  |  |
+| 10 | Users find it challenging to save for specific goals or events | Rely on traditional savings methods without a clear tracking mechanism | Integrate a goal-based savings tool that lets users set specific financial goals and allocate funds toward those goals, tracking progress and providing motivation. |   
+|11 | Users struggle to remember to input their daily transactions regularly, leading to incomplete financial records. | They attempt to recall expenses later, which can result in inaccuracies and missed entries. | Develop a feature that sends daily reminders to users to input their expenses and income, ensuring that financial records are always up-to-date and accurate.
+|12 | Users often overlook potential opportunities to invest or grow their savings due to a lack of knowledge or awareness. | Some users may rely on limited information or advice from friends. | Implement an educational module within the app that provides users with investment tips, guides, and opportunities. Offer resources to help users make informed decisions about growing their savings and investing wisely. |
 
 ## Context Canvas [Max 3 points] 
 
@@ -71,9 +71,9 @@ This question will help us to decide if it’s necessary to implement a guide to
 This question will provide insights into which expense categories users find less relevant. The data gathered can help in making informed decisions about potentially removing or modifying these categories to streamline the app's interface and improve user experience.
 
 ### Type 4
-* We are in the financial business to help the user to control his/her expenses. What are the main categories in which people spends their money in a month?
+* We are in the financial business to help the user to control his/her expenses. What are the products that the users consume the most according to their expenses in a month?
 
-This question will help us to understand the financial habits in order to offer them different products according to their habitual expenses.
+This question will help us to understand the financial habits in order to offer the users different products according to their habitual expenses.
 
 
 ### Type 5
