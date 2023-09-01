@@ -71,9 +71,9 @@ This question will help us to decide if it’s necessary to implement a guide to
 This question will provide insights into which expense categories users find less relevant. The data gathered can help in making informed decisions about potentially removing or modifying these categories to streamline the app's interface and improve user experience.
 
 ### Type 4
-* We are in the financial business to help the user to control his/her expenses. Which are the companies that offer great financial features as lends or credit cards in the geographic area of the user?	
+* We are in the financial business to help the user to control his/her expenses. What are the main categories in which people spends their money in a month?
 
-This question will help us if it’s possible to work with other companies to offer great opportunities to the users that accomplish their goals in the app
+This question will help us to understand the financial habits in order to offer them different products according to their habitual expenses.
 
 
 ### Type 5
