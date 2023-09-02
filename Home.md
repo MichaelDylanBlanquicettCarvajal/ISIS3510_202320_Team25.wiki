@@ -13,8 +13,18 @@ David Santiago Suarez Pulido - dsuarezp - https://github.com/dsuarezp/
 
 Mateo Martinez Peñalosa - mateomp999 - https://github.com/mateomp999/
 
-## Sprint 1
+## SPRINT 1
 ### [MS1](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS1)
 ### [MS2](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS2)
 ### [MS3](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS3)
 ### [MS4](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS4)
+### [Sprint 1](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/Sprint 1)
+
+
+## SPRINT 2
+
+
+## SPRINT 3
+
+
+## SPRINT 4
