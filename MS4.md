@@ -31,6 +31,9 @@ A analytics persona is someone who would benefit himself/their company from know
 
 ## Context Canvas [Max 3 points] 
 
+![Diagrama sin título drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/4a56a783-e627-4edd-a1a1-9035859df23d)
+
+
 ## Business questions [Max 3 points] 
 
 ### Type 1
