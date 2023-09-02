@@ -82,3 +82,4 @@ This question will help us to understand the financial habits in order to offer 
 This question falls under feature analysis (Type 3) and benefits from data (Type 4). By identifying patterns of overspending in specific categories over time, we can enhance the app's insights and recommendations. Additionally, this information holds potential value for third-party companies seeking consumer behavior trends for targeted marketing or product offerings, aligning with Type 4 objectives.
 
 ## VD Map [Max 1 points] 
+![VDMap](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/6ab1354c-9463-4780-8f44-99dbdac21d92)
