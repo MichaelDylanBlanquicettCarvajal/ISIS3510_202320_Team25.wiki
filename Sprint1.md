@@ -79,6 +79,7 @@
 ## 8. Functional Scenarios (FS) [Max 5 points] 
 
 | # | User action  | System response | Execution context |  
+| ------------- |  -------------  | ------------- | ------------- |  
 | 1 |               |                    |                        |                                
 | 2 |               |                    |                        |                 
 | 3 |               |                    |                        |                      
@@ -96,6 +97,7 @@
 ## 9. Quality Scenarios (QS) [Max 5 points] 
 
 | # | Scenario Name  | Quality attribute | App status and context | Changes in the context | System reaction |  
+| ------------- |  -------------  | ------------- | ------------- |  ------------- | ------------- |
 | 1 |               |                    |                        |                        |                 |           
 | 2 |               |                    |                        |                        |                 |  
 | 3 |               |                    |                        |                        |                 |  
