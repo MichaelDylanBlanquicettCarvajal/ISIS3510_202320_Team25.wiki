@@ -4,14 +4,29 @@
 
 ### 1.1 Selected Problem
 
-### 1.2 Proposed Solution
+### **1.2 Proposed Solution:** The mobile app addresses the challenge of creating a modern, affordable, and high-quality income and expense tracker by providing users with an easy-to-use platform to record, manage, and analyze their financial activities. It will allow users to integrate multiple accounts, have individual and group budgets, track expenses and income in real time, and generate comprehensive reports.
 
 ### 1.3 Revenue Model
+
 
 ### 1.4 Value Proposal
 
 
 ## 2. Problems-Alternatives-Solutions (PAS) [Max 5 points] 
+| # PAS  | Problem | Alternative | Solution |
+| ------------- | ------------- | ------------- | ------------- |
+| 1 | A particular individual has difficulty identifying all the transactions he/she performs on a monthly basis. | Each month, manually review bank statements and receipts on hand to identify each transaction. | Our app it will allow users to registers all transactions including income sources and expenses in order to have all the information in just one place.|
+| 2 | A person wants to know more about how much he/she spends on food, rent, transportation, entertainment and so on. | One option might be to write down payments by hand and at the end of that month add up all expenses by category. | The application to develop will include a pie chart showing expenses proportion by category. Also, it would be possible to know how much have someone spent in a certain category month by month. |
+| 3 | The user has difficulties deciding a specific amount of money to spend per week | Each week, manually writes on a notes app the maximum money to spend  | In the app, it is possible to write a limit of money to spend in a certain period of time, with the money from the expenses the app will help you to notify if you are over the limit or you are under your goal  |
+| 4 | The user has many accounts in different banks or platforms and it's difficult to have all the expenses together | Manually the user tracks every account and platform to register the expenses on a note app or a Excel to have all the expenses together | The app will link different account the user could have so all the expenses will be together to have a better management of them |
+| 5 | Users find it challenging to identify long-term financial trends and patterns in their spending and income due to limited visualization and insights. | Some users attempt to manually analyze their bank statements and transactions, but this process is time-consuming and lacks dynamic insights. | Create an advanced analytics module within the app that generates interactive visualizations and trend reports. This could include customizable graphs that show spending trends over months or years, helping users identify patterns and fluctuations in their finances. |
+| 6 | Users often miss out on potential savings opportunities because they lack information about their discretionary spending and areas where cutbacks could be made. | Some users may track their expenses using basic spreadsheets, but these methods might not effectively highlight areas for potential savings. | Develop a "Savings Potential" feature in the app that analyzes users' spending patterns and identifies areas where they could reduce expenses. Provide personalized recommendations and strategies for saving money in various spending categories, empowering users to make informed decisions about their financial habits. |
+| 7 | Difficulty in keeping track of irregular or occasional expenses | Attempt to remember and manually record occasional expenses, which can lead to missed or inaccurate data |  Integrate a feature that allows users to quickly log irregular expenses as they occur, ensuring a comprehensive overview of their financial activities |
+| 8 | Users often struggle to maintain a clear overview of their overall financial health | Rely on mental calculations or sporadic manual tracking to assess financial well-being | Incorporate a dashboard in the app that provides an instant snapshot of users' financial status, including total income, expenses, savings, and debts |
+| 9 | Difficulty in splitting expenses and managing shared budgets among friends or family | Communicate and calculate shared expenses manually or through separate platforms, which can be time-consuming and prone to errors | Implement a collaborative budgeting feature that allows users to split expenses, track contributions, and manage shared budgets seamlessly within the app |
+| 10 | Users find it challenging to save for specific goals or events | Rely on traditional savings methods without a clear tracking mechanism | Integrate a goal-based savings tool that lets users set specific financial goals and allocate funds toward those goals, tracking progress and providing motivation. |   
+|11 | Users struggle to remember to input their daily transactions regularly, leading to incomplete financial records. | They attempt to recall expenses later, which can result in inaccuracies and missed entries. | Develop a feature that sends daily reminders to users to input their expenses and income, ensuring that financial records are always up-to-date and accurate.
+|12 | Users often overlook potential opportunities to invest or grow their savings due to a lack of knowledge or awareness. | Some users may rely on limited information or advice from friends. | Implement an educational module within the app that provides users with investment tips, guides, and opportunities. Offer resources to help users make informed decisions about growing their savings and investing wisely. |
 
 
 ## 3. Context Canvas [Max 5 points] 
