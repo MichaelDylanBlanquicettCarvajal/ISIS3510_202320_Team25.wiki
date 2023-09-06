@@ -4,7 +4,8 @@
 
 ### 1.1 Selected Problem
 
-### **1.2 Proposed Solution:** The mobile app addresses the challenge of creating a modern, affordable, and high-quality income and expense tracker by providing users with an easy-to-use platform to record, manage, and analyze their financial activities. It will allow users to integrate multiple accounts, have individual and group budgets, track expenses and income in real time, and generate comprehensive reports.
+### 1.2 Proposed Solution
+The mobile app addresses the challenge of creating a modern, affordable, and high-quality income and expense tracker by providing users with an easy-to-use platform to record, manage, and analyze their financial activities. It will allow users to integrate multiple accounts, have individual and group budgets, track expenses and income in real time, and generate comprehensive reports.
 
 ### 1.3 Revenue Model
 
@@ -34,16 +35,28 @@
 
 ## 4. Personas [Max 5 points] 
 
+
 ### Prospective Persona #1
+**Full-Time Worker:** The "Full-Time Worker" persona represents someone who is employed on a full-time basis, dedicating their working hours to their job role within a company or organization.
+
+![MS3 - Persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/de529e6b-4675-4fb4-b549-8c9b56964cee)
 
 
 ### Prospective Persona #2
+**University Student**: The "University Student" persona denotes a person who is currently enrolled in a university or college, pursuing higher education to attain academic and career goals.
 
+![persona drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/079c5ed5-1c75-4b2d-9db8-bd378371c795)
 
 ### Prospective Persona #3
+**Rookie Employee:** The "Rookie Employee" persona describes a new and inexperienced worker who has recently started their first job and is in the initial stages of their professional career.
+
+![Persona 3](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/87c062f2-d9e9-4b35-84b2-e45071562861)
 
 
 ### Analytics Persona
+A analytics persona is someone who would benefit himself/their company from knowing whatthe analytics engine can produce
+
+![Analytics persona - MS4 drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7d51dddb-3ad4-4749-9c8f-d0630ff73a8a)
 
 
 
