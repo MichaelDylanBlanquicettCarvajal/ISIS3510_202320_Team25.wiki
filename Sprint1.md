@@ -168,8 +168,8 @@ This question falls under feature analysis (Type 3) and benefits from data (Type
 | 7 | App Launch Speed | Performance | User opens the app | App takes a long time to load | Optimize startup process, reduce unnecessary initializations, and use caching for quick launch. |           
 | 8 | Notification Preferences | Usability | User wants to customize notifications | User changes notification settings | Implement a user-friendly settings page for customizing notification preferences. |              
 | 9 | Password Recovery | Usability, Security | User forgets their password | User needs to recover account | Provide a secure "Forgot Password" feature via email or SMS for password reset |             
-| 10 | Transaction Sorting | Usability | User wishes to sort transactions | User selects different sorting criteria | Implement sorting options (date, amount, category) in the transaction history view. |              
-| 11 | Budget Editing | Usability | User needs to edit budget | User wants to modify budget | Enable users to easily edit budget categories, set limits, and add/remove categories. |               
+| 10 | Currency Conversion | Internationalization | The app is used by users globally | A user from a different country enters a transaction with a foreign currency | Implement currency conversion functionality that automatically converts foreign currencies to the user's preferred currency based on real-time exchange rates. Display converted amounts and maintain accurate currency symbols.|              
+| 11 | Handling Peak User Registration | Scalability | A promotional event leads to a sudden surge in user registrations | A large number of new users signing up concurrently | The app's registration system should automatically scale to accommodate the increased load, ensuring quick and reliable user registration without system downtime. |               
 | 12 | Offline Access to Data | Resilience, Usability | User seeks offline access | User loses internet connection | Implement offline access by caching data, allowing users to view transactions and budgets offline. | 
 
 
