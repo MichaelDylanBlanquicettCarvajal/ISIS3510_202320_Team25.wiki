@@ -127,16 +127,16 @@ A analytics persona is someone who would benefit himself/their company from know
 
 | # | Scenario Name  | Quality attribute | App status and context | Changes in the context | System reaction |  
 | ------------- |  -------------  | ------------- | ------------- |  ------------- | ------------- |
-| 1 |               |                    |                        |                        |                 |           
-| 2 |               |                    |                        |                        |                 |  
-| 3 |               |                    |                        |                        |                 |  
-| 4 |               |                    |                        |                        |                 |  
-| 5 |               |                    |                        |                        |                 |  
-| 6 |               |                    |                        |                        |                 |  
-| 7 |               |                    |                        |                        |                 |  
-| 8 |               |                    |                        |                        |                 |  
-| 9 |               |                    |                        |                        |                 |  
-| 10 |               |                   |                        |                        |                 |  
-| 11 |               |                   |                        |                        |                 |  
-| 12 |               |                   |                        |                        |                 |  
+| 1 | Internet connection problems during the record of a transaction. | Eventual connectivity, resilience. | The mobile application was about to add the new transaction to remote server. |  The internet provider has some temporary issues with it service or the user simply does not have access to an internet service at that moment. | The application use local memory to temporary keep transaction’s information. When internet service is available, then transaction’s information will be sent it to the server. |           
+| 2 | Database is running out of memory. | Availability, scalability, resilience. | Users are creating an increasing amount of transactions and budgets. | Due to the memory high demand, the memory initial space is not enough to meet all demand. | The system database must scale out in real time using a cloud provider. |              
+| 3 | Overuse of the cell phone memory. | Performance, resilience. | The application is showing a complex expenses annually report with several charts. Additionally, the user decides to open one of the 30 apps running in the background. | The recently opened app start to need more memory. | The application current state is saved locally in order to free up primary memory. |              
+| 4 | So many user are trying to use applications services because it is a fortnight. | Reliability, performance, scalability. | A lot of users are using different services at the same time. | The massive amount of users requiring app’s services affects its performance. | It is necessary that servers need to be easily scalable to meet peak demand. |              
+| 5 | A colorblind person pretend to use the app. | Accessibility, usability. | The application is working normally without any problems. | The user can not distinguish all interface’s elements because of color contrast. To solve this problem is possible to change interface’s colors. | The mobile application modify color contrast in the interface. |              
+| 6 | A user’s cell phone battery is draining. | Performance, availability, resilience. | The cell phone is running out of battery, so by default the battery saving mode has been activated. | Resources available to the app have decreased due to low battery, so performance drops. | Automatically, if the application detects a decrease in available resources, some functionalities such as report generation will be restricted. |               
+| 7 |  |  |  |  |  |               
+| 8 |  |  |  |  |  |              
+| 9 |  |  |  |  |  |             
+| 10 |  |  |  |  |  |              
+| 11 |  |  |  |  |  |               
+| 12 |  |  |  |  |  |       
 
