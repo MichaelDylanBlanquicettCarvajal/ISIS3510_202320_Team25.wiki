@@ -91,14 +91,24 @@ The following empathy map is centered in a student with a school debt, that need
 * How much memory do we need to load the expenses from 1 month in the option “history” in a period without crashing the app?
 
 This question helps us to know how we can improve the loading page when the user wants to see his/her history so it does not crash because of too many items.
-* 
+
+* How many users download the application per month?
+
+This question helps us to know how many users want to track or record their expenses in our app, so we identify which versions of our software are viable to give the user a solution for their problem and decide when we are doing something wrong
 
 ### Type 2 questions
 * How many times does the user accomplish his/her goals on the “Goals” option from the app?
 
 This question will help us to decide if we need to make a list of options as goals for the users so they can use them as advice so we can improve their experience in the app to avoid frustration.
-* 
-* 
+
+*How many days does the user have a negative balance?
+
+This question will help us to decide if it’s necessary to implement a guide to help the user control his/her finances and accomplish his/her goals in the app and tell him/her how to avoid a negative balance
+
+*How many accounts does the user have linked to the app?
+
+This question helps us to understand how the user wastes money, so we can give them new options to link more accounts to have all their expenses together and try to give them a friendly environment for their financial life.
+
 * 
 
 ### Type 3 questions
