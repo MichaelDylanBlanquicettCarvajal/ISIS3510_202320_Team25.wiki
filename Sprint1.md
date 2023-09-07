@@ -64,15 +64,25 @@ A analytics persona is someone who would benefit himself/their company from know
 ## 5. Empathy Maps [Max 5 points] 
 
 ### Empathy Map #1
+The present empathy map is developed for a young man, who is looking to save money to buy a new apartment and maybe to start his own business.
 
+<img width="800" alt="empathy map" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/1f311b3d-d816-4009-8c19-4d0df3e749a5">
 
 ### Empathy Map #2
+The present empathy is developed for a young lady, who has just got her first job, she lives alone and,  she wants to keep her outcomes in order to have good financial control because is the first time that she is on his own.
 
+![Empathy Map_page-0001](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/b12cf083-f943-48fc-b224-827c80320cb5)
 
 ### Empathy Map #3
+The following empathy map is centered around a driven female entrepreneur. She's seeking a financial tool that can keep her personal and business expenses separate, allowing her to navigate her finances with clarity and confidence.
 
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/bd2c7e0c-9490-49a3-8eed-17eed2e95178)
 
 ### Empathy Map #4
+The following empathy map is centered in a student with a school debt, that needs to controlate his expenses and save much money as possible, so he can have a minimun comfortable life style.
+
+![Untitled_2023-08-25_22-57-29](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/55f7e01d-28a4-4023-832a-3adf957a8d5a)
+
 
 
 ## 6. Business Questions [Max 10 points] 
