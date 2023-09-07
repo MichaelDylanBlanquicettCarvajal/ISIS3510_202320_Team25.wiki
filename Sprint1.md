@@ -101,25 +101,34 @@ This question helps us to know how many users want to track or record their expe
 
 This question will help us to decide if we need to make a list of options as goals for the users so they can use them as advice so we can improve their experience in the app to avoid frustration.
 
-*How many days does the user have a negative balance?
+* How many days does the user have a negative balance?
 
 This question will help us to decide if it’s necessary to implement a guide to help the user control his/her finances and accomplish his/her goals in the app and tell him/her how to avoid a negative balance
 
-*How many accounts does the user have linked to the app?
+* How many accounts does the user have linked to the app?
 
 This question helps us to understand how the user wastes money, so we can give them new options to link more accounts to have all their expenses together and try to give them a friendly environment for their financial life.
 
-* 
+* How many times does the user have updated his/her goals?
+
+This question will help us to define if we are really helping the user to accomplish the goals they have made, and they are in continue learning or they may need some help to keep their motivation to have more objectives
 
 ### Type 3 questions
 * How many times do the tags are used when the user writes an expense or income?
 
 This question will help us to decide if the tags are enough attractive for the user to use or if we need to change something to help the user categorize their expenses.
+
 * Among the various expense categories available, which ones are rarely used by users in an average week?
 
 This question will provide insights into which expense categories users find less relevant. The data gathered can help in making informed decisions about potentially removing or modifying these categories to streamline the app's interface and improve user experience.
-* 
-* 
+
+* In the actual market, which are the popular functionalities offered by our competition?
+
+This question helps us define if we are making a change from the market about functionalities and what features we should add
+
+* How many times does the user use "Group Goals" per month?
+
+This question helps us to decide if group goal is useless or not, so we can change the feature or remove it from the app  
 
 ### Type 4 questions
 * We are in the financial business to help the user to control his/her expenses. What are the products that the users consume the most according to their expenses in a month?
