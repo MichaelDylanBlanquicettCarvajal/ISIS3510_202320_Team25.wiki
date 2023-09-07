@@ -58,9 +58,7 @@ Our app is designed to be an user-friendly expense tracker offering a simple and
 ### Analytics Persona
 A analytics persona is someone who would benefit himself/their company from knowing whatthe analytics engine can produce
 
-![Analytics persona - MS4 drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7d51dddb-3ad4-4749-9c8f-d0630ff73a8a)
-
-
+![Analytics persona - MS4 drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/5b1f0a2c-71ff-4846-a351-18e7591eaad0)
 
 ## 5. Empathy Maps [Max 5 points] 
 
