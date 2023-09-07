@@ -12,6 +12,7 @@ The mobile app addresses the challenge of creating a modern, affordable, and hig
 Several collection sources are proposed. Initially, in app advertising will be our main revenue model. To avoid disturbing the user only banner adds will be displayed. In case that a user desire to remove these add, it would be possible to pay a monthly subscription that also includes some extra functionalities. To sum app, our app will have and hybrid revenue model which include a freemium model and in app advertising. Furthermore, we are willing to sell users' information as long as it is done in an ethical manner and follows legal guidelines
 
 ### 1.4 Value Proposal
+Our app is designed to be an user-friendly expense tracker offering a simple and intuitive interface while still offering a powerful tool to record all your expenses in one place, create budgets, generate immersive reports, among others. Basically, is the right call if you want to gain control of your financial life to pursue what you are passionate about.
 
 
 ## 2. Problems-Alternatives-Solutions (PAS) [Max 5 points] 
