@@ -88,28 +88,40 @@ The following empathy map is centered in a student with a school debt, that need
 ## 6. Business Questions [Max 10 points] 
 
 ### Type 1 questions
-* 
+* How much memory do we need to load the expenses from 1 month in the option “history” in a period without crashing the app?
+
+This question helps us to know how we can improve the loading page when the user wants to see his/her history so it does not crash because of too many items.
 * 
 
 ### Type 2 questions
-* 
+* How many times does the user accomplish his/her goals on the “Goals” option from the app?
+
+This question will help us to decide if we need to make a list of options as goals for the users so they can use them as advice so we can improve their experience in the app to avoid frustration.
 * 
 * 
 * 
 
 ### Type 3 questions
-* 
-* 
+* How many times do the tags are used when the user writes an expense or income?
+
+This question will help us to decide if the tags are enough attractive for the user to use or if we need to change something to help the user categorize their expenses.
+* Among the various expense categories available, which ones are rarely used by users in an average week?
+
+This question will provide insights into which expense categories users find less relevant. The data gathered can help in making informed decisions about potentially removing or modifying these categories to streamline the app's interface and improve user experience.
 * 
 * 
 
 ### Type 4 questions
-* 
+* We are in the financial business to help the user to control his/her expenses. What are the products that the users consume the most according to their expenses in a month?
+
+This question will help us to understand the financial habits in order to offer the users different products according to their habitual expenses.
 * 
  
 
 ### Type 5 questions
-* 
+* Are there particular expense categories in which users consistently exceed their budget during specific months, even when comparing these trends to previous years?
+
+This question falls under feature analysis (Type 3) and benefits from data (Type 4). By identifying patterns of overspending in specific categories over time, we can enhance the app's insights and recommendations. Additionally, this information holds potential value for third-party companies seeking consumer behavior trends for targeted marketing or product offerings, aligning with Type 4 objectives.
 * 
 
 ## 7. VD Map [Max 10 points] 
