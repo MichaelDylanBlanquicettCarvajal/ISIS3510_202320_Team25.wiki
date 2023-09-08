@@ -134,14 +134,20 @@ This question helps us to decide if group goal is useless or not, so we can chan
 * We are in the financial business to help the user to control his/her expenses. What are the products that the users consume the most according to their expenses in a month?
 
 This question will help us to understand the financial habits in order to offer the users different products according to their habitual expenses.
-* 
+
+* To understand the market. How many times does de user open the app per week?
+
+This question helps to know how many times the user opens the app and we can deal with other marketing companies to include different adds in the app depending on the time the user opens the app.
  
 
 ### Type 5 questions
 * Are there particular expense categories in which users consistently exceed their budget during specific months, even when comparing these trends to previous years?
 
 This question falls under feature analysis (Type 3) and benefits from data (Type 4). By identifying patterns of overspending in specific categories over time, we can enhance the app's insights and recommendations. Additionally, this information holds potential value for third-party companies seeking consumer behavior trends for targeted marketing or product offerings, aligning with Type 4 objectives.
-* 
+
+* How much income does the user receive per month?
+
+This question helps us to understand what kind of client is the user, and depending on the account the user has linked to the app we can offer some bank opportunities according to the type of client(Type 4), and we can know how the user registers his/her expenses on the app (Type 2) according to the experience with the app. 
 
 ## 7. VD Map [Max 10 points] 
 
