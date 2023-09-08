@@ -187,7 +187,8 @@ This question helps us to understand what kind of client is the user, and depend
 | 11 | Handling Peak User Registration | Scalability | A promotional event leads to a sudden surge in user registrations | A large number of new users signing up concurrently | The app's registration system should automatically scale to accommodate the increased load, ensuring quick and reliable user registration without system downtime. |               
 | 12 | Offline Access to Data | Resilience, Usability | User seeks offline access | User loses internet connection | Implement offline access by caching data, allowing users to view transactions and budgets offline. | 
 
-
+## Ethics video
+**link:** https://www.youtube.com/watch?v=2ktHfcVr3SY
 
       
 
