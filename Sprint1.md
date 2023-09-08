@@ -156,12 +156,12 @@ This question falls under feature analysis (Type 3) and benefits from data (Type
 | 4 | A University Student logs daily expenses, assigns categories, and checks their account balance.              | The system records expenses, updates the balance, and provides an overview of daily spending.                   | Throughout the day, while on campus.                       |                       
 | 5 | A Full-Time Worker logs income from their job, freelance work, and other sources to review their overall income.              | The system records income transactions and displays an income summary.                   | Anytime during the workday, at home or the office.                       |                         
 | 6 | A University Student sets a personal savings goal within the app to save for a vacation.              | The system enables goal creation and tracks savings progress.                   | Anytime during the month, at home.                       |                         
-| 7 |               |                    |                        |                        
-| 8 |               |                    |                        |                       
-| 9 |               |                    |                        |                      
-| 10 |               |                   |                        |                     
-| 11 |               |                   |                        |                
-| 12 |               |                   |                        |               
+| 7 |A Freelancer schedules automated expense tracking for recurring bills and subscriptions, ensuring timely payments. | The system allows users to set up recurring bill reminders, tracks due dates, and sends notifications for upcoming payments. | At any time, ensuring that recurring bills and subscriptions are paid on time and managing financial responsibilities efficiently. |                        
+| 8 | A rookie employee receives a financial literacy tip or article recommendation from the app and wants to read it for knowledge. | The system sends a notification with a financial literacy tip or article link, and the user can access and read it directly within the app. | Whenever the user receives a notification, providing opportunities to enhance financial knowledge and skills.  |                       
+| 9 | A University student initiates a group budget with his housemates| The system enables the creation of a group budget, invites housemates, tracks shared expenses, calculates individual contributions, and provides a real-time financial dashboard. | During the month to organize shared expenses without overspending, at a shared house  |                      
+| 10 |Young lady links her PayPal account to the app | The system securely connects to her PayPal account, imports transaction history, categorizes expenses, and provides real-time updates on PayPal transactions alongside other expenses. | After downloading the app, at home while organizing the way she is going to control her money efficiently |                     
+| 11 | A small business owner who wants to know how much money they spend on salary payments at the end of a month  | The system allows the user to see in the report how much money he spends in the "Salary Payments" category. Also let him to filter and organize the information presented   | End of the month, at the office.  |                
+| 12 |  The young lady records her first salary in the app to keep track of her earnings. |  The system records the income, updates the income summary, and categorizes it accordingly.| Early in the month, at home, celebrating her first paycheck from her job.|               
 
 
 ## 9. Quality Scenarios (QS) [Max 5 points] 
