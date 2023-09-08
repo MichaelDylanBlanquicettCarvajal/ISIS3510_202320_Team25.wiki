@@ -12,6 +12,8 @@ Juan Sebastián Sanchez Delgado - Sebastian643829 - https://github.com/Sebastian
 David Santiago Suarez Pulido - dsuarezp - https://github.com/dsuarezp/
 
 Mateo Martinez Peñalosa - mateomp999 - https://github.com/mateomp999/
+## PROTOTYPE
+[Link to prototype](https://www.figma.com/proto/scbr9mfEfBK7amgwjfVHgV/Untitled?type=design&node-id=1-4&t=7IzRlXxdz9sKoQuT-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4)
 
 ## SPRINT 1
 ### [MS1](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS1)
