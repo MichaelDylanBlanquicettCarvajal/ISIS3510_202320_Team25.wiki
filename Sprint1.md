@@ -126,7 +126,7 @@ This question will provide insights into which expense categories users find les
 
 This question helps us define if we are making a change from the market about functionalities and what features we should add
 
-* How many times does the user use "Group Goals" per month?
+* How many group budgets does the user creates per month?
 
 This question helps us to decide if group goal is useless or not, so we can change the feature or remove it from the app  
 
@@ -135,9 +135,9 @@ This question helps us to decide if group goal is useless or not, so we can chan
 
 This question will help us to understand the financial habits in order to offer the users different products according to their habitual expenses.
 
-* To understand the market. How many times does de user open the app per week?
+*  What are the most used categories among users that set a individual goal in a month?
 
-This question helps to know how many times the user opens the app and we can deal with other marketing companies to include different adds in the app depending on the time the user opens the app.
+This question helps to know how people want to spend their money and how can be some products offered to the users.
  
 
 ### Type 5 questions
@@ -150,6 +150,7 @@ This question falls under feature analysis (Type 3) and benefits from data (Type
 This question helps us to understand what kind of client is the user, and depending on the account the user has linked to the app we can offer some bank opportunities according to the type of client(Type 4), and we can know how the user registers his/her expenses on the app (Type 2) according to the experience with the app. 
 
 ## 7. VD Map [Max 10 points] 
+![vdmap drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/251a702e-54cf-4077-9584-ece1a104cd79)
 
 
 ## 8. Functional Scenarios (FS) [Max 5 points] 
