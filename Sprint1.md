@@ -33,6 +33,7 @@ Our app is designed to be an user-friendly expense tracker offering a simple and
 
 
 ## 3. Context Canvas [Max 5 points] 
+![Diagrama sin título drawio (1)](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/a84bf656-360d-4d4c-bd7b-b12b66b2014e)
 
 
 ## 4. Personas [Max 5 points] 
