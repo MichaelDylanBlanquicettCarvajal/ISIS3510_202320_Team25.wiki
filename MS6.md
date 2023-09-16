@@ -5,6 +5,9 @@
 
 ## Value proposition of the solution
 
+Our app is designed to be a user-friendly expense tracker offering a simple and intuitive interface while still offering a powerful tool to record all your expenses in one place, create budgets, generate immersive reports, among others. Basically, is the right call if you want to gain control of your financial life to pursue what you are passionate about.
+The value we are proposing is to record all your expenses, create budgets, and generate immersive reports to save money and reduce the spends.
+We will be able to show you detailed graphs of your expenses and incomes, give you summary of all your movements, link the apps you use to manage your money to our app, and be able to reach lower prices at comparing your expenses in the time.
 
 ## Important aspects of the UI/UX design
 
