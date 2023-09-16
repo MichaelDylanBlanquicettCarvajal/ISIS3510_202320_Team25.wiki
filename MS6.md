@@ -25,6 +25,9 @@ Inter: Is a highly readable, versatile, and modern sans-serif font. It offers ex
 Material: To maintain a cohesive design language, consider using icons that complement the Inter font. Look for icons that are simple, easily recognizable, and suitable for financial elements such as transactions, savings, or expenses.
 
 ### UI prototype
+
+[Link to prototype](https://www.figma.com/proto/scbr9mfEfBK7amgwjfVHgV/Untitled?type=design&node-id=1-4&t=7IzRlXxdz9sKoQuT-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4)
+
 ### Navigational patterns
 
 Tab Bar Navigation: A group tabs representing the features of the app. This tab bar provides quick and easy access to different sections of the app, making it user-friendly and intuitive.
