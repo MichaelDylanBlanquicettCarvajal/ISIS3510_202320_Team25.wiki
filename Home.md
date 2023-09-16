@@ -24,7 +24,7 @@ Mateo Martinez Peñalosa - mateomp999 - https://github.com/mateomp999/
 
 
 ## SPRINT 2
-
+### [MS6](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/wiki/MS6)
 
 ## SPRINT 3
 
