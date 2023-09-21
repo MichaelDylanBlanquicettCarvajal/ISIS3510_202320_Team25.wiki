@@ -1,5 +1,5 @@
 # Wiki
-Grupo Numero #25 usando Kotlin y Swift para el desarrollo de [AppAndroid](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25) y [AppIOS] respectivamente.
+Grupo Numero #25 usando Kotlin y Swift para el desarrollo de [AppAndroid](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25) y [AppIOS](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25) respectivamente.
 ## Miembros
 Michael Dylan Blanquicett Carvajal - MichaelDylanBlanquicettCarvajal - https://github.com/MichaelDylanBlanquicettCarvajal/
 
