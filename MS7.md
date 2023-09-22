@@ -1,5 +1,6 @@
 ## 1. Value Proposition
 
+Our app is designed to be a user-friendly expense tracker offering a simple and intuitive interface while still offering a powerful tool to record all your expenses in one place, create budgets, generate immersive reports, among others. Basically, is the right call if you want to gain control of your financial life to pursue what you are passionate about. The value we are proposing is to record all your expenses, create budgets, and generate immersive reports to save money and reduce the spends. We will be able to show you detailed graphs of your expenses and incomes, give you summary of all your movements, link the apps you use to manage your money to our app, and be able to reach lower prices at comparing your expenses in the time. Our app will possible have some features that our competence don't actually have: Provide users with real-time insights into their spending as transactions occur, Go beyond expense tracking by allowing users to link their investment accounts and track their investment portfolio's performance alongside their everyday expenses, and utilize AI to provide forecasts and recommendations for upcoming bills and expected income.
 
 ## 2. Prototype implementation
 
