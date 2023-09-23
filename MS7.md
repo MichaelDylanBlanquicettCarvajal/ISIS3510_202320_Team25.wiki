@@ -13,7 +13,7 @@ Below, we show both the prototype of the interface already updated with the view
 
 To facilitate the visualization of the implemented views, this wiki tab shows an image for each of the views accompanied by the person in charge.
 
-### 2.1 Swift Prototype (iOS App)
+##  2.1 Swift Prototype (iOS App)
 
 #### Main Menu View (Juan Sebastian Sanchez Delgado)
 <img src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e9ae4ba6-50b8-4bfa-887f-2ef839929589" width="375">
