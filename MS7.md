@@ -16,19 +16,19 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 ### 2.1 Swift Prototype (iOS App)
 
 #### Main Menu View (Juan Sebastian Sanchez Delgado)
-![MainMenu-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e9ae4ba6-50b8-4bfa-887f-2ef839929589)
+![MainMenu-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e9ae4ba6-50b8-4bfa-887f-2ef839929589=375x812)
 
 
 #### History View (Juan Sebastian Sanchez Delgado)
-![History-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/fda939d9-ce52-4081-a4bb-cb63ae04cf75)
+![History-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/fda939d9-ce52-4081-a4bb-cb63ae04cf75=375x812)
 
 
 #### Tags View (Juan Sebastian Sanchez Delgado)
-![Tags-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/39fcb85a-7ce0-4d39-b98a-36dda663dbc5)
+![Tags-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/39fcb85a-7ce0-4d39-b98a-36dda663dbc5=375x812)
 
 
 #### Accounts View (Juan Sebastian Sanchez Delgado)
-![Accounts-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b66aba46-7876-4b9f-a41d-c3c01a8a36ab)
+![Accounts-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b66aba46-7876-4b9f-a41d-c3c01a8a36ab=375x812)
 
 
 
