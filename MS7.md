@@ -16,12 +16,7 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 ### 2.1 Swift Prototype (iOS App)
 
 #### Main Menu View (Juan Sebastian Sanchez Delgado)
-![MainMenu-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e9ae4ba6-50b8-4bfa-887f-2ef839929589=375x812)
-
-img[src*="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e9ae4ba6-50b8-4bfa-887f-2ef839929589=375x812"] {
-   width:150px;
-   height:100px;
-}
+<img src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e9ae4ba6-50b8-4bfa-887f-2ef839929589" width="48">
 
 #### History View (Juan Sebastian Sanchez Delgado)
 ![History-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/67aa1acc-49b2-49fe-acf7-7bb68cbcc997)
