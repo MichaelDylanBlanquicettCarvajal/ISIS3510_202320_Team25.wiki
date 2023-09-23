@@ -10,3 +10,21 @@ Below, we show both the prototype of the interface already updated with the view
 * **Kotlin prototype version:** [Android-App](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25)
 
 * **Swift prototype version:** [iOS-App](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25)
+
+To facilitate the visualization of the implemented views, this wiki tab shows an image for each of the views accompanied by the person in charge.
+
+### 2.1 Swift Prototype (iOS App)
+
+#### Main Menu View (Juan Sebastian Sanchez Delgado)
+
+
+#### History View (Juan Sebastian Sanchez Delgado)
+
+
+#### Tags View (Juan Sebastian Sanchez Delgado)
+
+
+#### Accounts View (Juan Sebastian Sanchez Delgado)
+
+
+### 2.2 Kotlin Prototype (Android App)
