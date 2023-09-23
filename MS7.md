@@ -102,3 +102,10 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 
 ### Settings - Michael Dylan Blanquicett
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/af6c870f-9540-40fb-9a50-8becb319b59d)
+
+### Summary - Cesar Uriel Perez Mosco
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/0bb88638-ad2b-4a5d-a9a2-68a5e1537326)
+
+### Summary - Cesar Uriel Perez Mosco
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/76510221/a2ad8745-54ad-4f62-ba89-d94598c8f23e)
+
