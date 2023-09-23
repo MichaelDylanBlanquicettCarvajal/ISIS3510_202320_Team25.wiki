@@ -49,10 +49,11 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 
 
 
-### 2.2 Kotlin Prototype (Android App)
+##  2.2 Kotlin Prototype - Android App
 
-### Summary (Michael Dylan Blanquicett)
+### Summary - Michael Dylan Blanquicett
+
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/f1357f03-4396-4360-9675-961d0f997b2b)
 
-### Settings (Michael Dylan Blanquicett)
+### Settings - Michael Dylan Blanquicett
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/af6c870f-9540-40fb-9a50-8becb319b59d)
