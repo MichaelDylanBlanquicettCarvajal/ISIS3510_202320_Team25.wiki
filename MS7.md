@@ -51,8 +51,13 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 
 ##  2.2 Kotlin Prototype - Android App
 
-### Summary - Michael Dylan Blanquicett
+### Main Menu - David Santiago Suarez
+<img src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/d4672857-37ea-4744-acd4-fbaddf9cea53" alt="Descripción de la imagen" width="381">
 
+### History - David Santiago Suarez
+<img src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/858f3646-830f-4588-bad1-3aa3cb80f873" alt="Descripción de la imagen" width="381">
+
+### Summary - Michael Dylan Blanquicett
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/f1357f03-4396-4360-9675-961d0f997b2b)
 
 ### Settings - Michael Dylan Blanquicett
