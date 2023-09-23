@@ -29,8 +29,21 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 
 #### Add Transaction(Mateo Martinez)
 
-<img width="397" alt="Screenshot 2023-09-22 at 9 56 53 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/932eecf3-778a-4fd5-9f08-8865e32fa627">
-<img width="398" alt="Screenshot 2023-09-22 at 9 57 00 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/785fa14b-9b5e-441a-a854-f8ba587e81b7">
+<img width="378" alt="Screenshot 2023-09-22 at 10 01 39 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/05d13a9f-2380-46ad-bdb4-1a777e14f8e3">
+
+<img width="377" alt="Screenshot 2023-09-22 at 10 01 46 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/c0d34e79-cf1f-4d9e-a650-86cb12e8282e">
+
+#### Budget(Mateo Martinez)
+<img width="373" alt="Screenshot 2023-09-22 at 10 01 58 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/a49dbe60-8249-44d1-8bbb-df143db2df3c">
+
+<img width="379" alt="Screenshot 2023-09-22 at 10 02 15 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/ce3512a3-c03c-4597-9a4f-094601655578">
+
+<img width="373" alt="Screenshot 2023-09-22 at 10 02 08 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/17f52c2c-75c6-4645-80c9-37c222e3ead1">
+
+#### Settings(Mateo Martinez)
+
+<img width="381" alt="Screenshot 2023-09-22 at 10 02 27 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/6c5ec877-b312-499d-a16a-720fb8cafc5b">
+
 
 
 
