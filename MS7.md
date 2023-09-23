@@ -27,11 +27,11 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 #### Accounts View (Juan Sebastian Sanchez Delgado)
 <img src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b66aba46-7876-4b9f-a41d-c3c01a8a36ab=375x812" width="375">
 
-#### Add 
-<img width="397" alt="Screenshot 2023-09-22 at 9 56 53 PM" src="https://github.com/MichaelDy
-<img width="398" alt="Screenshot 2023-09-22 at 9 57 00 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/a539b72a-0be4-4cdc-bf38-abb3bb60aef6">
-lanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/dc1a5900-bdbe-4b04-bd8a-83dfe9e81fa6">
-Transaction(Mateo Martinez)
+#### Add Transaction(Mateo Martinez)
+
+<img width="397" alt="Screenshot 2023-09-22 at 9 56 53 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/932eecf3-778a-4fd5-9f08-8865e32fa627">
+<img width="398" alt="Screenshot 2023-09-22 at 9 57 00 PM" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69615160/785fa14b-9b5e-441a-a854-f8ba587e81b7">
+
 
 
 
