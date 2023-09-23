@@ -20,8 +20,8 @@ To facilitate the visualization of the implemented views, this wiki tab shows an
 
 
 #### History View (Juan Sebastian Sanchez Delgado)
-![History-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/fda939d9-ce52-4081-a4bb-cb63ae04cf75=375x812)
 
+<img src="https://camo.githubusercontent.com/..." data-canonical-src=https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/fda939d9-ce52-4081-a4bb-cb63ae04cf75=375x812" width="200" height="400" />
 
 #### Tags View (Juan Sebastian Sanchez Delgado)
 ![Tags-iOS](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/39fcb85a-7ce0-4d39-b98a-36dda663dbc5=375x812)
