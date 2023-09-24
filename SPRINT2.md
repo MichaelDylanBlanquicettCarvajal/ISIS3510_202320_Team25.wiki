@@ -7,4 +7,4 @@
 ## 3. Architectural Design (AD) [Max 15 points] 
 
 
-## 4. List of implemented features (IF).
+## 4. List of implemented features (IF)
