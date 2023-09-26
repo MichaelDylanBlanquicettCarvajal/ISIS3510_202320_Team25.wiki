@@ -11,9 +11,29 @@ Regarding the architecture, because the development flow for each platform is no
 
 ### 3.1 Architecture for iOS implementation
 
+### 3.2 Architecture for Android implementation (MVVM, Repository, Singleton, and Observer Pattern)
+![ArchitectureKotlin drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/f3a2ea2e-1d34-436a-9af3-2d51b7db2bf5)
 
-### 3.2 Architecture for Android implementation
+In this architecture design, we outline the key architectural choices and design patterns employed in the development of our mobile application. The architecture is structured around the MVVM (Model-View-ViewModel) pattern, with the addition of a Repository, a Singleton and the use of the Observer design pattern (facilitated by LiveData in Android). The following diagrams and explanations provide a detailed overview of our architecture design:
 
+**MVVM (Model-View-ViewModel) Pattern:**
+The MVVM pattern separates our application into three primary components:
+- View (Activities with their respective XML layouts): These represent the user interface (UI) components of our application.
+- ViewModels: ViewModels are responsible for handling the presentation logic. They utilize LiveData to enable reactivity in our UI components.
+- Model: The Model encompasses our data and business logic.
+
+**Communication Flow:**
+- View to ViewModel: User interactions in the View are communicated to the ViewModel using UI events.
+- ViewModel to View: The Observer pattern, facilitated by LiveData, allows the ViewModel to push data updates to the View, ensuring real-time synchronization.
+
+**User Singleton:**
+- We have implemented a User Singleton, ensuring a single instance of the user who has logged in throughout the application. This singleton provides convenient access to user-specific information.
+
+**Repository Design Pattern:**
+- Repository: Our Repository serves as an intermediary layer between the ViewModel and external data sources, specifically Firebase, our external database. The Repository is responsible for managing data retrieval, storage, and modification.
+
+**Firebase Integration:**
+- Our Repository seamlessly connects to the Firebase database to interact with external data. This decouples the data layer from the rest of the application, ensuring flexibility and scalability in case of future data source changes.
 
 ## 4. List of implemented features (IF)
 This section lists and briefly describes all the features implemented for this sprint. To make it clearer which type of feature is being referred to, for each feature the type is explicitly mentioned.
