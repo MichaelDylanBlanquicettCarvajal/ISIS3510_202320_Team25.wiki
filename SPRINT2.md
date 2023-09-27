@@ -37,3 +37,10 @@ The MVVM pattern separates our application into three primary components:
 
 ## 4. List of implemented features (IF)
 This section lists and briefly describes all the features implemented for this sprint. To make it clearer which type of feature is being referred to, for each feature the type is explicitly mentioned.
+* **Context aware functionality:** Dark mode that is activated taking into account the time of the time zone of the device displaying the app.
+* **Smart functionality:** From transaction history, using predictive machine learning techniques see will show a projection of future spending by category. 
+* **functionality that uses at least one sensor:** 
+* **Functionality for users authentication:**
+* **functionality that uses external services:**
+* **functionality that answers type 2 questions:** when a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
+
