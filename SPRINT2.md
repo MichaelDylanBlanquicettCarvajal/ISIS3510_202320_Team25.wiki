@@ -39,8 +39,8 @@ The MVVM pattern separates our application into three primary components:
 This section lists and briefly describes all the features implemented for this sprint. To make it clearer which type of feature is being referred to, for each feature the type is explicitly mentioned.
 * **Context aware functionality:** Dark mode that is activated taking into account the time of the time zone of the device displaying the app.
 * **Smart functionality:** From transaction history, using predictive machine learning techniques see will show a projection of future spending by category. 
-* **functionality that uses at least one sensor:** 
-* **Functionality for users authentication:**
-* **functionality that uses external services:**
-* **functionality that answers type 2 questions:** when a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
+* **functionality that uses at least one sensor:** When creating a new transaction, whether it is an expense or an income transaction, it is possible to upload a photo with the receipt or bank statement so that it can be consulted later by the user. 
+* **Functionality for users authentication:** The implementation of this function was done in different ways for each platform. First, for android we will use the account management function provided by firebase through its API. For iOS, the authentication function uses an unstructured mongo database to store the credentials.
+* **functionality that uses external services:** For the implementation of the predictive model, an external API is used from the backend to obtain the estimates made from an external service.
+* **functionality that answers type 2 questions:** When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
 
