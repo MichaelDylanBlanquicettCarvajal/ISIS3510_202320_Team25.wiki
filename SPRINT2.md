@@ -1,17 +1,17 @@
 ## 1. Implemented Business Questions
 Below is a list of the business questions to be implemented for sprint 2 along with their rationale. In each case, the person in charge of implementation is also indicated.
 
-* How many accounts does the user have linked to the app? (Type 2)
+* **How many accounts does the user have linked to the app? (Type 2): **
 This question helps us to understand how the user wastes money, so we can give them new options to link more accounts to have all their expenses together and try to give them a friendly environment for their financial life.
-* How many times do the tags are used when the user writes an expense or income? (Type 3)
+* ** How many times do the tags are used when the user writes an expense or income? (Type 3): **
 This question will help us to decide if the tags are enough attractive for the user to use or if we need to change something to help the user categorize their expenses.
-* Among the various expense categories available, which ones are rarely used by users in an average week? (Type 3)
+* **Among the various expense categories available, which ones are rarely used by users in an average week? (Type 3): **
 This question will provide insights into which expense categories users find less relevant. The data gathered can help in making informed decisions about potentially removing or modifying these categories to streamline the app's interface and improve user experience.
-* How many group budgets does the user creates per month? (Type 3)
+* **How many group budgets does the user creates per month? (Type 3): **
 This question helps us to decide if group goal is useless or not, so we can change the feature or remove it from the app
-* We are in the financial business to help the user to control his/her expenses. What are the products that the users consume the most according to their expenses in a month? (Type 4)
+* **We are in the financial business to help the user to control his/her expenses. What are the products that the users consume the most according to their expenses in a month? (Type 4): **
 This question will help us to understand the financial habits in order to offer the users different products according to their habitual expenses.
-* How much income does the user receive per month? (Type 5)
+* **How much income does the user receive per month? (Type 5): **
 This question helps us to understand what kind of client is the user, and depending on the account the user has linked to the app we can offer some bank opportunities according to the type of client(Type 4), and we can know how the user registers his/her expenses on the app (Type 2) according to the experience with the app.
 
 ## 2. Analytics Pipeline (AP) [Max 5 points] 
