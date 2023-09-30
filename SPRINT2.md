@@ -1,9 +1,8 @@
 ## 1. Implemented Business Questions
-Below is a list of the business questions to be implemented for sprint 2 along with their rationale. In each case, the person in charge of implementation is also indicated.
+Below is a list of the business questions to be implemented for sprint 2 along with their rationale. In each case, the person in charge of implementation is also indicated:
 
-* How many accounts does the user have linked to the app? (Type 2)
-
-This question helps us to understand how the user wastes money, so we can give them new options to link more accounts to have all their expenses together and try to give them a friendly environment for their financial life.
+* How many days does the user have a negative balance?
+This question will help us to decide if it’s necessary to implement a guide to help the user control his/her finances and accomplish his/her goals in the app and tell him/her how to avoid a negative balance
 
 * How many times do the tags are used when the user writes an expense or income? (Type 3)
 
