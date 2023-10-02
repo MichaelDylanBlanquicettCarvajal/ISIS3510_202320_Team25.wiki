@@ -1,8 +1,8 @@
 ## Repositories
 
-#### Kotlin repository: [Android-App](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25)
+* Kotlin repository: [Android-App](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25)
 
-#### Swift repository: [iOS-App](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25)
+* Swift repository: [iOS-App](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25)
 
 ## 1. Implemented Business Questions
 
