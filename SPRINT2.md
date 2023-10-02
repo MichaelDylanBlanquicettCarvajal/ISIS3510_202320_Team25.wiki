@@ -32,9 +32,7 @@ This question will help us to understand the financial habits in order to offer 
 This question helps us to understand what kind of client is the user, and depending on the account the user has linked to the app we can offer some bank opportunities according to the type of client(Type 4), and we can know how the user registers his/her expenses on the app (Type 2) according to the experience with the app.
 
 ## 2. Analytics Pipeline (AP) [Max 5 points] 
-First of all, it is important to emphasize that the main objective of the data pipeline is to obtain the insights needed to answer business questions. This means that the visualizations and reports generated can be handled only internally within the development team, but also in some cases they can be shown to the app users. It is important to keep this fact in mind, because depending on who the information is presented to, the flow of information will vary. 
-
-As for the source of the data, since all the selected questions can be answered from internal company data, then it is not necessary to define how the data flow is with external sources. Likewise, as the data source is only one, it means that the same tool can be used for both the data source and the storage layer. Taking into account all of the above, below is the diagram corresponding to the designed pipeline and a brief description of each of its components:
+First of all, it is important to emphasize that the main objective of the data pipeline is to obtain the insights needed to answer business questions. This means that the visualizations and reports generated can be handled only internally within the development team, but also in some cases they can be shown to the app users. It is important to keep this fact in mind, because depending on who the information is presented to, the flow of information will vary. As for the source of the data, since all the selected questions can be answered from internal company data, then it is not necessary to define how the data flow is with external sources. 
 
 
 ## 3. Architectural Design (AD) [Max 15 points] 
