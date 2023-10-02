@@ -75,3 +75,11 @@ This section lists and briefly describes all the features implemented for this s
 * **functionality that uses external services:** For the implementation of the predictive model, an external API is used from the backend to obtain the estimates made from an external service.
 * **functionality that answers type 2 questions:** When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
 
+## 5. Ethics video
+* Link: 
+
+## 6. Contributions
+#### Juan Sebastian Sanchez Delgado (Swift Team)
+* Views implemented: Main Menu, History, History Details, Tags and Accounts.
+* Create data pipeline.
+* Functions implemented: Context aware function and sensor function.
