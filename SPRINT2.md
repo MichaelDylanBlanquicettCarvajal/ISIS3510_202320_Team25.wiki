@@ -83,3 +83,18 @@ This section lists and briefly describes all the features implemented for this s
 * Views implemented: Main Menu, History, History Details, Tags and Accounts.
 * Create data pipeline.
 * Functions implemented: Context aware function and sensor function.
+
+### Michael Dylan Blanquicett Carvajal (Kotlin Team)
+* Implemented the configuration and accounts views.
+
+### David Suarez (Team Kotlin)
+* Everything except what Michael did.
+
+## 7. Implemented Features:
+* Log in
+* Dynamic balance according to outcomes and incomes
+* Add income to the app
+* Add Outcomes to the app
+* See the history of money movement
+* Use images that help description of money movement
+* Dark Mode
