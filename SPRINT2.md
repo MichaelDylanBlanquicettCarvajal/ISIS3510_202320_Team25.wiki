@@ -36,6 +36,12 @@ First of all, it is important to emphasize that the main objective of the data p
 
 As for the source of the data, since all the selected questions can be answered from internal company data, then it is not necessary to define how the data flow is with external sources. Finally, since different types of databases are used for each type of application, it was decided to develop a pipeline for each particular case. Each of them is shown below:
 
+- Data source: 
+- Ingestion and integration layer: 
+- Storage layer: 
+- Processing/computation layer: 
+- Presentation layer: 
+
 
 ## 3. Architectural Design (AD) [Max 15 points] 
 Regarding the architecture, because the development flow for each platform is not the same, the designed architectures differ in some aspects. For this reason, it was decided to describe each one of them separately in two different sections.
