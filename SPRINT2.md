@@ -55,7 +55,7 @@ By using this stack, we are going to be able to make complex analysis of large d
 ## 3. Architectural Design (AD) [Max 15 points] 
 Regarding the architecture, we choose a Client-Server architecture with a Mobile Application on the client side and a Node.js server on the server side.
 
-![Architecture drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/6ee83caa-fd72-4421-a296-82b0ce96d0bb)
+![Architecture drawio (1)](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/62637078-0839-4567-bd5b-8332916dd0f4)
 
 ### Client Side:
 In this part of the design, we outline the key architectural choices and design patterns employed in the development of our mobile applications. The architecture is structured around the MVVM (Model-View-ViewModel) pattern, with the addition of a Repository, a Singleton and the use of the Observer design pattern (facilitated by LiveData in Android). The following diagrams and explanations provide a detailed overview of our architecture design:
@@ -81,6 +81,11 @@ The MVVM pattern separates our application into three primary components:
 
 ### Server side:
 
+**MVC (Model-View-Controller) Pattern: **
+- The patter is ideal for our backend server due to its clear separation of concerns. This separation allows for independent modification of  data handling logic (Model), and control flow logic (Controller), simplifying maintenance and scalability. The Model ensures accurate management of sensitive financial data, while the View allows for flexible presentation of this data, in this case, the view is in the client side. Lastly, the Controller provides well-managed application flow and efficient processing of business logic and incoming requests. Thus, MVC provides a robust, maintainable structure that can adapt to your application’s evolving needs.
+
+** Adapter: **
+-  In the context of your client-server architecture,  integrating an external service or API that returns data in a format not compatible with the application is a challenge. Instead of modifying the existing codebase, we create an adapter that translates or ‘adapts’ the data from the external service into a format that the application can easily handle. This not only preserves the integrity of the original code but also provides a flexible approach to handle future integrations with other services. The Adapter pattern thus promotes code reusability, maintainability, and scalability.
 
 
 ## 4. List of implemented features (IF)
