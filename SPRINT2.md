@@ -8,7 +8,7 @@
 
 Below is a list of the business questions to be implemented for sprint 2 along with their rationale. In each case, the person in charge of implementation is also indicated:
 
-* How many days does the user have a negative balance?
+* How many days does the user have a negative balance? (Type 2)
 
 This question will help us to decide if it’s necessary to implement a guide to help the user control his/her finances and accomplish his/her goals in the app and tell him/her how to avoid a negative balance
 
