@@ -81,10 +81,10 @@ The MVVM pattern separates our application into three primary components:
 
 ### Server side:
 
-**MVC (Model-View-Controller) Pattern: **
+**MVC (Model-View-Controller) Pattern:**
 - The patter is ideal for our backend server due to its clear separation of concerns. This separation allows for independent modification of  data handling logic (Model), and control flow logic (Controller), simplifying maintenance and scalability. The Model ensures accurate management of sensitive financial data, while the View allows for flexible presentation of this data, in this case, the view is in the client side. Lastly, the Controller provides well-managed application flow and efficient processing of business logic and incoming requests. Thus, MVC provides a robust, maintainable structure that can adapt to your application’s evolving needs.
 
-** Adapter: **
+**Adapter:**
 -  In the context of your client-server architecture,  integrating an external service or API that returns data in a format not compatible with the application is a challenge. Instead of modifying the existing codebase, we create an adapter that translates or ‘adapts’ the data from the external service into a format that the application can easily handle. This not only preserves the integrity of the original code but also provides a flexible approach to handle future integrations with other services. The Adapter pattern thus promotes code reusability, maintainability, and scalability.
 
 
