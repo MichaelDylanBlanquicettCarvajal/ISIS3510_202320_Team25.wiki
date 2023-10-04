@@ -4,6 +4,8 @@
 
 * Swift repository: [iOS-App](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25)
 
+* Backend repository [Backend](https://github.com/jeberdugo/AndeSaves_Backend)
+
 ## 1. Implemented Business Questions
 
 Below is a list of the business questions to be implemented for sprint 2 along with their rationale. In each case, the person in charge of implementation is also indicated:
