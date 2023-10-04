@@ -91,7 +91,7 @@ This section lists and briefly describes all the features implemented for this s
 * **functionality that answers type 2 questions:** When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
 
 ## 5. Ethics video
-* Link: https://youtu.be/IRh6Nw1adqo
+* Link: https://youtu.be/uuUYaHxOCOs
 
 ## 6. Contributions
 #### Juan Sebastian Sanchez Delgado (Swift Team)
