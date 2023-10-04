@@ -53,14 +53,12 @@ The designed pipeline is a batch processing pipeline, which is suitable for our 
 By using this stack, we are going to be able to make complex analysis of large datasets and make important deductions and predictions about our costumers which not require real-time processing of data, but rather periodic updates.
 
 ## 3. Architectural Design (AD) [Max 15 points] 
-Regarding the architecture, because the development flow for each platform is not the same, the designed architectures differ in some aspects. For this reason, it was decided to describe each one of them separately in two different sections.
+Regarding the architecture, we choose a Client-Server architecture with a Mobile Application on the client side and a Node.js server on the server side.
 
-### 3.1 Architecture for iOS implementation
+![Architecture drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/53890264/6ee83caa-fd72-4421-a296-82b0ce96d0bb)
 
-### 3.2 Architecture for Android implementation (MVVM, Repository, Singleton, and Observer Pattern)
-![ArchitectureKotlin drawio](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69486549/f3a2ea2e-1d34-436a-9af3-2d51b7db2bf5)
-
-In this architecture design, we outline the key architectural choices and design patterns employed in the development of our mobile application. The architecture is structured around the MVVM (Model-View-ViewModel) pattern, with the addition of a Repository, a Singleton and the use of the Observer design pattern (facilitated by LiveData in Android). The following diagrams and explanations provide a detailed overview of our architecture design:
+### Client Side:
+In this part of the design, we outline the key architectural choices and design patterns employed in the development of our mobile applications. The architecture is structured around the MVVM (Model-View-ViewModel) pattern, with the addition of a Repository, a Singleton and the use of the Observer design pattern (facilitated by LiveData in Android). The following diagrams and explanations provide a detailed overview of our architecture design:
 
 **MVVM (Model-View-ViewModel) Pattern:**
 The MVVM pattern separates our application into three primary components:
@@ -80,6 +78,10 @@ The MVVM pattern separates our application into three primary components:
 
 **Firebase Integration:**
 - Our Repository seamlessly connects to the Firebase database to interact with external data. This decouples the data layer from the rest of the application, ensuring flexibility and scalability in case of future data source changes.
+
+### Server side:
+
+
 
 ## 4. List of implemented features (IF)
 This section lists and briefly describes all the features implemented for this sprint. To make it clearer which type of feature is being referred to, for each feature the type is explicitly mentioned.
