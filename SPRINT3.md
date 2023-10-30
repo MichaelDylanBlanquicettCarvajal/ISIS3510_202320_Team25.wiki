@@ -17,3 +17,7 @@
 
 
 ## 7. Caching Strategies
+
+
+## 8. Ethics video
+Link: 
