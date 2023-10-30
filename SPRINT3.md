@@ -17,6 +17,9 @@ This section lists and briefly describes all the features implemented for this s
 * Functionality that uses external services: To storage user´s data and photos of transactions Firebase Database and Firebase Storage will be used, respectively.
 * Functionality that answers type 2 questions: When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
 * Smart Feature: Base on transactions history of the last month a linear regression model was built to predict next month incomes and expenses.
+* Storage Images Locally: It is possible to save transactions photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
+* Cache backup: When internet connection is nos stable, it is possible to still accessing the most relevant data by using data cache version.
+* Synchronize data: When internet connection is restored, to warranty that data is consistent in both sources, the last updates that were made by the user are uploaded to firebase database.
 
 
 ## 3. BQ for Sprint 3
