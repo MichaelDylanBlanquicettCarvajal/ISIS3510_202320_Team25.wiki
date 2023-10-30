@@ -1,3 +1,10 @@
+## Repositories
+
+* Kotlin repository: [Android-App](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25)
+
+* Swift repository: [iOS-App](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25)
+
+
 ## 1. Eventual Connectivity Scenarios [Max 15 points] 
 
 
