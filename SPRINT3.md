@@ -16,19 +16,19 @@ In the following, the different eventual connectivity scenarios are presented al
 | ------------- | ------------- |
 | Event Description  | The user is about to go to the virtual bank account of choice through the browser. |
 | System Response  |  To avoid redirecting the user to external sites when there is no connection, the application detects that the internet connection is unstable and issues an alert to warn the user. |
-| Possible anti-patterns  | Anti-pattern 6 & 10: Redirection without connectivity check |
-| Caching + Retrieving Strategy | Always Online &  |
-| Store type  | Local cache using user defaults |
-| Store Data Type | Boolean variable |
+| Possible anti-patterns  | Anti-pattern 6 & 10: Redirection without connectivity check. |
+| Caching + Retrieving Strategy | Always Online. |
+| Store type  | Local cache using user defaults. |
+| Store Data Type | Boolean variable. |
 
 | Connectivity Scenario ID | 2 |
 | ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible anti-patterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
+| Event Description  | The user wants to add a new transaction (revenue or expense), but there is no internet connection. |
+| System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error. The new transaction is added to the local cache. As soon as the connection is reestablished, the new transaction is uploaded to firebase. |
+| Possible anti-patterns  | Blocked app and Unavailable Functionality after Connection Recovery. |
+| Caching + Retrieving Strategy | Online First & Expiration Policy. |
+| Store type  | Local cache using user defaults. |
+| Store Data Type | Array of dictionaries ([[String: Any]]) |
 
 | Connectivity Scenario ID | 3 |
 | ------------- | ------------- |
