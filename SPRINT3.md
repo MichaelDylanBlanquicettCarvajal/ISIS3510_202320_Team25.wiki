@@ -14,18 +14,18 @@ In the following, the different eventual connectivity scenarios are presented al
 
 | Connectivity Scenario ID | 1 |
 | ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible antipatterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
+| Event Description  | The user is about to go to the virtual bank account of choice through the browser. |
+| System Response  |  To avoid redirecting the user to external sites when there is no connection, the application detects that the internet connection is unstable and issues an alert to warn the user. |
+| Possible anti-patterns  | Anti-pattern 6 & 10: Redirection without connectivity check |
+| Caching + Retrieving Strategy | Always Online &  |
+| Store type  | Local cache using user defaults |
+| Store Data Type | Boolean variable |
 
 | Connectivity Scenario ID | 2 |
 | ------------- | ------------- |
 | Event Description  |   |
 | System Response  |   |
-| Possible antipatterns  |   |
+| Possible anti-patterns  |   |
 | Caching + Retrieving Strategy |  |
 | Store type  |  |
 | Store Data Type |  |
@@ -34,7 +34,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | ------------- | ------------- |
 | Event Description  |   |
 | System Response  |   |
-| Possible antipatterns  |   |
+| Possible anti-patterns  |   |
 | Caching + Retrieving Strategy |  |
 | Store type  |  |
 | Store Data Type |  |
@@ -43,7 +43,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | ------------- | ------------- |
 | Event Description  |   |
 | System Response  |   |
-| Possible antipatterns  |   |
+| Possible anti-patterns  |   |
 | Caching + Retrieving Strategy |  |
 | Store type  |  |
 | Store Data Type |  |
