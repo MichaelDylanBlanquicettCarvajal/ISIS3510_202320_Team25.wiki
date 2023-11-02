@@ -12,6 +12,41 @@ For this sprint, we opted to change to an online first strategy in which if ther
 
 In the following, the different eventual connectivity scenarios are presented along with a brief description, the strategies implemented for their management and a clear explanation of how the application in question behaves in them.
 
+| Connectivity Scenario ID | 1 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible antipatterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
+
+| Connectivity Scenario ID | 2 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible antipatterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
+
+| Connectivity Scenario ID | 3 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible antipatterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
+
+| Connectivity Scenario ID | 4 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible antipatterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
 
 ## 2. List of Features Implemented
 This section lists and briefly describes all the features implemented for this sprint. To make it clearer which type of feature is being referred to, for each feature the type is explicitly mentioned.
