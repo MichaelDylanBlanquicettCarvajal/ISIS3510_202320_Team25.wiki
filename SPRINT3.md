@@ -6,6 +6,11 @@
 
 
 ## 1. Eventual Connectivity Scenarios [Max 15 points] 
+Before describing the eventual connectivity strategies and scenarios to be handled. It is essential to provide some context about how connectivity is handled in the application. Initially, as a data retrieval strategy, although there were some basic data that were stored in cache, the application was always connected, that is, the requests were always retrieved from an external server (Firebase) through the Internet.
+
+For this sprint, we opted to change to an online first strategy in which if there is no internet, the data is retrieved from the local cache (Network falling back to cache). With respect to data fetching strategies, an expiration policy strategy will be employed to determine when to update the cached data. Specifically, it was established that, in case of not receiving a response to a request made to the backend in 0.5 seconds, the cache should be refreshed and temporarily desist from accessing firebase while the connection is established. Also, background fetch was implemented to update the cache data as soon as the application is executed.
+
+In the following, the different eventual connectivity scenarios are presented along with a brief description, the strategies implemented for their management and a clear explanation of how the application in question behaves in them.
 
 
 ## 2. List of Features Implemented
