@@ -110,9 +110,7 @@ This section lists and briefly describes all the features implemented for this s
 
 ## 3. BQ for Sprint 3
 The following are the business questions implemented for sprint 3:
-* 
-* 
-* 
+
 
 ## 4. Eventual Connectivity Strategies
 
