@@ -124,7 +124,8 @@ The following are the business questions implemented for sprint 3:
 
 
 ## 5. Local Storage Characteristics
-
+* **Preferences:** Key-value structure for storing tuples that are persisted
+* **App-Specific Files:** Files that are only accessible from the application and are deleted with the app
 
 ## 6. Multi-threading Strategies
 
