@@ -112,7 +112,7 @@ This section lists and briefly describes all the features implemented for this s
 The following are the business questions implemented for sprint 3:
 
 
-## 4. Eventual Connectivity Strategies
+## 4. Eventual Connectivity and caching Strategies
 
 #### Data Caching and Retrieving strategies
 * **Online first and Network falling back to cache:** content is queried first from internet, and then from local cache if not available via internet (All views except summary view).
@@ -138,9 +138,6 @@ The following are the business questions implemented for sprint 3:
 ### Android (Kotlin)
 * Coroutines that allows for suspending functions in main thread and background threads (Dispathcher.Default)
 * Async Coroutines
-
-
-## 7. Caching Strategies
 
 
 ## 8. Ethics video
