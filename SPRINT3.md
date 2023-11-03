@@ -140,5 +140,5 @@ The following are the business questions implemented for sprint 3:
 * Async Coroutines
 
 
-## 8. Ethics video
+## 7. Ethics video
 Link: 
