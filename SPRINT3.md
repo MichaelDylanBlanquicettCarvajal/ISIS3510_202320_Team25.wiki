@@ -128,6 +128,16 @@ The following are the business questions implemented for sprint 3:
 * **App-Specific Files:** Files that are only accessible from the application and are deleted with the app
 
 ## 6. Multi-threading Strategies
+### iOS (Swift)
+* Unique API for handling multithreading in iOS apps
+* Async execution (threads)
+* Concurrent and Serial execution (threads)
+* Predefined dispatch queues for execution of tasks based on QoS attributes
+* Establishing dispatch groups wit timers to manage async tasks execution 
+
+### Android (Kotlin)
+* Coroutines that allows for suspending functions in main thread and background threads (Dispathcher.Default)
+* Async Coroutines
 
 
 ## 7. Caching Strategies
