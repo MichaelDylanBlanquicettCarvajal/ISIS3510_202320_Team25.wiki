@@ -24,22 +24,49 @@ In the following, the different eventual connectivity scenarios are presented al
 | Connectivity Scenario ID | 2 |
 | ------------- | ------------- |
 | Event Description  | The user wants to add a new transaction (revenue or expense), but there is no internet connection. |
-| System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error. The new transaction is added to the local cache. As soon as the connection is reestablished, the new transaction is uploaded to firebase. |
+| System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then the new transaction is added to the local cache. As soon as the connection is reestablished, the new transaction is uploaded to firebase. |
 | Possible anti-patterns  | Blocked app and Unavailable Functionality after Connection Recovery. |
 | Caching + Retrieving Strategy | Online First & Expiration Policy. |
 | Store type  | Local cache using user defaults. |
-| Store Data Type | Array of dictionaries ([[String: Any]]) |
+| Store Data Type | Key value <String, String (JSON)> |
 
 | Connectivity Scenario ID | 3 |
 | ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible anti-patterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
+| Event Description  | The user wants either to consult his transactions or to delete one of these but the internet connection is not stable. |
+| System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then CRUD operations of transactions are carried out locally using local cache memory.|
+| Possible anti-patterns  | Lost Content & Unexpected Result from Background process |
+| Caching + Retrieving Strategy | Online First & Expiration Policy. |
+| Store type  | Local cache using user defaults. |
+| Store Data Type | Key value <String, String (JSON)> |
 
 | Connectivity Scenario ID | 4 |
+| ------------- | ------------- |
+| Event Description  | User wants to store or view an image of a given transaction just when the internet connection is lost  |
+| System Response  | If the system receives a firebase error or more than 0.5 seconds have elapsed without receiving a response, then the image is temporarily managed locally. |
+| Possible anti-patterns  | Lost Content & Unexpected Result from Background process |
+| Caching + Retrieving Strategy | Online First & Expiration Policy |
+| Store type  | Local storage, App specific files. |
+| Store Data Type | Key value <String, String (PNG)> |
+
+| Connectivity Scenario ID | 5 |
+| ------------- | ------------- |
+| Event Description  | A user wants to check his tags and/or add or delete one when there is no internet connection |
+| System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then CRUD operations of tags are carried out locally using local cache memory. |
+| Possible anti-patterns  | Lost Content & Unexpected Result from Background process |
+| Caching + Retrieving Strategy | Online First & Expiration Policy. |
+| Store type  | Local cache using user defaults |
+| Store Data Type | Key value <String, String (JSON)> |
+
+| Connectivity Scenario ID | 6 |
+| ------------- | ------------- |
+| Event Description  | A user queries his personal information within the application settings and the connection is lost. |
+| System Response  | The system detects that there is no internet connection when it does not receive a complete response from the server, so it uses the cache copy of these instead. |
+| Possible anti-patterns  | Lost Content |
+| Caching + Retrieving Strategy | Online First, at launch time (background fetch), Expiration Policy. |
+| Store type  | Local cache using user defaults |
+| Store Data Type | Key value <String, String (JSON)> |
+
+| Connectivity Scenario ID | 7 |
 | ------------- | ------------- |
 | Event Description  |   |
 | System Response  |   |
@@ -47,6 +74,34 @@ In the following, the different eventual connectivity scenarios are presented al
 | Caching + Retrieving Strategy |  |
 | Store type  |  |
 | Store Data Type |  |
+
+| Connectivity Scenario ID | 8 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible anti-patterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
+
+| Connectivity Scenario ID | 9 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible anti-patterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
+
+| Connectivity Scenario ID | 10 |
+| ------------- | ------------- |
+| Event Description  |   |
+| System Response  |   |
+| Possible anti-patterns  |   |
+| Caching + Retrieving Strategy |  |
+| Store type  |  |
+| Store Data Type |  |
+
 
 ## 2. List of Features Implemented
 This section lists and briefly describes all the features implemented for this sprint. To make it clearer which type of feature is being referred to, for each feature the type is explicitly mentioned.
