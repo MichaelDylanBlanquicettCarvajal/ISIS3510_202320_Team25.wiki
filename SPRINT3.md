@@ -12,16 +12,16 @@ For this sprint, we opted to change to an online first strategy in which if ther
 
 In the following, the different eventual connectivity scenarios are presented along with a brief description, the strategies implemented for their management and a clear explanation of how the application in question behaves in them.
 
-| Connectivity Scenario ID | 1 |
+| Eventual Connectivity Scenario ID | 1 |
 | ------------- | ------------- |
 | Event Description  | The user is about to go to the virtual bank account of choice through the browser. |
 | System Response  |  To avoid redirecting the user to external sites when there is no connection, the application detects that the internet connection is unstable and issues an alert to warn the user. |
 | Possible anti-patterns  | Anti-pattern 6 & 10: Redirection without connectivity check. |
 | Caching + Retrieving Strategy | Always Online. |
 | Store type  | Local cache using user defaults. |
-| Store Data Type | Boolean variable. |
+| Store Data Type | Key value <String, Boolean> |
 
-| Connectivity Scenario ID | 2 |
+| Eventual Connectivity Scenario ID | 2 |
 | ------------- | ------------- |
 | Event Description  | The user wants to add a new transaction (revenue or expense), but there is no internet connection. |
 | System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then the new transaction is added to the local cache. As soon as the connection is reestablished, the new transaction is uploaded to firebase. |
@@ -30,7 +30,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | Store type  | Local cache using user defaults. |
 | Store Data Type | Key value <String, String (JSON)> |
 
-| Connectivity Scenario ID | 3 |
+| Eventual Connectivity Scenario ID | 3 |
 | ------------- | ------------- |
 | Event Description  | The user wants either to consult his transactions or to delete one of these but the internet connection is not stable. |
 | System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then CRUD operations of transactions are carried out locally using local cache memory.|
@@ -39,7 +39,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | Store type  | Local cache using user defaults. |
 | Store Data Type | Key value <String, String (JSON)> |
 
-| Connectivity Scenario ID | 4 |
+| Eventual Connectivity Scenario ID | 4 |
 | ------------- | ------------- |
 | Event Description  | User wants to store or view an image of a given transaction just when the internet connection is lost  |
 | System Response  | If the system receives a firebase error or more than 0.5 seconds have elapsed without receiving a response, then the image is temporarily managed locally. |
@@ -48,7 +48,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | Store type  | Local storage, App specific files. |
 | Store Data Type | Key value <String, String (PNG)> |
 
-| Connectivity Scenario ID | 5 |
+| Eventual Connectivity Scenario ID | 5 |
 | ------------- | ------------- |
 | Event Description  | A user wants to check his tags and/or add or delete one when there is no internet connection |
 | System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then CRUD operations of tags are carried out locally using local cache memory. |
@@ -57,7 +57,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | Store type  | Local cache using user defaults |
 | Store Data Type | Key value <String, String (JSON)> |
 
-| Connectivity Scenario ID | 6 |
+| Eventual Connectivity Scenario ID | 6 |
 | ------------- | ------------- |
 | Event Description  | A user queries his personal information within the application settings and the connection is lost. |
 | System Response  | The system detects that there is no internet connection when it does not receive a complete response from the server, so it uses the cache copy of these instead. |
@@ -66,7 +66,25 @@ In the following, the different eventual connectivity scenarios are presented al
 | Store type  | Local cache using user defaults |
 | Store Data Type | Key value <String, String (JSON)> |
 
-| Connectivity Scenario ID | 7 |
+| Eventual Connectivity Scenario ID | 7 |
+| ------------- | ------------- |
+| Event Description  | The user is about to log out. Because the internet connection is unstable, the Firebase authentication API cannot be invoked. |
+| System Response  | For security reasons, an alert appears indicating to the user that the request cannot be completed because there is no connection. By default, the session is automatically closed after a certain period of time. |
+| Possible anti-patterns  | Unexpected Result from Background process & Unavailable Functionality after Connection Recovery |
+| Caching + Retrieving Strategy | Always Online. |
+| Store type  | Local cache using user defaults. |
+| Store Data Type | Key value <String, Boolean> |
+
+| Eventual Connectivity Scenario ID | 8 |
+| ------------- | ------------- |
+| Event Description  | A user wants to check his budgets and/or add or delete one when there is no internet connection  |
+| System Response  | When making a request to the remote database the system does not receive a response after 0.5 seconds or directly receives an error, then CRUD operations of budgets are carried out locally using local cache memory. |
+| Possible anti-patterns  | Lost Content & Unexpected Result from Background process |
+| Caching + Retrieving Strategy | Online First & Expiration Policy. |
+| Store type  | Local cache using user defaults |
+| Store Data Type | Key value <String, String (JSON)> |
+
+| Eventual Connectivity Scenario ID | 9 |
 | ------------- | ------------- |
 | Event Description  |   |
 | System Response  |   |
@@ -75,25 +93,7 @@ In the following, the different eventual connectivity scenarios are presented al
 | Store type  |  |
 | Store Data Type |  |
 
-| Connectivity Scenario ID | 8 |
-| ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible anti-patterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
-
-| Connectivity Scenario ID | 9 |
-| ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible anti-patterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
-
-| Connectivity Scenario ID | 10 |
+| Eventual Connectivity Scenario ID | 10 |
 | ------------- | ------------- |
 | Event Description  |   |
 | System Response  |   |
