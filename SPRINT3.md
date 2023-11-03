@@ -126,6 +126,7 @@ The following are the business questions implemented for sprint 3:
 ## 5. Local Storage Characteristics
 * **Preferences:** Key-value structure for storing tuples that are persisted
 * **App-Specific Files:** Files that are only accessible from the application and are deleted with the app
+* **LocalStorage DB :** Utilizing Room in Kotlin to store data in a structured, efficient manner, ensuring that these files are only accessible from the application and are deleted when the app is uninstalled.
 
 ## 6. Multi-threading Strategies
 ### iOS (Swift)
@@ -136,7 +137,7 @@ The following are the business questions implemented for sprint 3:
 * Establishing dispatch groups wit timers to manage async tasks execution 
 
 ### Android (Kotlin)
-* Coroutines that allows for suspending functions in main thread and background threads (Dispathcher.Default)
+* Coroutines that allows for suspending functions in main thread and background threads (Dispatchers.Main, Dispatchers.IO)
 * Async Coroutines
 
 
