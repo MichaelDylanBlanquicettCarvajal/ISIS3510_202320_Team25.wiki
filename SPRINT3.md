@@ -86,21 +86,12 @@ In the following, the different eventual connectivity scenarios are presented al
 
 | Eventual Connectivity Scenario ID | 9 |
 | ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible anti-patterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
-
-| Eventual Connectivity Scenario ID | 10 |
-| ------------- | ------------- |
-| Event Description  |   |
-| System Response  |   |
-| Possible anti-patterns  |   |
-| Caching + Retrieving Strategy |  |
-| Store type  |  |
-| Store Data Type |  |
+| Event Description  | The user wants to consult the graphs and some statistics of his transactions when he is not connected to the internet. |
+| System Response  | As all data in this view is managed exclusively using local cache, whether or not there is an internet connection does not affect the system's operation in principle. |
+| Possible anti-patterns  |  |
+| Caching + Retrieving Strategy | At launch time & Always offline|
+| Store type  | Local cache using user defaults |
+| Store Data Type | Key value <String, String (JSON) |
 
 
 ## 2. List of Features Implemented
@@ -118,9 +109,20 @@ This section lists and briefly describes all the features implemented for this s
 
 
 ## 3. BQ for Sprint 3
-
+The following are the business questions implemented for sprint 3:
+* 
+* 
+* 
 
 ## 4. Eventual Connectivity Strategies
+
+#### Data Caching and Retrieving strategies
+* **Online first and Network falling back to cache:** content is queried first from internet, and then from local cache if not available via internet (All views except summary view).
+* **Always offline:** Summary view content is never requested from internet.
+
+#### Data Fetching stategies
+* **At launch time (background fetch):** the data is updated by using a background worker
+* **Expiration policy:** every x secs/mins data is updated; the expiration time can be set up by the user
 
 
 ## 5. Local Storage Characteristics
