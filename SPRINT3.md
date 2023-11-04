@@ -111,6 +111,25 @@ This section lists and briefly describes all the features implemented for this s
 ## 3. BQ for Sprint 3
 The following are the business questions implemented for sprint 3:
 
+* What percentage of expenses are accompanied by photos? (Type 3)
+
+This question can help you understand the level of user engagement with the photo feature and whether it's worth investing in its improvement or promotion.
+
+* How many users set budget limits? (Type 3)
+
+This can help you assess the popularity of the budgeting feature and its effectiveness in helping users manage their finances.
+
+* What are the most common income sources reported by users? (Type 4)
+
+Understanding the primary sources of income for your users can inform potential partnerships or services that you could offer to them.
+
+* How frequently do users opt for the "OTHER" category when recording their expense entries? (Type 2)
+
+This can help identify whether users find the category selection process cumbersome and if there's room for improvement.
+
+* What is the average balance in users' accounts at the end of each month? (Type 2)
+
+This question can help to understand users' financial stability and trends in their account balances.
 
 ## 4. Eventual Connectivity and caching Strategies
 
