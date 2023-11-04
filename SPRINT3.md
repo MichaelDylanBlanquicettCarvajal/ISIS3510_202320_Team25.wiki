@@ -163,4 +163,4 @@ This question can help to understand users' financial stability and trends in th
 
 
 ## 7. Ethics video
-Link: 
+Link: https://www.youtube.com/watch?v=ArQVINqnITM
