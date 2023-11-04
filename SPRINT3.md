@@ -1,3 +1,5 @@
+_**We are a group of five members because one member, Cesar from Kotlin, withdrew from the course.**_
+
 ## Repositories
 
 * Kotlin repository: [Android-App](https://github.com/MichaelDylanBlanquicettCarvajal/AndesSaves-Kotlin-Grupo_25)
