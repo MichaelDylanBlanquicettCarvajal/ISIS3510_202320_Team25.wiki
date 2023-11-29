@@ -6,25 +6,25 @@
 
 ### 3.1 List of all the Features
 #### 3.1.1 Sprint 2 Features
-* **Context aware functionality: ** It is possible to delete text fields content by shanking the user physical device. This action can be do it when creating a new transaction.
-* **functionality that uses at least one sensor: ** When creating a new transaction, whether it is an expense or an income transaction, it is possible to upload a photo with the receipt or bank statement so that it can be consulted later by the user in the transactions view.
-* **Functionality for users authentication: ** The implementation of this function was done in different ways for each platform. First, for both platforms we will use the account management function provided by firebase through its API. 
-* **Functionality that uses external services: ** To storage user's data and photos of transactions Firebase Database and Firebase Storage will be used, respectively.
+* **Context aware functionality:** It is possible to delete text fields content by shanking the user physical device. This action can be do it when creating a new transaction.
+* **functionality that uses at least one sensor:** When creating a new transaction, whether it is an expense or an income transaction, it is possible to upload a photo with the receipt or bank statement so that it can be consulted later by the user in the transactions view.
+* **Functionality for users authentication:** The implementation of this function was done in different ways for each platform. First, for both platforms we will use the account management function provided by firebase through its API. 
+* **Functionality that uses external services:** To storage user's data and photos of transactions Firebase Database and Firebase Storage will be used, respectively.
 * **Functionality that answers type 2 questions: ** When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
-* **Smart Feature: ** Base on transactions history of the last month a linear regression model was built to predict next month incomes and expenses.
+* **Smart Feature:** Base on transactions history of the last month a linear regression model was built to predict next month incomes and expenses.
 
 
 #### 3.1.2 Sprint 3 Features
-* Storage Images Locally: It is possible to save transactions photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
-* Cache backup: When internet connection is nos stable, it is possible to still accessing the most relevant data by using data cache version.
-* Synchronize data: When internet connection is restored, to warranty that data is consistent in both sources, the last updates that were made by the user are uploaded to firebase database.
+* **Storage Images Locally:** It is possible to save transactions photos on files in any of the platforms. In this way, it is possible to access these no matter how good is internet connection.
+* **Cache backup:** When internet connection is nos stable, it is possible to still accessing the most relevant data by using data cache version.
+* **Synchronize data:** When internet connection is restored, to warranty that data is consistent in both sources, the last updates that were made by the user are uploaded to firebase database.
 
 
 #### 3.1.3 Sprint 4 Features
-**Managing Group Budgets: ** Send requests to add a person to the group budgets through email invitations. There should be 2 new views: one to send requests and one to accept them. In case there is not an stable internet connection or a Firebase error is received the app would use cache instead and notify the user about the problem (Caching strategies).
-**Articles Function: ** New view with news and articles about personal finance. If there is not internet connection the last articles saved using local storage will be displayed (Local Storage).
-**Suggestions System: ** Send complaints or suggestions via configuration. As a measure to prevent bugs an internet related problems, concurrency will be use to manage errors and to change the content of the view instantly using the main thread (Concurrency).
-**In-app Advertisement: ** Banner advertisement in the main menu (Concurrency).
+**Managing Group Budgets:** Send requests to add a person to the group budgets through email invitations. There should be 2 new views: one to send requests and one to accept them. In case there is not an stable internet connection or a Firebase error is received the app would use cache instead and notify the user about the problem (Caching strategies).
+**Articles Function:** New view with news and articles about personal finance. If there is not internet connection the last articles saved using local storage will be displayed (Local Storage).
+**Suggestions System:** Send complaints or suggestions via configuration. As a measure to prevent bugs an internet related problems, concurrency will be use to manage errors and to change the content of the view instantly using the main thread (Concurrency).
+**In-app Advertisement:** Banner advertisement in the main menu (Concurrency).
 
 ### 3.2 Business Questions Implemented
 #### 3.2.1 Sprint 2 BQ
