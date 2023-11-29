@@ -86,8 +86,8 @@ This question can help to understand users' financial stability and trends in th
 * **Always offline:** Summary view content is never requested from internet.
 
 ##### Data Fetching stategies
-* **Pull (on user demand):** the data is retrieved from firebase by using using a particular command and path.
 * **At launch time (background fetch):** the data is updated by using a background worker
+* **Expiration policy:** every x secs/mins data is updated; the expiration time can be set up by the user
 
 
 #### 3.3.2 Sprint 4 Strategies
@@ -95,8 +95,9 @@ This question can help to understand users' financial stability and trends in th
 * **Online first and Network falling back to cache:** content is queried first from internet, and then from local cache if not available via internet (All views except summary view). All the new functions of this Sprint follow this strategy.
 
 ##### Data Fetching stategies
+* **Pull (on user demand):** the data is retrieved from firebase by using using a particular command and path.
 * **At launch time (background fetch):** the data is updated by using a background worker
-* **Expiration policy:** every x secs/mins data is updated; the expiration time can be set up by the user
+
 
 ### 3.4 local storage strategies
 #### 3.4.1 Sprint 3 Strategies
@@ -150,3 +151,6 @@ This question can help to understand users' financial stability and trends in th
 
 ##### Android (Kotlin)
 * **Android.util.LruCache <K, V>:** Optimized cache (map) that evicts least-recently-used items. If not referenced anywhere, then the evicted objects are eligible for garbage collection.
+
+## 4. Ethics Video
+* **Link:**
