@@ -10,7 +10,21 @@ The innovative features implemented in our app directly contribute to the unique
 Moreover, our app's strategic alignment with business questions showcases a commitment to understanding and addressing user preferences. By leveraging insights into group budget adoption, user categorization behaviors, and more, our app actively evolves to meet user needs. This user-centric approach not only fulfills our value proposition but also positions our app as an indispensable tool, empowering users to confidently manage their finances, make informed decisions, and achieve their financial goals effortlessly.
 
 ## 2. Micro-optimization strategies
-Before proceeding to design and implement the corresponding micro-optimizations, it is essential to evaluate the current performance of the application in terms of memory management, GPU rendering, threding, etc. For this purpose, the profiling tools seen in the course will be used:
+Before proceeding to design and implement the corresponding micro-optimizations, it is essential to evaluate the current performance of the application in terms of memory management, GPU rendering, threding, etc. For this purpose, the profiling tools seen in the course will be used. 
+
+In order to ensure the uniformity and consistency of tests before and after applying the relevant microptimizations. A test routine is built in which the most relevant functionalities of the application are executed as well as those that could most compromise the application's performance. It is important to clarify that all the tests carried out were done on a real device, ensuring that the initial conditions were as similar as possible
+
+#### Test Routine
+1. Open the application
+2. Register 
+3. Log in with the newly created account 
+4. Go to the tag section, create 5 new ones and then delete 2 of the recently created ones
+5. Create 5 new transactions by attaching a transaction photo to each of them 
+6. Go to the History View and view the newly created transaction, enter one of them to see all the transaction details. Finally go back and remove 2 of the newly created transactions
+7. Go to the budget view and create 3 new ones
+8. Consult the information contained in the Summary View, including the predictive analysis
+9. Send 3 suggestions in Settings view 
+10. Close login
 
 ### 2.1 Initial Performance Evaluation
 
