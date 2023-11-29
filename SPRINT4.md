@@ -14,6 +14,8 @@ Before proceeding to design and implement the corresponding micro-optimizations,
 
 ### 2.1 Initial Performance Evaluation
 
+### 2.2 Microoptimizations Implementation
+
 ## 3. Functionalities Implemented
 
 ### 3.1 List of all the Features
