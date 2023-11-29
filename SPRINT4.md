@@ -3,6 +3,9 @@ _**We are a group of five members because one member, Cesar from Kotlin, withdre
 ## 1. Value Proposition
 
 ## 2. Micro-optimization strategies
+Before proceeding to design and implement the corresponding micro-optimizations, it is essential to evaluate the current performance of the application in terms of memory management, GPU rendering, threding, etc. For this purpose, the profiling tools seen in the course will be used:
+
+### 2.1 Initial Performance Evaluation
 
 ## 3. Functionalities Implemented
 
@@ -12,7 +15,7 @@ _**We are a group of five members because one member, Cesar from Kotlin, withdre
 * **functionality that uses at least one sensor:** When creating a new transaction, whether it is an expense or an income transaction, it is possible to upload a photo with the receipt or bank statement so that it can be consulted later by the user in the transactions view.
 * **Functionality for users authentication:** The implementation of this function was done in different ways for each platform. First, for both platforms we will use the account management function provided by firebase through its API. 
 * **Functionality that uses external services:** To storage user's data and photos of transactions Firebase Database and Firebase Storage will be used, respectively.
-* **Functionality that answers type 2 questions: ** When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
+* **Functionality that answers type 2 questions:** When a transaction is created, if the balance is negative, the user is notified. Each time this event is identified, a unit is added to the variable to store the number of times the user has a negative balance.
 * **Smart Feature:** Base on transactions history of the last month a linear regression model was built to predict next month incomes and expenses.
 
 
@@ -78,16 +81,22 @@ This question can help to understand users' financial stability and trends in th
  
 ### 3.3 Eventual connectivity strategies
 #### 3.3.1 Sprint 3 Strategies
-##### Data Caching and Retrieving strategies
+##### Data Retrieving strategies
 * **Online first and Network falling back to cache:** content is queried first from internet, and then from local cache if not available via internet (All views except summary view).
 * **Always offline:** Summary view content is never requested from internet.
 
 ##### Data Fetching stategies
+* **Pull (on user demand):** the data is retrieved from firebase by using using a particular command and path.
 * **At launch time (background fetch):** the data is updated by using a background worker
-* **Expiration policy:** every x secs/mins data is updated; the expiration time can be set up by the user
 
 
 #### 3.3.2 Sprint 4 Strategies
+##### Data Retrieving strategies
+* **Online first and Network falling back to cache:** content is queried first from internet, and then from local cache if not available via internet (All views except summary view). All the new functions of this Sprint follow this strategy.
+
+##### Data Fetching stategies
+* **At launch time (background fetch):** the data is updated by using a background worker
+* **Expiration policy:** every x secs/mins data is updated; the expiration time can be set up by the user
 
 ### 3.4 local storage strategies
 #### 3.4.1 Sprint 3 Strategies
@@ -96,7 +105,8 @@ This question can help to understand users' financial stability and trends in th
 * **LocalStorage DB :** Utilizing Room in Kotlin to store data in a structured, efficient manner, ensuring that these files are only accessible from the application and are deleted when the app is uninstalled.
 
 #### 3.4.2 Sprint 4 Strategies
-
+* **Preferences:** Key-value structure for storing tuples that are persisted. It is used to keep a backup in case internet connection is lost in both app versions.
+* **LocalStorage DB :** Utilizing Room in Kotlin to store data in a structured, efficient manner, ensuring that these files are only accessible from the application and are deleted when the app is uninstalled. It is utilized to storage user's personal data to avoid to retrieve this data over and over again from firebase, despite it almost never changed.
 
 ### 3.5 Multi-threading strategies
 #### 3.5.1 Sprint 3 Strategies
@@ -112,6 +122,19 @@ This question can help to understand users' financial stability and trends in th
 * Async Coroutines
 
 #### 3.5.2 Sprint 4 Strategies
+##### iOS (Swift)
+* All Swift concurrency and multithreading strategies were implemented using the Grand Central Dispatch (GCD), which is all-in-one API for handling multithreading in iOS apps.
+* Async execution in the main thread to update the view content with recent changes. Specifically, this strategy was helpful to notify the user that a suggestion or a group budget were submitted correctly. 
+* Concurrent and Serial execution (threads)
+* Predefined dispatch queues for execution of tasks based on QoS attributes
+* Establishing dispatch groups with timers to manage async tasks execution
+
+
+##### Android (Kotlin)
+* Coroutines that allows for suspending functions in main thread and background threads (Dispatchers.Main, Dispatchers.IO)
+* Async Coroutines
+* Suspend and Resume for managing long term tasks (Coroutines)
+
 
 ### 3.6 Caching strategies
 #### 3.6.1 Sprint 3 Strategies
