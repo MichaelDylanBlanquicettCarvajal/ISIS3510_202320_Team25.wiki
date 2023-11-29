@@ -98,14 +98,14 @@ This question can help to understand users' financial stability and trends in th
 
 ### 3.5 Multi-threading strategies
 #### 3.5.1 Sprint 3 Strategies
-### iOS (Swift)
+##### iOS (Swift)
 * Unique API for handling multithreading in iOS apps
 * Async execution (threads)
 * Concurrent and Serial execution (threads)
 * Predefined dispatch queues for execution of tasks based on QoS attributes
 * Establishing dispatch groups with timers to manage async tasks execution 
 
-### Android (Kotlin)
+##### Android (Kotlin)
 * Coroutines that allows for suspending functions in main thread and background threads (Dispatchers.Main, Dispatchers.IO)
 * Async Coroutines
 
@@ -113,6 +113,14 @@ This question can help to understand users' financial stability and trends in th
 
 ### 3.6 Caching strategies
 #### 3.6.1 Sprint 3 Strategies
+##### iOS (Swift)
+* **NSCache<K,V>:** It holds strong references, and there are several auto-eviction policies, which remove elements when there is pressure for memory allocation from other apps.
 
+##### Android (Kotlin)
+* **Android.util.LruCache <K, V>:** Optimized cache (map) that evicts least-recently-used items. If not referenced anywhere, then the evicted objects are eligible for garbage collection.
 
 #### 3.6.2 Sprint 4 Strategies
+* **NSCache<K,V>:** It holds strong references, and there are several auto-eviction policies, which remove elements when there is pressure for memory allocation from other apps.
+
+##### Android (Kotlin)
+* **Android.util.LruCache <K, V>:** Optimized cache (map) that evicts least-recently-used items. If not referenced anywhere, then the evicted objects are eligible for garbage collection.
