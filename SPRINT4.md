@@ -76,20 +76,43 @@ This question can help to understand users' financial stability and trends in th
  
 ### 3.3 Eventual connectivity strategies
 #### 3.3.1 Sprint 3 Strategies
+##### Data Caching and Retrieving strategies
+* **Online first and Network falling back to cache:** content is queried first from internet, and then from local cache if not available via internet (All views except summary view).
+* **Always offline:** Summary view content is never requested from internet.
+
+##### Data Fetching stategies
+* **At launch time (background fetch):** the data is updated by using a background worker
+* **Expiration policy:** every x secs/mins data is updated; the expiration time can be set up by the user
+
 
 #### 3.3.2 Sprint 4 Strategies
 
 ### 3.4 local storage strategies
 #### 3.4.1 Sprint 3 Strategies
+* **Preferences:** Key-value structure for storing tuples that are persisted
+* **App-Specific Files:** Files that are only accessible from the application and are deleted with the app
+* **LocalStorage DB :** Utilizing Room in Kotlin to store data in a structured, efficient manner, ensuring that these files are only accessible from the application and are deleted when the app is uninstalled.
 
 #### 3.4.2 Sprint 4 Strategies
 
+
 ### 3.5 Multi-threading strategies
 #### 3.5.1 Sprint 3 Strategies
+### iOS (Swift)
+* Unique API for handling multithreading in iOS apps
+* Async execution (threads)
+* Concurrent and Serial execution (threads)
+* Predefined dispatch queues for execution of tasks based on QoS attributes
+* Establishing dispatch groups with timers to manage async tasks execution 
+
+### Android (Kotlin)
+* Coroutines that allows for suspending functions in main thread and background threads (Dispatchers.Main, Dispatchers.IO)
+* Async Coroutines
 
 #### 3.5.2 Sprint 4 Strategies
 
-### 3.6 Specify what is your caching strategies
+### 3.6 Caching strategies
 #### 3.6.1 Sprint 3 Strategies
+
 
 #### 3.6.2 Sprint 4 Strategies
