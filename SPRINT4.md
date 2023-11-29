@@ -1,3 +1,5 @@
+_**We are a group of five members because one member, Cesar from Kotlin, withdrew from the course.**_
+
 ## 1. Value Proposition
 
 ## 2. Micro-optimization strategies
@@ -120,6 +122,7 @@ This question can help to understand users' financial stability and trends in th
 * **Android.util.LruCache <K, V>:** Optimized cache (map) that evicts least-recently-used items. If not referenced anywhere, then the evicted objects are eligible for garbage collection.
 
 #### 3.6.2 Sprint 4 Strategies
+##### iOS (Swift)
 * **NSCache<K,V>:** It holds strong references, and there are several auto-eviction policies, which remove elements when there is pressure for memory allocation from other apps.
 
 ##### Android (Kotlin)
