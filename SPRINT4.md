@@ -4,7 +4,10 @@ _**We are a group of five members because one member, Cesar from Kotlin, withdre
 
 **Value Proposition:** _Our app is designed to be your ultimate financial companion, offering seamless expense tracking and comprehensive money management. With a user-friendly interface, our goal is to empower you to take control of your finances effortlessly. From intuitive transaction recording to predictive analytics, we provide a feature-rich experience that goes beyond traditional expense tracking. Whether you're aiming to save money, gain financial insights, or collaborate on group budgets, our app is your key to achieving your financial goals_.
 
+### Justification
+The innovative features implemented in our app directly contribute to the unique value it brings. For instance, shake-to-delete ensures a swift and error-free transaction entry, enhancing the overall efficiency of financial tracking. The inclusion of multimedia transaction records with photo uploads adds a visual dimension, giving users a comprehensive view of their financial history. Our secure authentication through Firebase underlines our commitment to user trust and data security.
 
+Moreover, our app's strategic alignment with business questions showcases a commitment to understanding and addressing user preferences. By leveraging insights into group budget adoption, user categorization behaviors, and more, our app actively evolves to meet user needs. This user-centric approach not only fulfills our value proposition but also positions our app as an indispensable tool, empowering users to confidently manage their finances, make informed decisions, and achieve their financial goals effortlessly.
 
 ## 2. Micro-optimization strategies
 Before proceeding to design and implement the corresponding micro-optimizations, it is essential to evaluate the current performance of the application in terms of memory management, GPU rendering, threding, etc. For this purpose, the profiling tools seen in the course will be used:
