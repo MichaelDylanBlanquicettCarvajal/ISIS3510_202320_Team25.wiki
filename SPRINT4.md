@@ -2,6 +2,10 @@ _**We are a group of five members because one member, Cesar from Kotlin, withdre
 
 ## 1. Value Proposition
 
+**Value Proposition:** _Our app is designed to be your ultimate financial companion, offering seamless expense tracking and comprehensive money management. With a user-friendly interface, our goal is to empower you to take control of your finances effortlessly. From intuitive transaction recording to predictive analytics, we provide a feature-rich experience that goes beyond traditional expense tracking. Whether you're aiming to save money, gain financial insights, or collaborate on group budgets, our app is your key to achieving your financial goals_.
+
+
+
 ## 2. Micro-optimization strategies
 Before proceeding to design and implement the corresponding micro-optimizations, it is essential to evaluate the current performance of the application in terms of memory management, GPU rendering, threding, etc. For this purpose, the profiling tools seen in the course will be used:
 
