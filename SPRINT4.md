@@ -21,10 +21,10 @@
 
 
 #### 3.1.3 Sprint 4 Features
-**Managing Group Budgets:** Send requests to add a person to the group budgets through email invitations. There should be 2 new views: one to send requests and one to accept them. In case there is not an stable internet connection or a Firebase error is received the app would use cache instead and notify the user about the problem (Caching strategies).
-**Articles Function:** New view with news and articles about personal finance. If there is not internet connection the last articles saved using local storage will be displayed (Local Storage).
-**Suggestions System:** Send complaints or suggestions via configuration. As a measure to prevent bugs an internet related problems, concurrency will be use to manage errors and to change the content of the view instantly using the main thread (Concurrency).
-**In-app Advertisement:** Banner advertisement in the main menu (Concurrency).
+* **Managing Group Budgets:** Send requests to add a person to the group budgets through email invitations. There should be 2 new views: one * to send requests and one to accept them. In case there is not an stable internet connection or a Firebase error is received the app would use cache instead and notify the user about the problem (Caching strategies).
+* **Articles Function:** New view with news and articles about personal finance. If there is not internet connection the last articles saved using local storage will be displayed (Local Storage).
+* **Suggestions System:** Send complaints or suggestions via configuration. As a measure to prevent bugs an internet related problems, concurrency will be use to manage errors and to change the content of the view instantly using the main thread (Concurrency).
+* **In-app Advertisement:** Banner advertisement in the main menu (Concurrency).
 
 ### 3.2 Business Questions Implemented
 #### 3.2.1 Sprint 2 BQ
