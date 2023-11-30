@@ -40,6 +40,17 @@ According to the tool, the main thread has a load of 81.7% and is the one with t
 
 Finally, after studying the code and the answers thrown by the console, it was evidenced that there are also cases where these slowdowns were caused by bugs. For example, when trying to log in, there are several restrictions that cannot be met in the view, which causes a slight delay during this process. 
 
+#### Memory Usage (Allocations)
+<img width="1000" alt="Captura de pantalla 2023-11-30 a la(s) 11 22 56 a m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/ce369bb0-8110-4ce9-8261-8dcaac8f65f8">
+
+The Allocations instrument in Xcode is a powerful tool for analyzing app's memory usage. It helps to track memory allocations, deallocations, and overall memory footprint during the execution of the app. 
+
+The image immediately above shows the results obtained from minute 2 to minute 3:30. The reason for focusing on this time frame over another is mainly due to the fact that during this period the most demanding actions in terms of memory are presented, which are the creation of transactions with their respective photos. It was decided to omit the login and registration, because these actions are done remotely with firebase, so the memory used is not so significant.
+
+The maximum peaks that are presented are of 120MiB approximately, which in principle are not so high. It is important to keep in mind that there is no universal limit in the use of memory that tells us if our app performs well, as this depends on the type of app to be developed and the technical capabilities of the cell phones that you want to support the application. Taking into account that some tasks such as image loading or the application of the predictive model are relatively demanding, it can be intuited that the use in principle is adequate.
+
+It is vital to study more in depth the causes of all memory use peaks, because it can indicate that there are memory leaks in those points. Another parameter that may indicate inadequate memory usage is the trend that follows its use from beginning to end.  After 30 seconds of starting the routine, the memory usage is at 18.20MiB, while at the end of the rutin at minute 4 it is 44.68MiB. This suggests that there is an accumulation of memory during runtime, which may be due simply to cache storage and other temporary objects, but also to memory leaks. To determine what this memory usage behavior is due to, another tool focused on identifying memory leaks will be used.
+
 
 ### 2.2 Microoptimizations Implementation
 
