@@ -26,6 +26,13 @@ In order to ensure the uniformity and consistency of tests before and after appl
 9. Send 3 suggestions in Settings view 
 10. Close login
 
+The execution of all the tests performed in the application is carried out on the same device. The following are the technical specifications of this to a large extent:
+
+* Device: Iphone 11
+* Ram: 4 GB LPDDR4X RAM
+* Storage: 128 GB
+* Processor: A13 Bionic chip (6-core CPU with 2 performance and 4 efficiency cores, 4-core GPU, 8-core Neural Engine)
+
 ### 2.1 Initial Performance Evaluation
 To study the performance of the application, the test routine will be executed repeatedly with different tools such as the Time Profiler and Allocations to evaluate how the application performs in different environments. Below are some images with the results of these tests along with the interpretation and analysis of the results given.
 
@@ -60,6 +67,16 @@ As for the statistics section, this provides valuable information about memory a
 * **Num Total:** Total number of allocations ever existing in the selected time range.
 
 This information can be especially useful to have a better idea of how well the allocations system within the app works. If the number of memory in persistent is low compared to that of transient, it means that most processes are evacuated and therefore less likely to have memory leaks. In this case, the bytes that still exist account for approximately only 0.01745% of the total that was generated, so it can be said that the use of memory is appropriate within the limits.
+
+### GPU Rendering (Metal System Trace)
+<img width="1000" alt="Captura de pantalla 2023-11-30 a la(s) 2 29 51 p m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/8b69871e-87bd-4599-a35f-e1177da5dd87">
+
+Metal System Trace is an instrument provided by Apple's Xcode development environment to analyze and profile the graphics performance of Metal-based applications on iOS and macOS devices. The results obtained after recording the given test routine can be viewed in the image shown right above. In this case, the entire timeline is shown in the image, to make a general analysis of how appropriate graphical processing is in the application. Firstly, as regards the thermal state during the run, at no time is an overestimated increase in the temperature of the device identified, which is positive because this way neither the performance nor the battery life is compromised as a result of the heat emission.
+
+On the other hand, when evaluating the graphics of GPU usage, it can be evidenced that its use is practically continuous, although there are some parts in which it is almost not used, which probably represent those moments in which the application remained the same visually for a short period of time. What is desirable in these cases, is that the duration of frames is not so long, that the use of GPU is not excessive in any case and that use is consistent. For the case study, most of these conditions are met, which is a good indication.
+
+There are 2 time points for which GPU usage is considerably high, indicating that such actions may represent unique fault points that should be taken into account. Finally, the instrument graphics display provides information about how often frames are rendered and displayed on the screen. The best thing is that the use is consistent and the duration is short. There are a few pretty clear peaks in the graphic, so it's an aspect to improve.
+
 
 ### 2.2 Micro-optimizations Implementation
 
