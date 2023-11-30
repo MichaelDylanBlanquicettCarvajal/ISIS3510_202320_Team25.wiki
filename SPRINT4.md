@@ -27,6 +27,19 @@ In order to ensure the uniformity and consistency of tests before and after appl
 10. Close login
 
 ### 2.1 Initial Performance Evaluation
+To study the performance of the application, the test routine will be executed repeatedly with different tools such as the Time Profiler and Allocations to evaluate how the application performs in different environments. Below are some images with the results of these tests along with the interpretation and analysis of the results given.
+
+#### Threading (Time Profiler)
+
+<img width="1000" alt="Captura de pantalla 2023-11-29 a la(s) 5 55 39 p m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/d057774a-408c-4c0c-aead-d2ec17f94bbd">
+
+For this first test we used the native Time profiler tool, which helps us to analyze the CPU usage for each thread of the application, according to an execution time scale. The image above shows the results obtained for the most important threads. 
+
+For this first test we used the native Time profiler tool, which helps us to analyze the CPU usage for each thread of the application, according to an execution time scale. The image above shows the results obtained for the most important threads. 
+According to the tool, the main thread has a load of 81.7% and is the one with the highest peak CPU usage, as well as some delays in specific cases that slightly hinder the user experience. It is common that the main thread is the one that supports more load to be in charge of managing the views, the percentage is quite high and it would be convenient to delegate more tasks to other threads, as well as to implement more asynchrony to avoid some bottlenecks that are presented.
+
+Finally, after studying the code and the answers thrown by the console, it was evidenced that there are also cases where these slowdowns were caused by bugs. For example, when trying to log in, there are several restrictions that cannot be met in the view, which causes a slight delay during this process. 
+
 
 ### 2.2 Microoptimizations Implementation
 
