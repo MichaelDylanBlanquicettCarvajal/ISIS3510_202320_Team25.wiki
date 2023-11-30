@@ -49,10 +49,19 @@ The image immediately above shows the results obtained from minute 2 to minute 3
 
 The maximum peaks that are presented are of 120MiB approximately, which in principle are not so high. It is important to keep in mind that there is no universal limit in the use of memory that tells us if our app performs well, as this depends on the type of app to be developed and the technical capabilities of the cell phones that you want to support the application. Taking into account that some tasks such as image loading or the application of the predictive model are relatively demanding, it can be intuited that the use in principle is adequate.
 
-It is vital to study more in depth the causes of all memory use peaks, because it can indicate that there are memory leaks in those points. Another parameter that may indicate inadequate memory usage is the trend that follows its use from beginning to end.  After 30 seconds of starting the routine, the memory usage is at 18.20MiB, while at the end of the rutin at minute 4 it is 44.68MiB. This suggests that there is an accumulation of memory during runtime, which may be due simply to cache storage and other temporary objects, but also to memory leaks. To determine what this memory usage behavior is due to, another tool focused on identifying memory leaks will be used.
+It is vital to study more in depth the causes of all memory use peaks, because it can indicate that there are memory leaks in those points. Another parameter that may indicate inadequate memory usage is the trend that follows its use from beginning to end.  After 30 seconds of starting the routine, the memory usage is at 18.20MiB, while at the end of the rutin at minute 4 it is 44.68MiB. This suggests that there is an accumulation of memory during runtime, which may be due simply to cache storage and other temporary objects, but also to memory leaks.
 
+As for the statistics section, this provides valuable information about memory allocation and deallocation events throughout the runtime of your application. The way to interpret the different columns of the table is as follows:
+* **Category:** Type of heap allocation
+* **Persistent:** Number of bytes allocated during the time range and still existing at the end of it.
+* **Num Persisted:** Number of allocations created during the selected time range and still existing at the end of it.
+* **Num Transient:** Number of allocations created and destroyed during the selected time range.
+* **Total Bytes:** Total number of bytes ever existing in the selected time range.
+* **Num Total:** Total number of allocations ever existing in the selected time range.
 
-### 2.2 Microoptimizations Implementation
+This information can be especially useful to have a better idea of how well the allocations system within the app works. If the number of memory in persistent is low compared to that of transient, it means that most processes are evacuated and therefore less likely to have memory leaks. In this case, the bytes that still exist account for approximately only 0.01745% of the total that was generated, so it can be said that the use of memory is appropriate within the limits.
+
+### 2.2 Micro-optimizations Implementation
 
 ## 3. Functionalities Implemented
 
