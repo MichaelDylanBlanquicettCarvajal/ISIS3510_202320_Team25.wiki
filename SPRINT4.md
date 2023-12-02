@@ -80,6 +80,12 @@ There are 2 time points for which GPU usage is considerably high, indicating tha
 
 ### 2.2 Micro-optimizations Implementation
 
+This section shows the code-level micro-optimizations applied to improve memory, CPU and GPU usage, as well as other performance-related attributes. Since by sprint 4, the number of lines is already considerable, we opted for only placing some specific examples for each type of micro-optimization applied, instead of including all the changes made.
+
+For each type of micro-optimization applied, first the original code will be shown and then the changes made along with a brief explanation of why it represents an improvement over the previous version. Finally, after having made all the respective changes, the profiling tests will be performed again and it will be analyzed if there are improvements with the changes made.
+
+
+
 ## 3. Functionalities Implemented
 
 ### 3.1 List of all the Features
