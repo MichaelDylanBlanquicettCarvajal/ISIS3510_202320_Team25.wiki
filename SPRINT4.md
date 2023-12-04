@@ -109,13 +109,24 @@ For each type of micro-optimization applied, first the original code will be sho
 
 #### Micro-optimization 1: Reduce APK and bundle size by removing unused resources
 
+Although at first glance the fact of eliminating unnecessary code seems to be not so significant, it is actually a good way to reduce the installation and loading times of the application. In addition, the size of the bundle or APK contributes to optimize the performance of the application, mainly in android since this depends in part on how feasible it is to run an AOT execution process to apply a greater compilation of the code when downloading the APK of the app. Due to the large number of changes made in this area, it is practically impossible to include all of them, but the most important ones are briefly described below.
+
+<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 12 44 05 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/9759d195-e465-4e20-86e0-fd62acaf2c6b">
+
+* **Deleting old code:** Although most of the views were already done, the implementation of the backend involved significant changes in the original code of the views. As a temporary measure, during development some of the previous code was commented out as shown in the image above for the MainMenuView. As part of the micro-optimization process we removed all of this old code that was not currently being put to use.
+* **Uninstall libraries and stop importing libraries:** We uninstalled and stopped importing those libraries that are currently not being used and will not be used in the future. As part of the bundle or APK, the dependencies used by the application are included, so removing them significantly reduces the size of the executable. For the SaveAndes app, we mainly uninstalled dependencies of Firebase services that were not being used.
+
+<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 1 01 04 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/aa9a0f5e-72f4-4d86-834f-4100f48ecb0c">
+
+* **Elimination unused variables and code variables:** After a thorough review of the application code, we identified some code blocks and variables that were not being referenced anywhere in the respective scripts. The image above shows an example of a variable that was initially set to handle concurrency in the GroupQueue, but is currently unused.
+
 #### Micro-optimization 2: Avoid unnecessary conversion
  
-<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 12 08 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/10cd7298-c9f2-4485-93b9-83ef198bd7e0">
+<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 12 08 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/10cd7298-c9f2-4485-93b9-83ef198bd7e0">
 
 As stated above, one of the possible points of failure where more memory and GPU is being consumed is when saving and displaying transaction images. After studying the code shown in the image above, our team realized that much of the processing was due to image conversion. Also this process requires more memory, by observing the size of the same original images with respect to the converted ones, in all the cases studied those images that underwent some kind of conversion occupied more local storage space.
 
-<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 12 19 18 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/85adcb04-6b68-408e-9047-ea83fb3f66f4">
+<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 12 19 18 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/85adcb04-6b68-408e-9047-ea83fb3f66f4">
 
 For the above reasons, we chose to avoid making any additional conversions to the images. With the new version of the code shown in the second image, the processing times and the final size of the stored images are reduced, which in turn implies better times in the upload and download of the images, as well as helps to preserve the quality of the images. Additionally, some improvements have been incorporated to the function in question such as: progress control of the photo upload action, better error handling with more informative messages, etc.
 
