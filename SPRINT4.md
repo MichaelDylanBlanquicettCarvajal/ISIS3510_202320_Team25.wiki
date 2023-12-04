@@ -42,12 +42,9 @@ To study the performance of the application, the test routine will be executed r
 
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/df4cc920-3c18-4a5c-b342-0bf6007e11d6)
 
-
-
-For this first test we used the native Time profiler tool, which helps us to analyze the CPU usage for each thread of the application, according to an execution time scale. The image above shows the results obtained for the most important threads. 
-
 For this first test we used the native Time profiler tool, which helps us to analyze the CPU usage for each thread of the application, according to an execution time scale. The image above shows the results obtained for the most important threads. 
 According to the tool, the main thread has a load of 81.7% and is the one with the highest peak CPU usage, as well as some delays in specific cases that slightly hinder the user experience. It is common that the main thread is the one that supports more load to be in charge of managing the views, the percentage is quite high and it would be convenient to delegate more tasks to other threads, as well as to implement more asynchrony to avoid some bottlenecks that are presented.
+Using the Android Studio profiler, we can identify that the application correctly utilizes multithreading and the suspension and resumption of threads with coroutines. Additionally, the CPU usage percentage does not exceed 30% for most of the application's functions, which can be seen as a positive aspect.
 
 Finally, after studying the code and the answers thrown by the console, it was evidenced that there are also cases where these slowdowns were caused by bugs. For example, when trying to log in, there are several restrictions that cannot be met in the view, which causes a slight delay during this process. 
 
@@ -64,6 +61,8 @@ The image immediately above shows the results obtained from minute 2 to minute 3
 The maximum peaks that are presented are of 120MiB approximately, which in principle are not so high. It is important to keep in mind that there is no universal limit in the use of memory that tells us if our app performs well, as this depends on the type of app to be developed and the technical capabilities of the cell phones that you want to support the application. Taking into account that some tasks such as image loading or the application of the predictive model are relatively demanding, it can be intuited that the use in principle is adequate.
 
 It is vital to study more in depth the causes of all memory use peaks, because it can indicate that there are memory leaks in those points. Another parameter that may indicate inadequate memory usage is the trend that follows its use from beginning to end.  After 30 seconds of starting the routine, the memory usage is at 18.20MiB, while at the end of the rutin at minute 4 it is 44.68MiB. This suggests that there is an accumulation of memory during runtime, which may be due simply to cache storage and other temporary objects, but also to memory leaks.
+
+Using the Android Studio tool, we can observe peaks in the usage of main memory, with the most noticeable occurring when logging in and entering the main page. This indicates that all necessary data is being retrieved from the database and stored in main memory. Additionally, as different interfaces are accessed, they are loaded into main memory, and the information from them is cleared by the garbage collector upon exiting each interface. Over time, the accumulation of memory may increase as more interfaces are visited (due to the preservation of views); fortunately, this memory usage does not seem to exceed 120 MB in a single session.
 
 As for the statistics section, this provides valuable information about memory allocation and deallocation events throughout the runtime of your application. The way to interpret the different columns of the table is as follows:
 * **Category:** Type of heap allocation
