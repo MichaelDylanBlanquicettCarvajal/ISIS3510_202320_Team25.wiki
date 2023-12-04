@@ -107,7 +107,17 @@ This section shows the code-level micro-optimizations applied to improve memory,
 
 For each type of micro-optimization applied, first the original code will be shown and then the changes made along with a brief explanation of why it represents an improvement over the previous version. Finally, after having made all the respective changes, the profiling tests will be performed again and it will be analyzed if there are improvements with the changes made.
 
+#### Micro-optimization 1: Reduce APK and bundle size by removing unused resources
 
+#### Micro-optimization 2: Avoid unnecessary conversion
+ 
+<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 12 08 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/10cd7298-c9f2-4485-93b9-83ef198bd7e0">
+
+As stated above, one of the possible points of failure where more memory and GPU is being consumed is when saving and displaying transaction images. After studying the code shown in the image above, our team realized that much of the processing was due to image conversion. Also this process requires more memory, by observing the size of the same original images with respect to the converted ones, in all the cases studied those images that underwent some kind of conversion occupied more local storage space.
+
+<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 12 19 18 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/85adcb04-6b68-408e-9047-ea83fb3f66f4">
+
+For the above reasons, we chose to avoid making any additional conversions to the images. With the new version of the code shown in the second image, the processing times and the final size of the stored images are reduced, which in turn implies better times in the upload and download of the images, as well as helps to preserve the quality of the images. Additionally, some improvements have been incorporated to the function in question such as: progress control of the photo upload action, better error handling with more informative messages, etc.
 
 ## 3. Functionalities Implemented
 
