@@ -89,7 +89,7 @@ As for the statistics section, this provides valuable information about memory a
 
 This information can be especially useful to have a better idea of how well the allocations system within the app works. If the number of memory in persistent is low compared to that of transient, it means that most processes are evacuated and therefore less likely to have memory leaks. In this case, the bytes that still exist account for approximately only 0.01745% of the total that was generated, so it can be said that the use of memory is appropriate within the limits.
 
-### GPU Rendering (Metal System Trace)
+#### GPU Rendering (Metal System Trace)
 <img width="1000" alt="Captura de pantalla 2023-11-30 a la(s) 2 29 51 p m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/8b69871e-87bd-4599-a35f-e1177da5dd87">
 
 Metal System Trace is an instrument provided by Apple's Xcode development environment to analyze and profile the graphics performance of Metal-based applications on iOS and macOS devices. The results obtained after recording the given test routine can be viewed in the image shown right above. In this case, the entire timeline is shown in the image, to make a general analysis of how appropriate graphical processing is in the application. Firstly, as regards the thermal state during the run, at no time is an overestimated increase in the temperature of the device identified, which is positive because this way neither the performance nor the battery life is compromised as a result of the heat emission.
@@ -98,7 +98,7 @@ On the other hand, when evaluating the graphics of GPU usage, it can be evidence
 
 There are 2 time points for which GPU usage is considerably high, indicating that such actions may represent unique fault points that should be taken into account. Finally, the instrument graphics display provides information about how often frames are rendered and displayed on the screen. The best thing is that the use is consistent and the duration is short. There are a few pretty clear peaks in the graphic, so it's an aspect to improve.
 
-### GPU rendering (Developer Options)
+#### GPU rendering (Developer Options)
 
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/09254063-1b6a-4f4a-91a3-4b5184ab89b7)
 
@@ -155,9 +155,23 @@ With regard to the development of android in Kotlin, the keywords 'by lazy' are 
 
 During the code revision phase, some cases were found where there was redundant code that the same actions were executed several times unnecessarily, either because these actions are within loops or because they are initialized and declared every time they are called to a certain function. The picture just above shows an example of this problem. Each time the 'formatDate()' function is invoked, the variable is reinitialized and declared unnecessarily.
 
-<img width="403" alt="Captura de pantalla 2023-12-04 a la(s) 4 30 09 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b6c20af6-efcf-45a0-9bf0-5749588ed7c8">
+<img width="400" alt="Captura de pantalla 2023-12-04 a la(s) 4 30 09 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b6c20af6-efcf-45a0-9bf0-5749588ed7c8">
 
 To prevent additional memory being consumed every time this function is called, you choose to initialize and declare this variable from the beginning as an attribute of the class, so that you only have to access this from the function. The second image shows the code that represents this change. Besides that for the date, also changed the deployment of the 'DispatchQueue' and firebase instances so that they only had to be declared once at the beginning of each class
+
+### 3.3 Final Results
+The results obtained for the proposed test scenario for each test are shown below. The aim of this section is to analyze performance again and conclude whether the micro-optimizations applied were effective or not.
+
+#### Threading (Time Profiler)
+<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 19 13 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/c6c2c5d2-0d7b-483e-9817-c1668c39f9bf">
+
+
+#### Memory Usage (Allocations)
+<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 31 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e928e5f7-7409-4f23-b4c2-b7683bc8c27e">
+
+
+#### GPU Rendering (Metal System Trace)
+<img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 40 12 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7c0e7783-ec58-4875-a30e-9ee1c0254256">
 
 
 ## 3. Functionalities Implemented
