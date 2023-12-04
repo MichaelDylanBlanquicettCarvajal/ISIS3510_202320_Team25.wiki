@@ -38,6 +38,7 @@ The execution of all the tests performed in the application is carried out on th
 * Ram: 4 GB LPDDR4X RAM
 * Storage: 128 GB
 * Processor: A13 Bionic chip (6-core CPU with 2 performance and 4 efficiency cores, 4-core GPU, 8-core Neural Engine)
+* OS: iOS 16.0
 
 ### 2.1 Initial Performance Evaluation
 To study the performance of the application, the test routine will be executed repeatedly with different tools such as the Time Profiler and Allocations to evaluate how the application performs in different environments. Below are some images with the results of these tests along with the interpretation and analysis of the results given.
@@ -111,7 +112,7 @@ For each type of micro-optimization applied, first the original code will be sho
 
 Although at first glance the fact of eliminating unnecessary code seems to be not so significant, it is actually a good way to reduce the installation and loading times of the application. In addition, the size of the bundle or APK contributes to optimize the performance of the application, mainly in android since this depends in part on how feasible it is to run an AOT execution process to apply a greater compilation of the code when downloading the APK of the app. Due to the large number of changes made in this area, it is practically impossible to include all of them, but the most important ones are briefly described below.
 
-<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 12 44 05 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/9759d195-e465-4e20-86e0-fd62acaf2c6b">
+<img width="500" alt="Captura de pantalla 2023-12-04 a la(s) 12 44 05 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/9759d195-e465-4e20-86e0-fd62acaf2c6b">
 
 * **Deleting old code:** Although most of the views were already done, the implementation of the backend involved significant changes in the original code of the views. As a temporary measure, during development some of the previous code was commented out as shown in the image above for the MainMenuView. As part of the micro-optimization process we removed all of this old code that was not currently being put to use.
 * **Uninstall libraries and stop importing libraries:** We uninstalled and stopped importing those libraries that are currently not being used and will not be used in the future. As part of the bundle or APK, the dependencies used by the application are included, so removing them significantly reduces the size of the executable. For the SaveAndes app, we mainly uninstalled dependencies of Firebase services that were not being used.
@@ -131,11 +132,11 @@ As stated above, one of the possible points of failure where more memory and GPU
 For the above reasons, we chose to avoid making any additional conversions to the images. With the new version of the code shown in the second image, the processing times and the final size of the stored images are reduced, which in turn implies better times in the upload and download of the images, as well as helps to preserve the quality of the images. Additionally, some improvements have been incorporated to the function in question such as: progress control of the photo upload action, better error handling with more informative messages, etc.
 
 #### Micro-optimization 3: Use lazy initializations and weak references
-<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 2 17 53 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7fafe28e-9d43-46ef-aed1-b36f1c3a0f08">
+<img width="400" alt="Captura de pantalla 2023-12-04 a la(s) 2 17 53 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7fafe28e-9d43-46ef-aed1-b36f1c3a0f08">
 
 One of the pre-existing problems that may potentially be affecting application performance is memory-intensive use on resources that are not being used or for some reason not being removed. To deal with this problem, lazy initializations were used in iOS, this way only memory is occupied when these resources are going to be used and circular dependencies for concurrent cases are avoided. The above image shows the original code with which the instance 'motionManager' is initialized, which is responsible for identifying and generating events when a movement of the device is detected using the accelerometer.
 
-<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 2 41 25 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/a0965baf-1885-4419-98f5-38a52002671a">
+<img width="400" alt="Captura de pantalla 2023-12-04 a la(s) 2 41 25 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/a0965baf-1885-4419-98f5-38a52002671a">
 
 The second image of this section shows the change made to initialize the variable with the keyword 'lazy'. Basically, the change consists of placing the word before the word 'var'. It was decided to initialized this variable with lazy because it takes up a considerable amount of resources but it is only needed when the user shakes the cell phone in a form to delete its content. Also, other variables, instances or classes that were initialized with lazy were those responsible for the handling of the camera and the notifications.
 
