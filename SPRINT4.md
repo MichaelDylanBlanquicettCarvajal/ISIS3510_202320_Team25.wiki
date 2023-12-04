@@ -89,6 +89,10 @@ On the other hand, when evaluating the graphics of GPU usage, it can be evidence
 
 There are 2 time points for which GPU usage is considerably high, indicating that such actions may represent unique fault points that should be taken into account. Finally, the instrument graphics display provides information about how often frames are rendered and displayed on the screen. The best thing is that the use is consistent and the duration is short. There are a few pretty clear peaks in the graphic, so it's an aspect to improve.
 
+### GPU rendering (Developer Options)
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/09254063-1b6a-4f4a-91a3-4b5184ab89b7)
+
 
 ### 2.2 Micro-optimizations Implementation
 
