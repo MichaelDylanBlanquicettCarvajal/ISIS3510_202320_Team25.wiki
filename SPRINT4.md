@@ -53,6 +53,8 @@ Finally, after studying the code and the answers thrown by the console, it was e
 
 #### Memory Usage (Allocations)
 <img width="1000" alt="Captura de pantalla 2023-11-30 a la(s) 11 22 56 a m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/ce369bb0-8110-4ce9-8261-8dcaac8f65f8">
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/0d768313-41f4-4679-a376-9d44c33f0a86)
+
 
 The Allocations instrument in Xcode is a powerful tool for analyzing app's memory usage. It helps to track memory allocations, deallocations, and overall memory footprint during the execution of the app. 
 
