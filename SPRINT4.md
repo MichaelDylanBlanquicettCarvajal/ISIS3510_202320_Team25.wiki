@@ -290,4 +290,4 @@ This question falls under feature analysis (Type 3) and benefits from data (Type
 * **Android.util.LruCache <K, V>:** Optimized cache (map) that evicts least-recently-used items. If not referenced anywhere, then the evicted objects are eligible for garbage collection.
 
 ## 4. Ethics Video
-* **Link:**
+* **Link:** https://youtu.be/hLuNrU5Plak
