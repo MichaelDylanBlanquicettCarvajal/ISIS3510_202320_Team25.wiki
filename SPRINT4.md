@@ -39,6 +39,8 @@ To study the performance of the application, the test routine will be executed r
 #### Threading (Time Profiler)
 
 <img width="1000" alt="Captura de pantalla 2023-11-29 a la(s) 5 55 39 p m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/d057774a-408c-4c0c-aead-d2ec17f94bbd">
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/cc5a33a1-e7ae-4ffe-b555-a60e0aedc647)
+
 
 For this first test we used the native Time profiler tool, which helps us to analyze the CPU usage for each thread of the application, according to an execution time scale. The image above shows the results obtained for the most important threads. 
 
