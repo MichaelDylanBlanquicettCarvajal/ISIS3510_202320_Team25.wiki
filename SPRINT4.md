@@ -173,6 +173,31 @@ This can help identify whether users find the category selection process cumbers
 This question can help to understand users' financial stability and trends in their account balances.
 
 #### 3.2.3 Sprint 4 BQ
+* How much memory do we need to load the expenses from 1 month in the option “history” in a period without crashing the app? (Type 1)
+
+This question helps us to know how we can improve the loading page when the user wants to see his/her history so it does not crash because of too many items.
+
+* How many times does the user have updated his/her goals/budgets? (Type 2)
+
+This question will help us to define if we are really helping the user to accomplish the goals they have made, and they are in continue learning or they may need some help to keep their motivation to have more objectives.
+
+* How many suggestions and claims has the user sent? (Type 2)
+
+Knowing the number of suggestions and claims sent by a user can be valuable for improving the overall user experience.
+
+
+* In the actual market, which are the popular functionalities offered by our competition? (Type 3)
+
+This question helps us define if we are making a change from the market about functionalities and what features we should add
+
+*  What are the most used categories among users that set a individual goal /budget in a month? (Type 4)
+
+This question helps to know how people want to spend their money and how can be some products offered to the users.
+
+
+* Are there particular expense categories in which users consistently exceed their budget during specific months, even when comparing these trends to previous years? (Type 5)
+
+This question falls under feature analysis (Type 3) and benefits from data (Type 4). By identifying patterns of overspending in specific categories over time, we can enhance the app's insights and recommendations. Additionally, this information holds potential value for third-party companies seeking consumer behavior trends for targeted marketing or product offerings, aligning with Type 4 objectives.
  
 ### 3.3 Eventual connectivity strategies
 #### 3.3.1 Sprint 3 Strategies
