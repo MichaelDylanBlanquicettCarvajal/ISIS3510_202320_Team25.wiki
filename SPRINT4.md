@@ -93,6 +93,13 @@ There are 2 time points for which GPU usage is considerably high, indicating tha
 
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/09254063-1b6a-4f4a-91a3-4b5184ab89b7)
 
+By utilizing the Android profiler, specifically through developer options to monitor the GPU in our application, we can gather more precise details regarding its performance.
+
+In the initial analysis, when assessing GPU usage, we observe that components in views, such as news, transactions, and budgets, are rendered efficiently, limited to a maximum of two overlays. This optimized behavior contributes to smooth performance, avoiding unnecessary redundancies in drawing.
+
+However, while exploring the main views and the home page, we identify an area for improvement. It is noticed that the main components in these views overlap four or more times, suggesting a potential critical optimization point. Reducing this overdrawing in these specific sections could lead to a substantial improvement in overall application efficiency.
+
+Regarding GPU buffering, a positive aspect is highlighted. During the transition between interfaces and interaction with components, we observe swift response times. This efficient performance is attributed to the fact that the information needed to render interfaces is typically processed within a single frame. This finding indicates effective synchronization between the GPU and the application, enhancing the user experience by minimizing wait times during navigation and interaction.
 
 ### 2.2 Micro-optimizations Implementation
 
