@@ -34,11 +34,19 @@ In order to ensure the uniformity and consistency of tests before and after appl
 
 The execution of all the tests performed in the application is carried out on the same device. The following are the technical specifications of this to a large extent:
 
+#### iOS Device
 * Device: Iphone 11
 * Ram: 4 GB LPDDR4X RAM
 * Storage: 128 GB
 * Processor: A13 Bionic chip (6-core CPU with 2 performance and 4 efficiency cores, 4-core GPU, 8-core Neural Engine)
 * OS: iOS 16.0
+
+#### Android Device
+* Device: Alcatel Pixi 2
+* Ram: 2 GB LPDDR4X RAM
+* Storage: 64 GB
+* Processor: Dual-core 1.0 GHz
+* OS: Android 14
 
 ### 2.1 Initial Performance Evaluation
 To study the performance of the application, the test routine will be executed repeatedly with different tools such as the Time Profiler and Allocations to evaluate how the application performs in different environments. Below are some images with the results of these tests along with the interpretation and analysis of the results given.
