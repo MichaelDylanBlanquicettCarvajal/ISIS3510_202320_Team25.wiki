@@ -130,6 +130,17 @@ As stated above, one of the possible points of failure where more memory and GPU
 
 For the above reasons, we chose to avoid making any additional conversions to the images. With the new version of the code shown in the second image, the processing times and the final size of the stored images are reduced, which in turn implies better times in the upload and download of the images, as well as helps to preserve the quality of the images. Additionally, some improvements have been incorporated to the function in question such as: progress control of the photo upload action, better error handling with more informative messages, etc.
 
+#### Micro-optimization 3: Use lazy initializations and weak references
+<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 2 17 53 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7fafe28e-9d43-46ef-aed1-b36f1c3a0f08">
+
+One of the pre-existing problems that may potentially be affecting application performance is memory-intensive use on resources that are not being used or for some reason not being removed. To deal with this problem, lazy initializations were used in iOS, this way only memory is occupied when these resources are going to be used and circular dependencies for concurrent cases are avoided. The above image shows the original code with which the instance 'motionManager' is initialized, which is responsible for identifying and generating events when a movement of the device is detected using the accelerometer.
+
+<img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 2 41 25 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/a0965baf-1885-4419-98f5-38a52002671a">
+
+The second image of this section shows the change made to initialize the variable with the keyword 'lazy'. Basically, the change consists of placing the word before the word 'var'. It was decided to initialized this variable with lazy because it takes up a considerable amount of resources but it is only needed when the user shakes the cell phone in a form to delete its content. Also, other variables, instances or classes that were initialized with lazy were those responsible for the handling of the camera and the notifications.
+
+With regard to the development of android in Kotlin, the keywords 'by lazy' are used to initialize in a lazy way. The same changes mentioned above were applied to android. Finally, they were used in some cases where weak references were implemented, to avoid memory leaks when cycles occur in circular references or dependencies.
+
 ## 3. Functionalities Implemented
 
 ### 3.1 List of all the Features
