@@ -51,7 +51,7 @@ The execution of all the tests performed in the application is carried out on th
 ### 2.1 Initial Performance Evaluation
 To study the performance of the application, the test routine will be executed repeatedly with different tools such as the Time Profiler and Allocations to evaluate how the application performs in different environments. Below are some images with the results of these tests along with the interpretation and analysis of the results given.
 
-#### Threading (Time Profiler)
+#### Threading (Time Profiler) 
 
 <img width="1000" alt="Captura de pantalla 2023-11-29 a la(s) 5 55 39 p m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/d057774a-408c-4c0c-aead-d2ec17f94bbd">
 
