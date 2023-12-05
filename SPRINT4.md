@@ -177,7 +177,7 @@ The results obtained for the proposed test scenario for each test are shown belo
 #### GPU Rendering (Metal System Trace)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 40 12 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7c0e7783-ec58-4875-a30e-9ee1c0254256">
 
-### GPU Rendering and Overdrawing 
+#### GPU Rendering and Overdrawing 
 ![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/cb31c304-6934-4d51-8545-54a536c2e989)
 
 
