@@ -6,7 +6,7 @@ _**We are a group of five members because one member, Cesar from Kotlin, withdre
 
 * Swift repository: [iOS-App](https://github.com/jeberdugo/AndesSaves-iOS-Grupo_25)
 
-## 1. Value Proposition
+## 1. Value Proposition 
 
 **Value Proposition:** _Our app is designed to be your ultimate financial companion, offering seamless expense tracking and comprehensive money management. With a user-friendly interface, our goal is to empower you to take control of your finances effortlessly. From intuitive transaction recording to predictive analytics, we provide a feature-rich experience that goes beyond traditional expense tracking. Whether you're aiming to save money, gain financial insights, or collaborate on group budgets, our app is your key to achieving your financial goals_.
 
