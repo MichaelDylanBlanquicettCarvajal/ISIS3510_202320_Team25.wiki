@@ -165,9 +165,13 @@ The results obtained for the proposed test scenario for each test are shown belo
 #### Threading (Time Profiler)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 19 13 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/c6c2c5d2-0d7b-483e-9817-c1668c39f9bf">
 
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/c575fc85-afad-468b-a936-0d1ac3f5d955)
+
 
 #### Memory Usage (Allocations)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 31 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e928e5f7-7409-4f23-b4c2-b7683bc8c27e">
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/cc374163-99d5-4310-86c8-1dd1b3b1507c)
 
 
 #### GPU Rendering (Metal System Trace)
