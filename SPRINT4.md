@@ -116,7 +116,9 @@ This section shows the code-level micro-optimizations applied to improve memory,
 
 For each type of micro-optimization applied, first the original code will be shown and then the changes made along with a brief explanation of why it represents an improvement over the previous version. Finally, after having made all the respective changes, the profiling tests will be performed again and it will be analyzed if there are improvements with the changes made.
 
-#### Micro-optimization 1: Reduce APK and bundle size by removing unused resources
+#### iOS
+
+##### Micro-optimization 1: Reduce APK and bundle size by removing unused resources
 
 Although at first glance the fact of eliminating unnecessary code seems to be not so significant, it is actually a good way to reduce the installation and loading times of the application. In addition, the size of the bundle or APK contributes to optimize the performance of the application, mainly in android since this depends in part on how feasible it is to run an AOT execution process to apply a greater compilation of the code when downloading the APK of the app. Due to the large number of changes made in this area, it is practically impossible to include all of them, but the most important ones are briefly described below.
 
@@ -129,7 +131,7 @@ Although at first glance the fact of eliminating unnecessary code seems to be no
 
 * **Elimination unused variables and code variables:** After a thorough review of the application code, we identified some code blocks and variables that were not being referenced anywhere in the respective scripts. The image above shows an example of a variable that was initially set to handle concurrency in the GroupQueue, but is currently unused.
 
-#### Micro-optimization 2: Avoid unnecessary conversion
+##### Micro-optimization 2: Avoid unnecessary conversion
  
 <img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 12 08 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/10cd7298-c9f2-4485-93b9-83ef198bd7e0">
 
@@ -139,7 +141,7 @@ As stated above, one of the possible points of failure where more memory and GPU
 
 For the above reasons, we chose to avoid making any additional conversions to the images. With the new version of the code shown in the second image, the processing times and the final size of the stored images are reduced, which in turn implies better times in the upload and download of the images, as well as helps to preserve the quality of the images. Additionally, some improvements have been incorporated to the function in question such as: progress control of the photo upload action, better error handling with more informative messages, etc.
 
-#### Micro-optimization 3: Use lazy initializations and weak references
+##### Micro-optimization 3: Use lazy initializations and weak references
 <img width="400" alt="Captura de pantalla 2023-12-04 a la(s) 2 17 53 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7fafe28e-9d43-46ef-aed1-b36f1c3a0f08">
 
 One of the pre-existing problems that may potentially be affecting application performance is memory-intensive use on resources that are not being used or for some reason not being removed. To deal with this problem, lazy initializations were used in iOS, this way only memory is occupied when these resources are going to be used and circular dependencies for concurrent cases are avoided. The above image shows the original code with which the instance 'motionManager' is initialized, which is responsible for identifying and generating events when a movement of the device is detected using the accelerometer.
@@ -150,7 +152,7 @@ The second image of this section shows the change made to initialize the variabl
 
 With regard to the development of android in Kotlin, the keywords 'by lazy' are used to initialize in a lazy way. The same changes mentioned above were applied to android. Finally, they were used in some cases where weak references were implemented, to avoid memory leaks when cycles occur in circular references or dependencies.
 
-#### Micro-optimization 4: Avoid creating unnecessary objects
+##### Micro-optimization 4: Avoid creating unnecessary objects
 <img width="600" alt="Captura de pantalla 2023-12-04 a la(s) 4 28 35 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/848c2328-4d7c-4775-b6be-dcba13f5fc6d">
 
 During the code revision phase, some cases were found where there was redundant code that the same actions were executed several times unnecessarily, either because these actions are within loops or because they are initialized and declared every time they are called to a certain function. The picture just above shows an example of this problem. Each time the 'formatDate()' function is invoked, the variable is reinitialized and declared unnecessarily.
@@ -158,6 +160,28 @@ During the code revision phase, some cases were found where there was redundant 
 <img width="400" alt="Captura de pantalla 2023-12-04 a la(s) 4 30 09 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/b6c20af6-efcf-45a0-9bf0-5749588ed7c8">
 
 To prevent additional memory being consumed every time this function is called, you choose to initialize and declare this variable from the beginning as an attribute of the class, so that you only have to access this from the function. The second image shows the code that represents this change. Besides that for the date, also changed the deployment of the 'DispatchQueue' and firebase instances so that they only had to be declared once at the beginning of each class
+
+#### Android
+
+##### Avoid creating unnecessary objects:
+
+
+
+##### In Android, avoid using the findViewById frequently. Use binding:
+
+
+
+##### Prefer primitive types over wrappers, i.e., int vs. Integer:
+
+
+
+##### Use linters and code analyzers to detect micro-optimization opportunities:
+
+
+
+##### Remove unused resources (e.g., bitmaps, files, xmls, etc):
+
+
 
 ### 2.3 Final Results
 The results obtained for the proposed test scenario for each test are shown below. The aim of this section is to analyze performance again and conclude whether the micro-optimizations applied were effective or not.
