@@ -163,25 +163,38 @@ To prevent additional memory being consumed every time this function is called, 
 
 #### Android
 
-##### Avoid creating unnecessary objects:
+##### Avoid creating unnecessary objects and Prefer primitive types over wrappers, i.e., int vs. Integer:
 
-
+Avoiding unnecessary objects and preferring primitive types over wrappers is beneficial for performance and memory efficiency. Primitive types have less overhead, use less memory, and involve fewer operations, leading to better overall program efficiency, especially in resource-constrained environments.
 
 ##### In Android, avoid using the findViewById frequently. Use binding:
 
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/29e1dcc9-a036-4d46-a3c1-a0e655b6d259)
 
-
-##### Prefer primitive types over wrappers, i.e., int vs. Integer:
-
-
+**View Binding in Android offers:**
+* **Type Safety:** It generates type-safe view references, providing compile-time checks and reducing runtime errors.
+* **Null Safety:** Direct references eliminate NullPointerException risks associated with findViewById.
+* **Improved Performance:** View Binding is generally more efficient than findViewById, especially in complex layouts.
+* **Code Conciseness:** It reduces boilerplate code, allowing direct access to views through generated binding classes, resulting in cleaner code.
 
 ##### Use linters and code analyzers to detect micro-optimization opportunities:
 
+**Before:**
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/6dcdc16b-0ffb-4048-a9fc-946f75c8e5a8)
+**After:**
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/6bb8d617-56d8-441b-9133-3db1be681f51)
 
+
+##### Some changes in the XML files to increase perform:
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/46349d5b-f720-49f1-bde3-3357b2f92eeb)
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/20dc2e18-b8a6-4032-a0a3-829ce2890f79)
 
 ##### Remove unused resources (e.g., bitmaps, files, xmls, etc):
 
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/00fe4eca-f881-47a8-bdfa-9576a24fd994)
 
+Removing unused resources in Android is essential for a smaller APK size, faster builds, optimized runtime performance, and simplified maintenance.
 
 ### 2.3 Final Results
 The results obtained for the proposed test scenario for each test are shown below. The aim of this section is to analyze performance again and conclude whether the micro-optimizations applied were effective or not.
