@@ -202,10 +202,14 @@ The results obtained for the proposed test scenario for each test are shown belo
 #### Threading (Time Profiler)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 19 13 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/c6c2c5d2-0d7b-483e-9817-c1668c39f9bf">
 
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/931acee7-5144-4c10-b3d2-a58cd7a53641)
+
 Following the recent optimizations, a reevaluation of the application's performance using the Threading (Time Profiling) tool revealed some noteworthy changes. Previously, the main thread exhibited a high CPU load of 81.7%, which has now shown a slight improvement, reducing to 76.3%. However, there's a notable increase in the Phthread usage from a previous 2.7% to 8.3%. This significant shift in Phthread utilization could indicate the impact of specific optimizations targeting thread allocations or task reallocations. While the reduction in the main thread's load suggests some enhancement in performance, the unexpected rise in Phthread usage requiers a closer inspection to what was the cause behind this change. It depends on the specific scenario and it is important a further analysis to determine if there is an overall improvement in the application's performance.
 
 #### Memory Usage (Allocations)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 31 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e928e5f7-7409-4f23-b4c2-b7683bc8c27e">
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/46de7358-0603-411a-a176-14f5bea24782)
 
 The comparison of the memory usage before and after the optimizations shows a slight reduction in the overall memory footprint. In the initial profiling, the memory usage varied from 18.20MiB to 44.68MiB, while after the optimizations, it ranged between 17.38KiB to 43.24MiB. This suggests a more consistent memory utilization across the application's runtime.
 
@@ -217,6 +221,8 @@ Overall, the optimizations seem to have positively influenced memory usage by re
 
 #### GPU Rendering (Metal System Trace)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 40 12 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7c0e7783-ec58-4875-a30e-9ee1c0254256">
+
+![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/8b122fd4-05df-4c2d-af77-d176b9c3cf8d)
 
 The GPU Rendering analysis shows consistency and some improvements after the applied optimizations. The fact that there's continuity in GPU usage throughout most of the runtime, with occasional dips, indicates a consistent load on the graphics processor. This consistency is generally good, suggesting a steady and expected demand for graphics processing, contributing to a smoother visual experience.
 
