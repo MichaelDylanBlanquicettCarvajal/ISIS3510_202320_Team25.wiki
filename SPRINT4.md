@@ -159,27 +159,35 @@ During the code revision phase, some cases were found where there was redundant 
 
 To prevent additional memory being consumed every time this function is called, you choose to initialize and declare this variable from the beginning as an attribute of the class, so that you only have to access this from the function. The second image shows the code that represents this change. Besides that for the date, also changed the deployment of the 'DispatchQueue' and firebase instances so that they only had to be declared once at the beginning of each class
 
-### 3.3 Final Results
+### 2.3 Final Results
 The results obtained for the proposed test scenario for each test are shown below. The aim of this section is to analyze performance again and conclude whether the micro-optimizations applied were effective or not.
 
 #### Threading (Time Profiler)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 19 13 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/c6c2c5d2-0d7b-483e-9817-c1668c39f9bf">
 
-![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/c575fc85-afad-468b-a936-0d1ac3f5d955)
-
+Following the recent optimizations, a reevaluation of the application's performance using the Threading (Time Profiling) tool revealed some noteworthy changes. Previously, the main thread exhibited a high CPU load of 81.7%, which has now shown a slight improvement, reducing to 76.3%. However, there's a notable increase in the Phthread usage from a previous 2.7% to 8.3%. This significant shift in Phthread utilization could indicate the impact of specific optimizations targeting thread allocations or task reallocations. While the reduction in the main thread's load suggests some enhancement in performance, the unexpected rise in Phthread usage requiers a closer inspection to what was the cause behind this change. It depends on the specific scenario and it is important a further analysis to determine if there is an overall improvement in the application's performance.
 
 #### Memory Usage (Allocations)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 31 17 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/e928e5f7-7409-4f23-b4c2-b7683bc8c27e">
 
-![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/cc374163-99d5-4310-86c8-1dd1b3b1507c)
+The comparison of the memory usage before and after the optimizations shows a slight reduction in the overall memory footprint. In the initial profiling, the memory usage varied from 18.20MiB to 44.68MiB, while after the optimizations, it ranged between 17.38KiB to 43.24MiB. This suggests a more consistent memory utilization across the application's runtime.
 
+The category-specific memory allocations also experienced changes. For instance, there are reductions observed in various categories such as Malloc 16.00 KiB, VM: CoreAnimation, Malloc 80 Bytes, and others. These reductions imply that the optimizations, particularly the removal of unused resources, elimination of unnecessary conversions, and avoidance of unnecessary object creation, have had a positive impact on memory allocation.
+
+The decrease in memory usage across different categories indicates an effective utilization of resources and a more streamlined memory management strategy. However, it's crucial to note that certain categories may still exhibit similar memory consumption or slightly increased allocation, suggesting areas where further optimizations could be explored.
+
+Overall, the optimizations seem to have positively influenced memory usage by reducing unnecessary memory allocations and improving the overall efficiency of resource utilization. 
 
 #### GPU Rendering (Metal System Trace)
 <img width="1000" alt="Captura de pantalla 2023-12-04 a la(s) 5 40 12 p  m" src="https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/88890362/7c0e7783-ec58-4875-a30e-9ee1c0254256">
 
-#### GPU Rendering and Overdrawing 
-![image](https://github.com/MichaelDylanBlanquicettCarvajal/ISIS3510_202320_Team25/assets/69687536/cb31c304-6934-4d51-8545-54a536c2e989)
+The GPU Rendering analysis shows consistency and some improvements after the applied optimizations. The fact that there's continuity in GPU usage throughout most of the runtime, with occasional dips, indicates a consistent load on the graphics processor. This consistency is generally good, suggesting a steady and expected demand for graphics processing, contributing to a smoother visual experience.
 
+Although the GPU usage remains mostly consistent, there are significant peaks noted at two specific time points. These peaks could signify potential bottlenecks or areas in the application that might require further investigation or optimization. While these high peaks might indicate specific actions within the application that demand intense graphics processing, ensuring that they don't cause lags or affect user experience negatively is crucial.
+
+Furthermore, concerning the display and rendering of frames, there appears to be an improvement as the display peaked only once. This suggests that the rendering and displaying of frames have become more efficient after the optimizations, resulting in better performance in terms of displaying visuals to the screen.
+
+The implemented micro-optimizations, such as reducing unused resources, avoiding unnecessary conversions, using lazy initializations and weak references, and avoiding unnecessary object creations, seem to have positively impacted GPU usage. The elimination of unnecessary code and variables, along with more efficient resource handling, likely contributed to smoother GPU utilization.
 
 ## 3. Functionalities Implemented
 
